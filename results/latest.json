@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-11-28T13:36:31.862035+09:00",
+  "run_at": "2026-11-29T12:33:52.872646+09:00",
   "jobs": [
     {
-      "id": "a0c831eed4f076f2160f",
+      "id": "523e65dc5113ade1fb37",
       "institution": "미등록 기관: 원문 확인",
       "category": "판교·기흥·지정기업 후보",
-      "title": "Careers at UI Health | UI Health - University of Illinois Hospital ...",
-      "url": "https://hospital.uillinois.edu/about-ui-health/career-opportunities",
+      "title": "ISACA | Empowering Careers. Advancing Trust in Technology.",
+      "url": "https://www.isaca.org/",
       "published": null,
       "deadline": null,
       "role_group": "기타·직무 확인 필요",
@@ -24,33 +24,7 @@
         "미등록 기관의 공식 채용 출처 검증 필요"
       ],
       "query": "제2판교테크노밸리 직원 채용",
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "c0a5ed6ebc6c03104310",
-      "institution": "미등록 기관: 원문 확인",
-      "category": "판교·기흥·지정기업 후보",
-      "title": "Diego Pavia Career Stats - NCAAF - ESPN",
-      "url": "https://www.espn.com/nfl/player/stats/_/id/5084180/type/college-football",
-      "published": null,
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능",
-        "미등록 기관의 공식 채용 출처 검증 필요"
-      ],
-      "query": "기흥ICT밸리 채용 경영지원",
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
       "change": "신규"
     },
     {
@@ -399,7 +373,7 @@
       "duties_evidence": "",
       "status": "확인 필요",
       "employment": "제외 또는 혼합공고",
-      "employment_evidence": "보 | 한양대학교병원(서울)\n채용정보 > 채용공고\n전체\n기간제직\n간호사\n정규직\n계약직\n임시직\n전공의\n정규직\n간호국 서무원 (정규직)\n2026.11.27(금) 20:00 ~ 2026.12.10(목) 23:59\nD-12\n접수중\n정규직\n간호국 서무원 (간호간병통",
+      "employment_evidence": "보 | 한양대학교병원(서울)\n채용정보 > 채용공고\n전체\n기간제직\n간호사\n정규직\n계약직\n임시직\n전공의\n정규직\n간호국 서무원 (정규직)\n2026.11.27(금) 20:00 ~ 2026.12.10(목) 23:59\nD-11\n접수중\n정규직\n간호국 서무원 (간호간병통",
       "location_evidence": "",
       "reasons": [
         "기간제 등 제외 조건 포함: 직종별 원문 확인",
@@ -409,7 +383,7 @@
       ],
       "attachments": [],
       "first_seen": "2026-10-19T13:35:10.842613+09:00",
-      "change": "변경"
+      "change": "기존"
     },
     {
       "id": "27e178b2402596160d90",
@@ -503,6 +477,334 @@
         "https://www.microsoft.com/ko-kr/download/details.aspx?id=10"
       ],
       "first_seen": "2026-11-04T11:56:48.426179+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "14b84498539ffaf846e2",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "채용 FAQ 채용 프로세스를 확인할 수 있습니다.",
+      "url": "https://snubh.recruiter.co.kr/bbs/appsite/faq/list",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "이전에 지원해서 불합격했는데, 재지원이 가능한가요?\n새로운 채용공고의 지원자격 요건에 해당된다면, 지원이 가능합니다.\n온라인 접수 후 관련 제출서류를 별도로 제출해야 하는지요?\n면접전형 합격자 제출서류는 면접전형 합격자에 한하여 최종 합격자 발표 이후 제출",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-10-19T09:00:13.900220+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "ef4ba3a87201f9a9f5e1",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 단시간일반직(선임급연구원) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273195&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "~4\n매 이내의 자유 양식\n)\n※\n전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※\n신체검사 미응시자\n,\n부적격자 또는 관계법령에 의한 조회\n(\n성범죄 등\n)\n부적격자는 합격취소\n,\n임용취소 또는 근로계약이 해지될 수 있음\n4.\n면접전형 합격자 제출서류",
+      "duties_evidence": "태 및 시간은 병원사정에 따라 변경될 수 있음\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=aa2531ac-e1e9-45b7-be96-80f1f9f76c68.hwp",
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=533d2744-93cf-4a47-bdb1-b0d2c4385421.hwp"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "87f136fdbddb7a27d050",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 단시간일반직(디지털헬스케어연구사업부) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273194&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "면접전형 합격자에 한해 실시\n※\n전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※\n신체검사 미응시자\n,\n부적격자 또는 관계법령에 의한 조회\n(\n성범죄 등\n)\n부적격자는 합격취소\n,\n임용취소 또는 근로계약이 해지될 수 있음\n4.\n면접전형 합격자 제출서류",
+      "duties_evidence": "태 및 시간은 병원사정에 따라 변경될 수 있음\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=7dcd1025-9092-42b6-a544-d3adb754c108.hwp"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "de40e22c31c6506eb632",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 단시간일반직(정신건강의학과, 연구행정팀) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273185&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "우선 직무",
+      "requirements_evidence": "면접전형 합격자에 한해 실시\n※\n전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※\n신체검사 미응시자\n,\n부적격자 또는 관계법령에 의한 조회\n(\n성범죄 등\n)\n부적격자는 합격취소\n,\n임용취소 또는 근로계약이 해지될 수 있음\n4.\n면접전형 합격자 제출서류",
+      "duties_evidence": "태 및 시간은 병원사정에 따라 변경될 수 있음\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=cb41face-c5eb-4f57-b293-f02e359e7b02.zip"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "576edd7c2ac49d1ba571",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 직원(계약업무지원직_응급구조사) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273184&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3.\n면접전형 합격자 제출서류\n:\n서류 제",
+      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음\n)\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
+      "status": "확인 필요",
+      "employment": "정규직",
+      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※\n급여\n:\n해당 자격등급의 정규직 수준\n(\n단\n,\n근속 연수 등에 따라 차이가 있을 수 있음\n)\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입",
+      "location_evidence": "",
+      "reasons": [
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=c0b53e65-0f96-4c90-9986-66bc3d8c352c.hwp"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "041f24cb9177ed719cc5",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 직원(계약보건직_특수검사부) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273181&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3. 면접전형 합격자 제출서류\n: 서류 제",
+      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원서, 자기소개서 등에 본인의 출신학교, 출신지역, 가족관계 등을 직·간접적으로 표현하거나",
+      "status": "확인 필요",
+      "employment": "정규직",
+      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※ 급여 : 해당 자격등급의 정규직 수준 (단, 근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원",
+      "location_evidence": "",
+      "reasons": [
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=d2768a18-5d19-43e7-b5b2-4e9ef04b09ed.hwp"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "5e6e45e5039f6c907e11",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 직원(계약사무직_연구행정팀) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273177&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "우선 직무",
+      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3. 면접전형 합격자 제출서류\n: 서류 제",
+      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원서, 자기소개서 등에 본인의 출신학교, 출신지역, 가족관계 등을 직·간접적으로 표현하거나",
+      "status": "확인 필요",
+      "employment": "정규직",
+      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※ 급여 : 해당 자격등급의 정규직 수준 (단, 근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원",
+      "location_evidence": "",
+      "reasons": [
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=19ac5c59-8ce9-4265-b515-dffc6e5f75ff.hwp"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "0371d97d8c9225f3e10d",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "[상시채용] 진료전문의(권역응급의료센터, 응급의학과) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=246482&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-31",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "- 서류 제출은 면접전형 합격자에 한해 제출하며\n,\n채용공고에 명시된 응시자격 관련 서류는 반드시 제출하여야 함\n.\n※\n서류는 아래 순서에 맞추어 제출하며\n,\n봉투 겉면에 응시분야 및 성명\n,\n연락처를 반드시 기재할 것\n구 분\n제 출 서 류\n(\n이메일이 아",
+      "duties_evidence": "외, 해당 진료과에 한함\n응급의학과\n응급전담전문의\n5\n1\n)\n채용공고의\n직무소개서\n를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서 및 자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을\n직\n·\n간접적으로",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=bfd71d42-489f-41b5-a903-f39908461d18.zip"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "7af2d41b61ec4ab8f771",
+      "institution": "분당서울대학교병원",
+      "category": "대학병원",
+      "title": "26년 11월 직원(계약업무지원직) 채용공고",
+      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273183&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-12-03",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3.\n면접전형 합격자 제출서류\n:\n서류 제",
+      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음\n)\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
+      "status": "확인 필요",
+      "employment": "정규직",
+      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※\n급여\n:\n해당 자격등급의 정규직 수준\n(\n단\n,\n근속 연수 등에 따라 차이가 있을 수 있음\n)\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입",
+      "location_evidence": "",
+      "reasons": [
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=71bfb77d-e8ba-457a-b037-566cd0efb54d.zip"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
+    },
+    {
+      "id": "5458bc1a53fa1ff9387c",
+      "institution": "연세의료원",
+      "category": "대학병원",
+      "title": "채용공고 입사지원하실 분야를 확인하세요",
+      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/list",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-10-19T09:00:13.900220+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "b8393cb0c1abe9cae658",
+      "institution": "연세의료원",
+      "category": "대학병원",
+      "title": "[일반-용인] 입원간호팀 계약직 기능원(간호조무사) 신규채용 26.11",
+      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273306&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-11-30",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "2026.11.30(월) 23:59\nD-1\n<모집공고>\n○\n모집인원 및 응시자격\n응시 부문\n근무지\n모집인원\n응시자격\n입원간호팀\n계약직\n기능원\n(간호조무사)\n간호간병통합\n서비스병동\n2명\n[\n필수사항\n]\n⋅ 간호조무사 자격증 소지자\n⋅\n고졸이상의 학력 소지자\n⋅",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "근무지\n모집인원",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "28ca5a70aabb6adafadb",
+      "institution": "연세의료원",
+      "category": "대학병원",
+      "title": "[용인] 약제팀 약사(휴직대체 계약직) 신규채용 26.11",
+      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273228&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2026-11-29",
+      "role_group": "의료·면허 직무",
+      "requirements_evidence": "2026.11.29(일) 23:59\nD-0\n<모집공고>\n○\n모집인원 및 응시자격\n응시부문\n소속\n모집인원\n응시자격\n약사\n(휴직대체 계약직)\n약제팀\n1명\n[필수사항]\n⋅ 대학교 관련 학과 졸업자 (2026년 8월 졸업자까지)\n⋅ 약사 면허 소지자\n⋅ 남성의 경우",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "근무처(병원) 기입시 '건강보험심사평가원'에서 검색되는 공식 명칭으로 기입하시기 바랍니다.",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "9c655cb717f8f151d4ac",
+      "institution": "연세의료원",
+      "category": "대학병원",
+      "title": "[상시 채용-신촌] 기능원(계약직:간호조무사) 간호간병통합서비스병동 2026년 상시 모집안내",
+      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=268798&systemKindCode=MRS2",
+      "published": null,
+      "deadline": "2027-02-28",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "027.02.28(일) 23:59\nD-91\n<모집공고>\n○\n모집인원 및 응시자격\n응시부문\n지망구분(근무부서)\n모집인원\n응시자격\n기능원 : 간호조무사\n(계약직)\n세브란스병원 및 연세암병원\n입원간호팀\n(간호간병통합서비스병동)\n상시모집\n[필수]\n고등학교 이상 학력",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "상자 : 장애인확인서(기타 서류 미인정)\n-\n경력사항 기재방법 안내\n① 정규직, 계약직, 인턴\n: \"경력사항\"에 기재\n※ 상기\n경력사항에 대해서는 경력증명서/건강보험자격득실확인서로 증명이 가능해야 함\n② 단순 아르바이트·자원봉사\n·실습\n·근로학생 등 :\n자",
+      "location_evidence": "근무처(병원) 기입시",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-28T13:36:31.862035+09:00",
       "change": "기존"
     },
     {
@@ -818,543 +1120,6 @@
       "change": "기존"
     },
     {
-      "id": "5458bc1a53fa1ff9387c",
-      "institution": "연세의료원",
-      "category": "대학병원",
-      "title": "채용공고 입사지원하실 분야를 확인하세요",
-      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/list",
-      "published": null,
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-10-19T09:00:13.900220+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "b8393cb0c1abe9cae658",
-      "institution": "연세의료원",
-      "category": "대학병원",
-      "title": "[일반-용인] 입원간호팀 계약직 기능원(간호조무사) 신규채용 26.11",
-      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273306&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-11-30",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "2026.11.30(월) 23:59\nD-2\n<모집공고>\n○\n모집인원 및 응시자격\n응시 부문\n근무지\n모집인원\n응시자격\n입원간호팀\n계약직\n기능원\n(간호조무사)\n간호간병통합\n서비스병동\n2명\n[\n필수사항\n]\n⋅ 간호조무사 자격증 소지자\n⋅\n고졸이상의 학력 소지자\n⋅",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "근무지\n모집인원",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "28ca5a70aabb6adafadb",
-      "institution": "연세의료원",
-      "category": "대학병원",
-      "title": "[용인] 약제팀 약사(휴직대체 계약직) 신규채용 26.11",
-      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273228&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-11-29",
-      "role_group": "의료·면허 직무",
-      "requirements_evidence": "2026.11.29(일) 23:59\nD-1\n<모집공고>\n○\n모집인원 및 응시자격\n응시부문\n소속\n모집인원\n응시자격\n약사\n(휴직대체 계약직)\n약제팀\n1명\n[필수사항]\n⋅ 대학교 관련 학과 졸업자 (2026년 8월 졸업자까지)\n⋅ 약사 면허 소지자\n⋅ 남성의 경우",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "근무처(병원) 기입시 '건강보험심사평가원'에서 검색되는 공식 명칭으로 기입하시기 바랍니다.",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "9c655cb717f8f151d4ac",
-      "institution": "연세의료원",
-      "category": "대학병원",
-      "title": "[상시 채용-신촌] 기능원(계약직:간호조무사) 간호간병통합서비스병동 2026년 상시 모집안내",
-      "url": "https://yuhs.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=268798&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2027-02-28",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "027.02.28(일) 23:59\nD-92\n<모집공고>\n○\n모집인원 및 응시자격\n응시부문\n지망구분(근무부서)\n모집인원\n응시자격\n기능원 : 간호조무사\n(계약직)\n세브란스병원 및 연세암병원\n입원간호팀\n(간호간병통합서비스병동)\n상시모집\n[필수]\n고등학교 이상 학력",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "상자 : 장애인확인서(기타 서류 미인정)\n-\n경력사항 기재방법 안내\n① 정규직, 계약직, 인턴\n: \"경력사항\"에 기재\n※ 상기\n경력사항에 대해서는 경력증명서/건강보험자격득실확인서로 증명이 가능해야 함\n② 단순 아르바이트·자원봉사\n·실습\n·근로학생 등 :\n자",
-      "location_evidence": "근무처(병원) 기입시",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "14b84498539ffaf846e2",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "채용 FAQ 채용 프로세스를 확인할 수 있습니다.",
-      "url": "https://snubh.recruiter.co.kr/bbs/appsite/faq/list",
-      "published": null,
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "이전에 지원해서 불합격했는데, 재지원이 가능한가요?\n새로운 채용공고의 지원자격 요건에 해당된다면, 지원이 가능합니다.\n온라인 접수 후 관련 제출서류를 별도로 제출해야 하는지요?\n면접전형 합격자 제출서류는 면접전형 합격자에 한하여 최종 합격자 발표 이후 제출",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-10-19T09:00:13.900220+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "ef4ba3a87201f9a9f5e1",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "26년 11월 단시간일반직(선임급연구원) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273195&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-03",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "~4\n매 이내의 자유 양식\n)\n※\n전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※\n신체검사 미응시자\n,\n부적격자 또는 관계법령에 의한 조회\n(\n성범죄 등\n)\n부적격자는 합격취소\n,\n임용취소 또는 근로계약이 해지될 수 있음\n4.\n면접전형 합격자 제출서류",
-      "duties_evidence": "태 및 시간은 병원사정에 따라 변경될 수 있음\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=aa2531ac-e1e9-45b7-be96-80f1f9f76c68.hwp",
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=533d2744-93cf-4a47-bdb1-b0d2c4385421.hwp"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "87f136fdbddb7a27d050",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "26년 11월 단시간일반직(디지털헬스케어연구사업부) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273194&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-03",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "면접전형 합격자에 한해 실시\n※\n전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※\n신체검사 미응시자\n,\n부적격자 또는 관계법령에 의한 조회\n(\n성범죄 등\n)\n부적격자는 합격취소\n,\n임용취소 또는 근로계약이 해지될 수 있음\n4.\n면접전형 합격자 제출서류",
-      "duties_evidence": "태 및 시간은 병원사정에 따라 변경될 수 있음\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=7dcd1025-9092-42b6-a544-d3adb754c108.hwp"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "de40e22c31c6506eb632",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "26년 11월 단시간일반직(정신건강의학과, 연구행정팀) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273185&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-03",
-      "role_group": "우선 직무",
-      "requirements_evidence": "면접전형 합격자에 한해 실시\n※\n전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※\n신체검사 미응시자\n,\n부적격자 또는 관계법령에 의한 조회\n(\n성범죄 등\n)\n부적격자는 합격취소\n,\n임용취소 또는 근로계약이 해지될 수 있음\n4.\n면접전형 합격자 제출서류",
-      "duties_evidence": "태 및 시간은 병원사정에 따라 변경될 수 있음\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=cb41face-c5eb-4f57-b293-f02e359e7b02.zip"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "576edd7c2ac49d1ba571",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "26년 11월 직원(계약업무지원직_응급구조사) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273184&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-03",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3.\n면접전형 합격자 제출서류\n:\n서류 제",
-      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음\n)\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서\n,\n자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을 직\n·\n간접적으로",
-      "status": "확인 필요",
-      "employment": "정규직",
-      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※\n급여\n:\n해당 자격등급의 정규직 수준\n(\n단\n,\n근속 연수 등에 따라 차이가 있을 수 있음\n)\n※\n참고\n1)\n채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입",
-      "location_evidence": "",
-      "reasons": [
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=c0b53e65-0f96-4c90-9986-66bc3d8c352c.hwp"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "041f24cb9177ed719cc5",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "26년 11월 직원(계약보건직_특수검사부) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273181&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-03",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3. 면접전형 합격자 제출서류\n: 서류 제",
-      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원서, 자기소개서 등에 본인의 출신학교, 출신지역, 가족관계 등을 직·간접적으로 표현하거나",
-      "status": "확인 필요",
-      "employment": "정규직",
-      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※ 급여 : 해당 자격등급의 정규직 수준 (단, 근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원",
-      "location_evidence": "",
-      "reasons": [
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=d2768a18-5d19-43e7-b5b2-4e9ef04b09ed.hwp"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "5e6e45e5039f6c907e11",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "26년 11월 직원(계약사무직_연구행정팀) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273177&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-03",
-      "role_group": "우선 직무",
-      "requirements_evidence": "면접전형 합격자에 한해 실시\n※ 전형단계별 합격자에 한하여 다음 단계 응시자격 부여\n※ 신체검사 미응시자,부적격자 또는 관계법령에 의한 조회(성범죄 등) 부적격자는 합격취소,임용취소 또는 근로계약이 해지될 수 있음\n3. 면접전형 합격자 제출서류\n: 서류 제",
-      "duties_evidence": "근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원서, 자기소개서 등에 본인의 출신학교, 출신지역, 가족관계 등을 직·간접적으로 표현하거나",
-      "status": "확인 필요",
-      "employment": "정규직",
-      "employment_evidence": "및 시간은 병원사정에 따라 변경될 수 있음\n※ 급여 : 해당 자격등급의 정규직 수준 (단, 근속 연수 등에 따라 차이가 있을 수 있음)\n※ 참고\n1) 채용공고의 직무소개서를 반드시 확인하고 입사지원서 작성 바람\n2) 본 채용은 블라인드 공개채용으로 입사지원",
-      "location_evidence": "",
-      "reasons": [
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=19ac5c59-8ce9-4265-b515-dffc6e5f75ff.hwp"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "0371d97d8c9225f3e10d",
-      "institution": "분당서울대학교병원",
-      "category": "대학병원",
-      "title": "[상시채용] 진료전문의(권역응급의료센터, 응급의학과) 채용공고",
-      "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=246482&systemKindCode=MRS2",
-      "published": null,
-      "deadline": "2026-12-31",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "- 서류 제출은 면접전형 합격자에 한해 제출하며\n,\n채용공고에 명시된 응시자격 관련 서류는 반드시 제출하여야 함\n.\n※\n서류는 아래 순서에 맞추어 제출하며\n,\n봉투 겉면에 응시분야 및 성명\n,\n연락처를 반드시 기재할 것\n구 분\n제 출 서 류\n(\n이메일이 아",
-      "duties_evidence": "외, 해당 진료과에 한함\n응급의학과\n응급전담전문의\n5\n1\n)\n채용공고의\n직무소개서\n를 반드시 확인하고 입사지원서 작성 바람\n2)\n본 채용은 블라인드 공개채용으로 입사지원서 및 자기소개서 등에 본인의 출신학교\n,\n출신지역\n,\n가족관계 등을\n직\n·\n간접적으로",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://snubh.recruiter.co.kr/mrs2/attachFile/downloadFile?fileUid=bfd71d42-489f-41b5-a903-f39908461d18.zip"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "5c7bc2079239ede865d4",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "채용절차 삼성서울병원의 채용절차를 알려드립니다.",
-      "url": "http://www.samsunghospital.com/home/recruit/applyInfo/processGeneral.do",
-      "published": null,
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "자격증, 전공 등을 종합적으로 평가합니다.\n필기전형 (GSAT)\n삼성 직무적성검사로 직무에 필요한 기본능력 및 발전가능성을 평가합니다.\n면접전형\n면접은 기본인성 및 지원동기, 조직적응력, 직무수행능력, 전공지식 등을 종합적으로 평가합니다.\n건강검진\n건강",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-10-19T09:00:13.900220+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "69c9bfa8890df2eecf4e",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "2027년도 상반기 인턴 채용 전형",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026EA0003&cPage=1",
-      "published": "2027-01-25",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "정규직",
-      "employment_evidence": "02월 02일 \n\t\t\t\t\t\t\t\t17시\n\t\t\t\t\t\t\t\t00분\n직종\n인턴\n채용형태\n정규직\n경력구분\n신입\n담당자\n박정은\n문의전화\n02-3410-3091\n접수형태\n온라인접수\n남은시간\n지원접수형태\n첨부파일\n2027 SMC Intern.zip",
-      "location_evidence": "",
-      "reasons": [
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일이 미래"
-      ],
-      "attachments": [
-        "https://www.samsunghospital.com/common/recruitFileDownload.do?fileNo=2&rno=2026EA0003"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "7ef79e6709778b1c85b6",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "신경과 계약직 신경심리사 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HACZ0003&cPage=1",
-      "published": "2026-11-26",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "월 03일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n기타기사직\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-5\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "f3a76c31f76f534801ac",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "임상유전체검사센터 계약직 임상병리사 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC20035&cPage=1",
-      "published": "2026-11-24",
-      "deadline": null,
-      "role_group": "의료·면허 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "월 30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n임상병리사\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-2\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "fbb9a3c0f655a9a951a0",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "병리검사실 계약직 임상병리사 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC20034&cPage=1",
-      "published": "2026-11-24",
-      "deadline": null,
-      "role_group": "의료·면허 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "월 30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n임상병리사\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-2\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "6adf968214d73d68364d",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "산부인과 계약직 사무직 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026AAH0095&cPage=1",
-      "published": "2026-11-24",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "01일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n행정(사무)직\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-3127\n접수형태\n온라인접수\n남은시간\nD-3\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "1ed4e7a202aed49309d0",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "재활의학과 계약직 사무직 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026AAH0094&cPage=1",
-      "published": "2026-11-23",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n행정(사무)직\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-3127\n접수형태\n온라인접수\n남은시간\nD-2\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "2167948227b9d7a8c9c0",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "약제부 계약직 사원 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026AAHF0148&cPage=1",
-      "published": "2026-11-26",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "12월 02일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n기타\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-3127\n접수형태\n온라인접수\n남은시간\nD-4\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "5c755de87be0f81a32bf",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "영상의학검사실 계약직 접수사원 채용(연장)",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026AAHF0145&cPage=1",
-      "published": null,
-      "deadline": "2026-11-19",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "마감",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "11월 30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n기타\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-3127\n접수형태\n온라인접수\n남은시간\nD-2\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "a53512a835a51c645a29",
-      "institution": "삼성서울병원",
-      "category": "대학병원",
-      "title": "유방외과 계약직 전담간호사(수술) 채용",
-      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAB0144&cPage=1",
-      "published": "2026-11-27",
-      "deadline": null,
-      "role_group": "의료·면허 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "12월 04일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n간호사\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-6\n지원접수형태\n입사지원작성\n첨부파일",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
       "id": "21facd5b86119d160774",
       "institution": "고려대학교",
       "category": "대학",
@@ -1408,7 +1173,7 @@
       "id": "b66295b0d33e178f73b0",
       "institution": "서울대학교",
       "category": "대학",
-      "title": "서울대학교 인문학연구원 기간제(대체인력) 채용 공고 새글 첨부파일 있음",
+      "title": "서울대학교 인문학연구원 기간제(대체인력) 채용 공고 첨부파일 있음",
       "url": "https://www.snu.ac.kr/snunow/notice/job-openings?bbsidx=179705&md=v",
       "published": "2026-11-23",
       "deadline": "2026-12-01",
@@ -1421,34 +1186,6 @@
       "location_evidence": "근무지: 서울대학교 관악캠퍼스",
       "reasons": [
         "기간제 등 제외 조건 포함: 직종별 원문 확인"
-      ],
-      "attachments": [
-        "https://admission.snu.ac.kr/materials/downloads/press?sc=y",
-        "https://www.snu.ac.kr/about/downloads?sc=y",
-        "https://admission.snu.ac.kr/materials/downloads/press",
-        "https://www.snu.ac.kr/about/downloads"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "7fc383129555164bebd5",
-      "institution": "서울대학교",
-      "category": "대학",
-      "title": "서울대학교 G-램프(LAMP) 사업단 자체직원(기간제) 채용 공고 첨부파일 있음",
-      "url": "https://www.snu.ac.kr/snunow/notice/job-openings?bbsidx=179636&md=v",
-      "published": "2026-11-17",
-      "deadline": "2026-11-27",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "무지원\n- 기타 사업단장이 지시하는 업무 등\n서울대학교 관악캠퍼스\n2. 지원자격\n○\n자체직원 취업규칙 제5조(채용결격사유) 등에 의한 결격사유가 없는 자\n○\n만 18세 이상(단, 남자의 경우 군복무를 마쳤거나 면제된 자), 60세 미만인 자\n○\n우대사항\n-",
-      "duties_evidence": "용을 다음과 같이 공고합니다.\n1. 채용내용\n채용내용 : 직명, 인원, 담당업무, 근무지를 제공하는 표\n직명\n인원\n담당업무\n근무지\n사업단 자체직원\n1명\n- LAMP 전임교원 및 LAMP 포닥 지원\n- 전체 LAMP 사업단 제반 행정업무 및 연구과제 관리\n-",
-      "status": "마감",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "기간 및 근무조건\n○\n계약기간: 임용일로부터 1년(기간제)\n※\n3개월의 수습기간을 두며, 평가(업무능력, 근무태도 등)를 통해 계속 근로가 어렵다고 인정된 경우 계약을 종료할 수 있음. 수습기간 급여 100% 지급\n※\n계약기간 등은 기관 사정에 따라 변경",
-      "location_evidence": "근무지를 제공하는 표",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
       ],
       "attachments": [
         "https://admission.snu.ac.kr/materials/downloads/press?sc=y",
@@ -1571,6 +1308,34 @@
       "change": "기존"
     },
     {
+      "id": "7fc383129555164bebd5",
+      "institution": "서울대학교",
+      "category": "대학",
+      "title": "서울대학교 G-램프(LAMP) 사업단 자체직원(기간제) 채용 공고 첨부파일 있음",
+      "url": "https://www.snu.ac.kr/snunow/notice/job-openings?bbsidx=179636&md=v",
+      "published": "2026-11-17",
+      "deadline": "2026-11-27",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "무지원\n- 기타 사업단장이 지시하는 업무 등\n서울대학교 관악캠퍼스\n2. 지원자격\n○\n자체직원 취업규칙 제5조(채용결격사유) 등에 의한 결격사유가 없는 자\n○\n만 18세 이상(단, 남자의 경우 군복무를 마쳤거나 면제된 자), 60세 미만인 자\n○\n우대사항\n-",
+      "duties_evidence": "용을 다음과 같이 공고합니다.\n1. 채용내용\n채용내용 : 직명, 인원, 담당업무, 근무지를 제공하는 표\n직명\n인원\n담당업무\n근무지\n사업단 자체직원\n1명\n- LAMP 전임교원 및 LAMP 포닥 지원\n- 전체 LAMP 사업단 제반 행정업무 및 연구과제 관리\n-",
+      "status": "마감",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "기간 및 근무조건\n○\n계약기간: 임용일로부터 1년(기간제)\n※\n3개월의 수습기간을 두며, 평가(업무능력, 근무태도 등)를 통해 계속 근로가 어렵다고 인정된 경우 계약을 종료할 수 있음. 수습기간 급여 100% 지급\n※\n계약기간 등은 기관 사정에 따라 변경",
+      "location_evidence": "근무지를 제공하는 표",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [
+        "https://admission.snu.ac.kr/materials/downloads/press?sc=y",
+        "https://www.snu.ac.kr/about/downloads?sc=y",
+        "https://admission.snu.ac.kr/materials/downloads/press",
+        "https://www.snu.ac.kr/about/downloads"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
       "id": "9cff71c11740f5b6ae82",
       "institution": "서울대학교",
       "category": "대학",
@@ -1654,6 +1419,171 @@
       "change": "기존"
     },
     {
+      "id": "5c7bc2079239ede865d4",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "채용절차 삼성서울병원의 채용절차를 알려드립니다.",
+      "url": "http://www.samsunghospital.com/home/recruit/applyInfo/processGeneral.do",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "자격증, 전공 등을 종합적으로 평가합니다.\n필기전형 (GSAT)\n삼성 직무적성검사로 직무에 필요한 기본능력 및 발전가능성을 평가합니다.\n면접전형\n면접은 기본인성 및 지원동기, 조직적응력, 직무수행능력, 전공지식 등을 종합적으로 평가합니다.\n건강검진\n건강",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-10-19T09:00:13.900220+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "69c9bfa8890df2eecf4e",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "2027년도 상반기 인턴 채용 전형",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026EA0003&cPage=1",
+      "published": "2027-01-25",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "정규직",
+      "employment_evidence": "02월 02일 \n\t\t\t\t\t\t\t\t17시\n\t\t\t\t\t\t\t\t00분\n직종\n인턴\n채용형태\n정규직\n경력구분\n신입\n담당자\n박정은\n문의전화\n02-3410-3091\n접수형태\n온라인접수\n남은시간\n지원접수형태\n첨부파일\n2027 SMC Intern.zip",
+      "location_evidence": "",
+      "reasons": [
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일이 미래"
+      ],
+      "attachments": [
+        "https://www.samsunghospital.com/common/recruitFileDownload.do?fileNo=2&rno=2026EA0003"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "7ef79e6709778b1c85b6",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "신경과 계약직 신경심리사 채용",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HACZ0003&cPage=1",
+      "published": "2026-11-26",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "월 03일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n기타기사직\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-4\n지원접수형태\n입사지원작성\n첨부파일",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "f3a76c31f76f534801ac",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "임상유전체검사센터 계약직 임상병리사 채용",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC20035&cPage=1",
+      "published": "2026-11-24",
+      "deadline": null,
+      "role_group": "의료·면허 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "월 30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n임상병리사\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-1\n지원접수형태\n입사지원작성\n첨부파일",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "fbb9a3c0f655a9a951a0",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "병리검사실 계약직 임상병리사 채용",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026HAC20034&cPage=1",
+      "published": "2026-11-24",
+      "deadline": null,
+      "role_group": "의료·면허 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "월 30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n임상병리사\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-6951\n접수형태\n온라인접수\n남은시간\nD-1\n지원접수형태\n입사지원작성\n첨부파일",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "6adf968214d73d68364d",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "산부인과 계약직 사무직 채용",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026AAH0095&cPage=1",
+      "published": "2026-11-24",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "01일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n행정(사무)직\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-3127\n접수형태\n온라인접수\n남은시간\nD-2\n지원접수형태\n입사지원작성\n첨부파일",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "1ed4e7a202aed49309d0",
+      "institution": "삼성서울병원",
+      "category": "대학병원",
+      "title": "재활의학과 계약직 사무직 채용",
+      "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2026AAH0094&cPage=1",
+      "published": "2026-11-23",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "30일 \n\t\t\t\t\t\t\t\t09시\n\t\t\t\t\t\t\t\t00분\n직종\n행정(사무)직\n채용형태\n계약직\n경력구분\n무관\n담당자\nCaregiver인재지원팀\n문의전화\n02-3410-3127\n접수형태\n온라인접수\n남은시간\nD-1\n지원접수형태\n입사지원작성\n첨부파일",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "기존"
+    },
+    {
       "id": "3544002e99302c60f35e",
       "institution": "이화여자대학교",
       "category": "대학",
@@ -1700,7 +1630,7 @@
       ],
       "attachments": [],
       "first_seen": "2026-11-22T11:55:58.194245+09:00",
-      "change": "변경"
+      "change": "기존"
     },
     {
       "id": "1b3f13b6d6297661ff55",
@@ -1725,31 +1655,6 @@
       ],
       "attachments": [],
       "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "424ffe4df355d3b1ba7a",
-      "institution": "중앙대학교",
-      "category": "대학",
-      "title": "· 채용정보 및 행사",
-      "url": "http://public.cau.ac.kr/04_pov/pov_02a.php",
-      "published": null,
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "인(유) 광장] 직원 채용공고\n2024.03.22\n246\n270\n[주택도시보증공사]2023년 하반기 주택도시보증공사 신입사…\n2023.09.19\n335\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n>\nTel :\n02-820-5445\nFax :\n02-826-544",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-25T14:17:50.421980+09:00",
       "change": "기존"
     },
     {
@@ -1824,7 +1729,82 @@
       ],
       "attachments": [],
       "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "변경"
+      "change": "기존"
+    },
+    {
+      "id": "424ffe4df355d3b1ba7a",
+      "institution": "중앙대학교",
+      "category": "대학",
+      "title": "· 채용정보 및 행사",
+      "url": "http://public.cau.ac.kr/04_pov/pov_02a.php",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "인(유) 광장] 직원 채용공고\n2024.03.22\n246\n270\n[주택도시보증공사]2023년 하반기 주택도시보증공사 신입사…\n2023.09.19\n335\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n>\nTel :\n02-820-5445\nFax :\n02-826-544",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-25T14:17:50.421980+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "e2b4f7dea130e1c3fa5e",
+      "institution": "동국대학교",
+      "category": "대학",
+      "title": "이전글 동국대학교 인권센터 행정팀 전문상담원(한시계약직) 채용 공고(~8/31(월) 오후 12시까지)",
+      "url": "https://www.dongguk.edu/article/EMPLHIRE/detail/26765856",
+      "published": "2026-08-24",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "e, Safari, whale, Edge 접속가능\n근무부서, 담당업무, 응시자격 및 근무조건\n근무부서\n채용인원\n구분\n내역\n인권센터 행정팀\n(서울시 중구\n필동로 소재)\n0\n담당업무\n·\n인권침해 행위에 대한 상담 및 조사\n·\n성희롱·성폭력 피해예방 및 대응\n·",
+      "duties_evidence": "Chrome, Safari, whale, Edge 접속가능\n근무부서, 담당업무, 응시자격 및 근무조건\n근무부서\n채용인원\n구분\n내역\n인권센터 행정팀\n(서울시 중구\n필동로 소재)\n0\n담당업무\n·\n인권침해 행위에 대한 상담 및 조사\n·\n성희롱·성폭력 피해예방 및",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [
+        "https://www.dongguk.edu/resources/files/2026-1593 접근성 품질인증서-동국대학교.pdf"
+      ],
+      "first_seen": "2026-11-08T11:06:46.021805+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "d72d904bf75453dfcb7b",
+      "institution": "동국대학교",
+      "category": "대학",
+      "title": "다음글 [동국대학교 경기앵커(구 경기RISE)사업단] G-BRIDGE 사업 직원(프로젝트 계약직) 채용공고(~'26.9.16.(수))",
+      "url": "https://www.dongguk.edu/article/EMPLHIRE/detail/26766074",
+      "published": "2026-09-04",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "경기앵커\n사업단\n직원\n(\n프로젝트 계약직\n)\n채용공고\n1.\n모집분야 및 응시자격\n모집직종\n모집분야\n담당업무\n모집인원\n비고\n프로젝트계약직\n경기앵커\nG-BRIDGE\n사업\n과제관리\n- G-BRIDGE\n사업 운영 및 성과관리\n- G-BRIDGE\n사업 예산행정 관리",
+      "duties_evidence": "로젝트 계약직\n)\n채용공고\n1.\n모집분야 및 응시자격\n모집직종\n모집분야\n담당업무\n모집인원\n비고\n프로젝트계약직\n경기앵커\nG-BRIDGE\n사업\n과제관리\n- G-BRIDGE\n사업 운영 및 성과관리\n- G-BRIDGE\n사업 예산행정 관리 및 대외 요청 대응\n-\n사업",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "근무지\n:",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [
+        "https://www.dongguk.edu/resources/files/2026-1593 접근성 품질인증서-동국대학교.pdf"
+      ],
+      "first_seen": "2026-11-08T11:06:46.021805+09:00",
+      "change": "기존"
     },
     {
       "id": "6f56ad837d25e3c3f5a4",
@@ -2140,7 +2120,7 @@
         "https://www.skku.edu/skku/about/organ/attachment_01.do"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "f5160232c90a2968dacc",
@@ -2167,7 +2147,7 @@
         "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142441&attachNo=119516&mode=download"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "d811fa47fb7c14fee7b4",
@@ -2194,57 +2174,35 @@
         "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142313&attachNo=119432&mode=download"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
-      "id": "e2b4f7dea130e1c3fa5e",
-      "institution": "동국대학교",
+      "id": "c3b59d17a01f33913192",
+      "institution": "성균관대학교",
       "category": "대학",
-      "title": "이전글 동국대학교 인권센터 행정팀 전문상담원(한시계약직) 채용 공고(~8/31(월) 오후 12시까지)",
-      "url": "https://www.dongguk.edu/article/EMPLHIRE/detail/26765856",
-      "published": "2026-08-24",
+      "title": "[채용/모집]\n\t\t\t\t[HUSS] BRIDGE Agent 글로벌 프로젝트 참여학생 모집(중국 선전 4박 5일)",
+      "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142012&mode=view",
+      "published": null,
       "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "e, Safari, whale, Edge 접속가능\n근무부서, 담당업무, 응시자격 및 근무조건\n근무부서\n채용인원\n구분\n내역\n인권센터 행정팀\n(서울시 중구\n필동로 소재)\n0\n담당업무\n·\n인권침해 행위에 대한 상담 및 조사\n·\n성희롱·성폭력 피해예방 및 대응\n·",
-      "duties_evidence": "Chrome, Safari, whale, Edge 접속가능\n근무부서, 담당업무, 응시자격 및 근무조건\n근무부서\n채용인원\n구분\n내역\n인권센터 행정팀\n(서울시 중구\n필동로 소재)\n0\n담당업무\n·\n인권침해 행위에 대한 상담 및 조사\n·\n성희롱·성폭력 피해예방 및",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
       "employment_evidence": "",
       "location_evidence": "",
       "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
       ],
       "attachments": [
-        "https://www.dongguk.edu/resources/files/2026-1593 접근성 품질인증서-동국대학교.pdf"
+        "https://www.skku.edu/skku/about/organ/attachment_01.do",
+        "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142012&attachNo=119200&mode=download",
+        "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142012&attachNo=119201&mode=download"
       ],
-      "first_seen": "2026-11-08T11:06:46.021805+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "d72d904bf75453dfcb7b",
-      "institution": "동국대학교",
-      "category": "대학",
-      "title": "다음글 [동국대학교 경기앵커(구 경기RISE)사업단] G-BRIDGE 사업 직원(프로젝트 계약직) 채용공고(~'26.9.16.(수))",
-      "url": "https://www.dongguk.edu/article/EMPLHIRE/detail/26766074",
-      "published": "2026-09-04",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "경기앵커\n사업단\n직원\n(\n프로젝트 계약직\n)\n채용공고\n1.\n모집분야 및 응시자격\n모집직종\n모집분야\n담당업무\n모집인원\n비고\n프로젝트계약직\n경기앵커\nG-BRIDGE\n사업\n과제관리\n- G-BRIDGE\n사업 운영 및 성과관리\n- G-BRIDGE\n사업 예산행정 관리",
-      "duties_evidence": "로젝트 계약직\n)\n채용공고\n1.\n모집분야 및 응시자격\n모집직종\n모집분야\n담당업무\n모집인원\n비고\n프로젝트계약직\n경기앵커\nG-BRIDGE\n사업\n과제관리\n- G-BRIDGE\n사업 운영 및 성과관리\n- G-BRIDGE\n사업 예산행정 관리 및 대외 요청 대응\n-\n사업",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "근무지\n:",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요"
-      ],
-      "attachments": [
-        "https://www.dongguk.edu/resources/files/2026-1593 접근성 품질인증서-동국대학교.pdf"
-      ],
-      "first_seen": "2026-11-08T11:06:46.021805+09:00",
-      "change": "기존"
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
     },
     {
       "id": "09cf087cfd5f81c9d463",
@@ -2255,7 +2213,7 @@
       "published": "2026-07-21",
       "deadline": null,
       "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "수\n5800\n작성자\n관리자\n작성일\n2026-07-21\n1. 모집부문 및 지원 자격\n모집분야\n인원\n지원자격\n입학사정관\n0명\n[필수사항]\n·\n학사학위 이상 소지자로 아래 2개 중 1개 이상을 충족하는 사람\n·\n석사학위 이상 소지자\n·\n입학사정관 또는 교육기관 경력",
+      "requirements_evidence": "수\n5850\n작성자\n관리자\n작성일\n2026-07-21\n1. 모집부문 및 지원 자격\n모집분야\n인원\n지원자격\n입학사정관\n0명\n[필수사항]\n·\n학사학위 이상 소지자로 아래 2개 중 1개 이상을 충족하는 사람\n·\n석사학위 이상 소지자\n·\n입학사정관 또는 교육기관 경력",
       "duties_evidence": "출 서류에 이상이 있는 경우 합격 또는 채용을 취소합니다.\nㆍ본 채용은 직무 수행에 필요한 전문성 뿐 아니라 윤리성 및 공공성에 대한 책임 의식을 종합적으로 심사합니다.\n제출 서류에 허위 사실이 있거나 중대한 사항을 고의로 누락한 경우 합격 또는 임용이",
       "status": "확인 필요",
       "employment": "정규직",
@@ -2517,7 +2475,7 @@
         "https://www.konkuk.ac.kr/bbs/konkuk/243/1231612/download.do"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "f262bcbff864c1518673",
@@ -2544,7 +2502,7 @@
         "https://www.konkuk.ac.kr/sites/konkuk/files/Konkuk_University_Gender_Equality_Plan_2025_2030.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "c76c72064246b1fb77ec",
@@ -2574,7 +2532,7 @@
         "https://www.konkuk.ac.kr/bbs/konkuk/243/1231344/download.do"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "7acf7028d222e1a61e7b",
@@ -2604,6 +2562,65 @@
         "https://www.konkuk.ac.kr/bbs/konkuk/243/1231053/download.do"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "0752221b9ef9b2763e26",
+      "institution": "건국대학교",
+      "category": "대학",
+      "title": "다언어다문화연구소 음성 관련 분야 (언어학, 혹은 심리언어학) 전임연구인력 채용 1. 채용분야 : 전임연구인력 1명2. 지원자격가. 공무원 임용에 결격 사유가 없는 자나. 음성 관련 분야 (언어학, 혹은 심리언어학) 박사학위 소지자3. 근무조건가. 근무시간 : 상근연구자 (전일제, full-time)로서 연구소 연구활동에 전념나. 급 여 : 연 4,000만원의 인건비 (퇴직금 및 4대 보험료 (기관부담금) 포함) 지급다. 강의는 주당 2026.11.11",
+      "url": "https://www.konkuk.ac.kr/bbs/konkuk/243/1211837/artclView.do?layout=unknown",
+      "published": "2026-11-11",
+      "deadline": "2026-12-22",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "2\n수정일\n2026.11.11\n1. 채용분야 :\n전임연구인력 1명\n2. 지원자격\n가. 공무원 임용에 결격 사유가 없는 자\n나. 음성 관련 분야 (언어학, 혹은 심리언어학) 박사학위 소지자\n3. 근무조건\n가. 근무시간 : 상근연구자 (전일제, full-time",
+      "duties_evidence": "",
+      "status": "기간 밖",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [
+        "https://www.konkuk.ac.kr/sites/konkuk/down/konkuk_guide_freshman_2026.pdf",
+        "https://www.konkuk.ac.kr/sites/konkuk/down/konkuk_guide_students_2026.pdf",
+        "https://www.konkuk.ac.kr/sites/konkuk/down/konkuk_guide_freshman_2026_eng.pdf",
+        "https://www.konkuk.ac.kr/sites/konkuk/files/Konkuk_University_Gender_Equality_Plan_2025_2030.pdf"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
+    },
+    {
+      "id": "ee280efbdab3baafb3ea",
+      "institution": "건국대학교",
+      "category": "대학",
+      "title": "2026. 9. 1.자. 교수학습센터 전문직(연구행정직) 채용 공고 건국대학교 교수학습센터 전문직(연구행정직) 채용공고 건국대학교 대학교육혁신원 교수학습센터에서는 성실하고, 유능한전문직(연구행정직)을 다음과 같이 채용하고자 합니다. 1. 지원자격 및 담당직무채용분야지원자격 및 우대사항담당직무채용인원전문직(연구행정직)(석박사급) 지원자격 석사학위 이상 소지자Full-time 근무 가능자국가공무원법 임용기준에 결격사유가 없는 2026.07.27",
+      "url": "https://www.konkuk.ac.kr/bbs/konkuk/243/1202221/artclView.do?layout=unknown",
+      "published": "2026-07-27",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "한\n전문직\n(\n연구행정직\n)\n을 다음과 같이 채용하고자 합니다\n.\n1.\n지원자격 및 담당직무\n채용분야\n지원자격 및 우대사항\n담당직무\n채용인원\n전문직\n(\n연구행정직\n)\n(\n석\n박사급\n)\n<\n지원자격\n>\n석사학위 이상 소지자\nFull-time\n근무 가능자\n국가공",
+      "duties_evidence": "구행정직\n)\n을 다음과 같이 채용하고자 합니다\n.\n1.\n지원자격 및 담당직무\n채용분야\n지원자격 및 우대사항\n담당직무\n채용인원\n전문직\n(\n연구행정직\n)\n(\n석\n박사급\n)\n<\n지원자격\n>\n석사학위 이상 소지자\nFull-time\n근무 가능자\n국가공무원법 임용기",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요"
+      ],
+      "attachments": [
+        "https://www.konkuk.ac.kr/sites/konkuk/down/konkuk_guide_freshman_2026.pdf",
+        "https://www.konkuk.ac.kr/sites/konkuk/down/konkuk_guide_students_2026.pdf",
+        "https://www.konkuk.ac.kr/sites/konkuk/down/konkuk_guide_freshman_2026_eng.pdf",
+        "https://www.konkuk.ac.kr/sites/konkuk/files/Konkuk_University_Gender_Equality_Plan_2025_2030.pdf",
+        "https://www.konkuk.ac.kr/bbs/konkuk/243/1222274/download.do",
+        "https://www.konkuk.ac.kr/bbs/konkuk/243/1222275/download.do"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
       "change": "신규"
     },
     {
@@ -2641,7 +2658,7 @@
       "deadline": null,
       "role_group": "우선 직무",
       "requirements_evidence": "",
-      "duties_evidence": "삼성전자·SK하이닉스·신한은행 등 다양한 산업 분야 졸업 동문 참여… 직무 경험과 취업 노하우 공유\n날짜\n2026.11.25\n조회수\n194\n인쇄\n공유\n공유\n카카오톡\n페이스북\n트위터\n다음의 HTML 소스를 복사(Ctrl+C)하여 HTML 붙여넣기 할 게시",
+      "duties_evidence": "삼성전자·SK하이닉스·신한은행 등 다양한 산업 분야 졸업 동문 참여… 직무 경험과 취업 노하우 공유\n날짜\n2026.11.25\n조회수\n222\n인쇄\n공유\n공유\n카카오톡\n페이스북\n트위터\n다음의 HTML 소스를 복사(Ctrl+C)하여 HTML 붙여넣기 할 게시",
       "status": "확인 필요",
       "employment": "확인 필요",
       "employment_evidence": "",
@@ -2682,6 +2699,80 @@
       ],
       "first_seen": "2026-11-26T13:44:58.542541+09:00",
       "change": "기존"
+    },
+    {
+      "id": "c1e0684a49426a1a8b00",
+      "institution": "국민대학교",
+      "category": "대학",
+      "title": "CAREER 국가공무원 5급 공채 산림자원직 (산림환경시스템학과 20학번 이고운 동문)",
+      "url": "https://webzine.kookmin.ac.kr/webzine.php?mcode=53&svolume=10&syear=2026",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
+    },
+    {
+      "id": "c1d0131d47b55970f2e5",
+      "institution": "국민대학교",
+      "category": "대학",
+      "title": "㈜국민대학교기술지주 정규직(경력무관) 직원 모집(~26.11.04.)",
+      "url": "https://research.kookmin.ac.kr/information/notice/1009",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "정규직",
+      "employment_evidence": "㈜국민대학교기술지주 정규직(경력무관) 직원 모집(~26.11.04.)\n글쓴이\n정원정\n날짜\n26.10.22\n조회수\n3159\n첨부파일\n모집공고문_국민대학교기술지주_20261022_정규직(경력무관).hwp (5",
+      "location_evidence": "",
+      "reasons": [
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
+    },
+    {
+      "id": "49754db5e4806905e4f6",
+      "institution": "국민대학교",
+      "category": "대학",
+      "title": "[마감] 26년 05월 산학협력단 전임연구인력 채용 공고_연구 및 교…",
+      "url": "https://research.kookmin.ac.kr/information/notice/995",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [
+        "https://wfile.kookmin.ac.kr/files-v2/%28%EA%B3%B5%EA%B3%A0%EB%AC%B8%29%EC%A0%84%EC%9E%84%EC%97%B0%EA%B5%AC%EC%9D%B8%EB%A0%A5+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8_%EC%84%B8%ED%8F%AC%EC%83%9D%EB%AC%BC%ED%95%99%28%EC%A4%84%EA%B8%B0%EC%84%B8%ED%8F%AC%29%2C+%EB%A9%B4%EC%97%AD%ED%95%99+%EB%B6%84%EC%95%BC_%EC%9E%AC%EA%B3%B5%EA%B3%A0_2%EC%B0%A8.pdf?id=99ef08886db1c09968e6de0097493b42"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
     },
     {
       "id": "bb772382c934790ae6a9",
@@ -2858,7 +2949,7 @@
       "duties_evidence": "실기시험 > 면접시험 > 최종합격자 발표(신체검사)\n응시자격 및 상세 직무는 아래 채용사이트를 통해 확인할 수 있습니다.\n■ 관련 사이트\n채용홈페이지 :\nhttps://ibk.incruit.com/\n홈페이지 :\nhttps://www.ibk.co.kr/",
       "status": "확인 필요",
       "employment": "정규직",
-      "employment_evidence": "[IBK기업은행] 2026년 하반기 2차 시간선택제 준정규직(장애·보훈) 채용\n채용\n[IBK기업은행] 2026년 하반기 2차 시간선택제 준정규직(장애·보훈) 채용\n2026년 11월 9일\n1259\nIBK기업은행에서 2026년 하반기 2차 시",
+      "employment_evidence": "[IBK기업은행] 2026년 하반기 2차 시간선택제 준정규직(장애·보훈) 채용\n채용\n[IBK기업은행] 2026년 하반기 2차 시간선택제 준정규직(장애·보훈) 채용\n2026년 11월 9일\n1286\nIBK기업은행에서 2026년 하반기 2차 시",
       "location_evidence": "",
       "reasons": [
         "서울·경기 실제 근무지 확인 필요",
@@ -3073,7 +3164,7 @@
       "published": null,
       "deadline": "2026-11-19",
       "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "학사조교 모집 공고\n2026년 11월 19일\n1069\n모집 요건\n가. 지원자격 : 학사 학위 이상 소지자\n나. 지원조건 : 조교 임용규정에 결격 사유가 없는 자\n다. 우대조건 : 대학 행정업무 유경험자\n라. 채용인원 : 0명\n마. 담당업무 : 학사업무 담당",
+      "requirements_evidence": "학사조교 모집 공고\n2026년 11월 19일\n1091\n모집 요건\n가. 지원자격 : 학사 학위 이상 소지자\n나. 지원조건 : 조교 임용규정에 결격 사유가 없는 자\n다. 우대조건 : 대학 행정업무 유경험자\n라. 채용인원 : 0명\n마. 담당업무 : 학사업무 담당",
       "duties_evidence": "다. 우대조건 : 대학 행정업무 유경험자\n라. 채용인원 : 0명\n마. 담당업무 : 학사업무 담당\n근무 조건\n가. 근무시간 : 주 5일 근무(학기 중 09:00~17:30 / 방학 중 10:00~17:00)\n나. 근무부서 : 본교 단과대학 학과(부) 사무실",
       "status": "마감",
       "employment": "확인 필요",
@@ -3206,7 +3297,7 @@
       "published": null,
       "deadline": "2026-11-06",
       "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "모집 공고(물리학과)\n2026년 11월 6일\n1053\n모집 요건\n가. 지원자격 : 학사 학위 이상 소지자\n나. 지원조건 : 조교 임용규정에 결격 사유가 없는 자\n다. 우대조건 : 대학 행정업무 유경험자\n라. 채용인원 : 0명\n마. 담당업무 : 학사업무 담당",
+      "requirements_evidence": "모집 공고(물리학과)\n2026년 11월 6일\n1066\n모집 요건\n가. 지원자격 : 학사 학위 이상 소지자\n나. 지원조건 : 조교 임용규정에 결격 사유가 없는 자\n다. 우대조건 : 대학 행정업무 유경험자\n라. 채용인원 : 0명\n마. 담당업무 : 학사업무 담당",
       "duties_evidence": "다. 우대조건 : 대학 행정업무 유경험자\n라. 채용인원 : 0명\n마. 담당업무 : 학사업무 담당\n근무 조건\n가. 근무시간 : 주 5일 근무(학기 중 09:00~17:30 / 방학 중 10:00~17:00)\n나. 근무부서 : 본교 단과대학 학과(부) 사무실",
       "status": "마감",
       "employment": "확인 필요",
@@ -3359,7 +3450,7 @@
         "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzI1KQhqa33JOBI5BB1Cc4FoORygSPKhx4InQxK9XnRz%2FnL9Ll6l4jVGCJLjHC9h3OOrHFI87cCIYLvL7x6TzzH5m%2FPgmR0thQvecvp3P5RT1LTqMLBp5g3DieKPnh4BVi"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "d599c5da888c61bb17b5",
@@ -3387,7 +3478,7 @@
         "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzI1KQhqa33JOBI5BB1Cc4Fmi6GOzpbnlBca6HVXD62gA7mFdNYcHbiSsv6IW8TvpGk0isWupfWDuDpOUo9Vt2P3RazmXoLamEIVUdJUNhnVGXugA5BDSLD2haOGlYfvmJ"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "c35402d751fdbbd517e4",
@@ -3415,22 +3506,50 @@
         "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzI1KQhqa33JOBI5BB1Cc4Fmi6GOzpbnlBca6HVXD62gA7mFdNYcHbiSsv6IW8TvpGk0isWupfWDuDpOUo9Vt2P3RazmXoLamEIVUdJUNhnVGXugA5BDSLD2haOGlYfvmJ"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "d57af3d80f499cdf4dcc",
+      "institution": "숭실대학교",
+      "category": "대학",
+      "title": "교원채용 2026학년도 1학기 숭실대학교 산학협력교수 채용 공고(전자정보공학부 IT융합전공)",
+      "url": "https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?category=%EA%B5%90%EC%9B%90%EC%B1%84%EC%9A%A9&f=&keyword=&paged=1&slug=2026%ED%95%99%EB%85%84%EB%8F%84-1%ED%95%99%EA%B8%B0-%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90-%EC%82%B0%ED%95%99%ED%98%91%EB%A0%A5%EA%B5%90%EC%88%98-%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0%EC%A0%84",
+      "published": null,
+      "deadline": "2026-06-16",
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": ". AI 보안 연구와 관련된 특허 확보를 통해 시제품 제품화 업무 수행\n지원자격\n가.「대학교원 자격기준 등에 관한 규정」에 따른 자격 기준을 충족하는 자\n나. 관계 법령 및 본 대학교 규정에 따라 임용에 결격사유가 없는 자\n다. 해당 분야 석사학위 이상 소지",
+      "duties_evidence": "경력 인정 기준\n– 민간 산업체에서 대학에서 담당할 전공분야와 관련된 직무에 전임으로 종사한 경력\n– 대학에서 담당할 전공분야를 국가기관(시설 및 군 경력 포함)에서 당해 전문지식을 필요로 하는 직무에 전임으로 종사한 경력\n– 대학에서 담당할 전공분야를",
+      "status": "마감",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbs9Bua7IOpD4AMRyC32mTFJiZVsoBA%2BtTtMdT5jNimsJtNghWTmEGFF7CKOn5xoXWbh%2FunR9FqvHQwr%2Fspn1cbpsIpH5vqJpMsSqw1%2FSyKHjFdKHZHnBEhjym0SCDIHgIeMzIGy45FWXfmhYWhF8%2Bk9o%3D",
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzI1KQhqa33JOBI5BB1Cc4FoORygSPKhx4InQxK9XnRz%2FnL9Ll6l4jVGCJLjHC9h3OOrHFI87cCIYLvL7x6TzzH5m%2FPgmR0thQvecvp3P5RT1LTqMLBp5g3DieKPnh4BVi",
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzI1KQhqa33JOBI5BB1Cc4Fmi6GOzpbnlBca6HVXD62gA7mFdNYcHbiSsv6IW8TvpGk0isWupfWDuDpOUo9Vt2P3RazmXoLamEIVUdJUNhnVGXugA5BDSLD2haOGlYfvmJ"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
       "change": "신규"
     },
     {
-      "id": "9ef169e7c94f49216dca",
-      "institution": "한국항공대학교",
+      "id": "543e1494dc019fa848b0",
+      "institution": "숭실대학교",
       "category": "대학",
-      "title": "모집·채용 게시판으로",
-      "url": "https://kau.ac.kr/kaulife/recruitment.php",
+      "title": "교원채용 2026학년도 2학기 숭실대학교 강사 및 겸임교수 채용 공고",
+      "url": "https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?category=%EA%B5%90%EC%9B%90%EC%B1%84%EC%9A%A9&f=&keyword=&paged=1&slug=2026%ED%95%99%EB%85%84%EB%8F%84-2%ED%95%99%EA%B8%B0-%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90-%EA%B0%95%EC%82%AC-%EB%B0%8F-%EA%B2%B8%EC%9E%84%EA%B5%90%EC%88%98-%EC%B1%84%EC%9A%A9-%EA%B3%B5",
       "published": null,
       "deadline": null,
       "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
+      "requirements_evidence": "의개설 여건, 폐강 및 교과과정 개편 등에 의해 변경\n될 수 있음\n2. 지원자격\n가. 공통사항\n1)「대학교원 자격기준 등에 관한 규정」에 따른 자격 기준을 충족하는 자\n2) 관계 법령 및 본 대학교 규정에 따라 임용에 결격사유가 없는 자\n3) 임용일 기준 만",
       "duties_evidence": "",
       "status": "확인 필요",
       "employment": "제외 또는 혼합공고",
-      "employment_evidence": "68\n총무팀\n2026-10-07\n768\n454\n2027년 한국항공대학교 정규직 전환형 신규직원 채용(~10/21 까지)\n총무팀\n2026-10-06\n8,510\n총무팀\n2026-10-06\n8,510\n453\n홍보팀 대학 홈페이지 운영 담당(계약직원) 채용\n총무팀",
+      "employment_evidence": "당 기준을 충족하면\n자격기준을 갖춘 것으로 본다.\n나) 원 소속기관에서\n정규직으로\n상시적으로 근무하고 있는\n현직 근로자\n로서\n유사경력\n근무경력이\n3\n년 이상\n인 자\n(무기계약직도 지원 가능)\n※「\n기간제 및 단시간근로자 보호 등에 관한 법률\n」\n제\n2\n조",
       "location_evidence": "",
       "reasons": [
         "기간제 등 제외 조건 포함: 직종별 원문 확인",
@@ -3438,22 +3557,26 @@
         "게시일·마감일의 수집 기간 확인 필요",
         "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
       ],
-      "attachments": [],
-      "first_seen": "2026-11-04T11:56:48.426179+09:00",
-      "change": "변경"
+      "attachments": [
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbs2CBnDJyopYdpnvH1oxH578VR%2FztHni0qok02gukqlkMIu3v1UVW5SM8935qUdWzJ3Mqgp1hItRW50HQ8RqxdlU%3D",
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbs9FuQtK7O2ahi8nM9MmYR4YPqFDUwwxeNn2tpJJooesJgqE2GHH1NiABVCR0EJBuDUhbWBQMRJYdq1BdgOzFgpcKYPy9aF31B5IFm%2FJXB8t2",
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbszUWLC%2BYg73Z3ZQHRaAdslKZ0IW6kq7YnjW1oh4m1XZMbEMRI952akHYvTt7OdUlYeZ0dpRrfHz9IIxq9zp26QdXKrL5jeFUQu7NDqQ8ey51SEgQda1BS4tiCTm8YU%2F1IFkXPfte99QaQiIiWf1lmvst3kPTIvdYWBimviSgGEVTPU8hdYUtLkDy%2F37WDewzd4DQi4xmJA4g4VNwy5xw4Os%3D"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
     },
     {
-      "id": "769c42a6bb2ffa112270",
-      "institution": "한국항공대학교",
+      "id": "a0295da8c975bb5b1c5c",
+      "institution": "숭실대학교",
       "category": "대학",
-      "title": "채용공고(추천채용)",
-      "url": "https://career.kau.ac.kr/ko/recruit",
+      "title": "교원채용 2026-2학기 숭실대학교 교수 초빙 공고(비정년직 전임교원)",
+      "url": "https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?category=%EA%B5%90%EC%9B%90%EC%B1%84%EC%9A%A9&f=&keyword=&paged=1&slug=2026-2%ED%95%99%EA%B8%B0-%EC%88%AD%EC%8B%A4%EB%8C%80%ED%95%99%EA%B5%90-%EA%B5%90%EC%88%98-%EC%B4%88%EB%B9%99-%EA%B3%B5%EA%B3%A0%EB%B9%84%EC%A0%95%EB%85%84%EC%A7%81-%EC%A0%84%EC%9E%84%EA%B5%90-3",
       "published": null,
-      "deadline": null,
+      "deadline": "2026-05-29",
       "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "공지사항\n채용정보\n추천 채용정보\n추천채용Q&A\n취업솔루션(EDUCE)\n직무멘토링\n멘토링\n취업자료실\n대학일자리플러스센터 홍보\n취업률/취업가이드\n취업자료실\n강소기업자료실\n사회초년생 직장적응 교육\n정부청년취업정책\n취업뉴스룸\n커뮤니티\n교내 공지사항\n교외 공지사",
-      "status": "제외",
+      "requirements_evidence": "별임용\n가. 초빙분야\n:\n비정년직 전임교원\n소속\n교원구분\n모집분야\n인원\n필수자격요건\n·\n부여임무\n국문\n[\n영문\n]\nIT대학\n컴퓨터학부\n산학협력중점교원\n반도체특화형\n컴퓨터구조\n[Computer Architecture]\n1\n[지원자격]\n1. 학사학위 이상 소지자",
+      "duties_evidence": "경력 인정 기준\n○\n민간 산업체에서 대학에서 담당할 전공분야와 관련된 직무에 전임으로 종사한 경력\n○\n대학에서 담당할 전공분야를 국가기관\n(\n시설 및 군 경력 포함\n)\n에서 당해 전문지식을 필요로 하는 직무에\n전임으로 종사한 경력\n○\n대학에서 담당할 전",
+      "status": "마감",
       "employment": "제외 또는 혼합공고",
       "employment_evidence": "",
       "location_evidence": "",
@@ -3462,81 +3585,13 @@
         "서울·경기 실제 근무지 확인 필요",
         "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
       ],
-      "attachments": [],
-      "first_seen": "2026-11-04T11:56:48.426179+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "d55ea807206aa19934d8",
-      "institution": "한국항공대학교",
-      "category": "대학",
-      "title": "[온라인특강] 대기업 채용트렌드취업전략 강의자료 '24.3.18",
-      "url": "https://career.kau.ac.kr/ko/dataroom/data/view/12842?p=1",
-      "published": null,
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요"
+      "attachments": [
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbsy5JkNzAzhqMe3ncggxrKE%2BU73NH43m5cVVtjEmZnRKRfp4My%2BssZnP5X0gzQ0GZVFQwiNtHHgly5%2FzlUiwt2NH1b%2Bu4rZVHxGBMUfOyMqApmtprz38qUYAYqcPExNOpoA%3D%3D",
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbs6Z%2BFYe9lZugXbzcDmXASK7Eh2fKPLl6Wov%2FbVyFCfgAuqaGQrgLzE6JkaXrerC%2FtuqQSgWnQEzUd3YwhN6N6TVXOCKukPBaZkiXdfM77GhVDPdHOc2u0thqZGWKqm2xCL5oP7lH9Nos5ke%2FmQH6lVz5gNT8yDIj2DSYhkVONlSLuCG6%2ByxpetFU7ge7qSzLdK1kurvpZPcgrT6S2X9Trnw%3D",
+        "https://scatch.ssu.ac.kr/download.php?data=1iZBAEYP01G24N2v6wVl9s5jGa0smQ8%2B8HVba1YhOwKiKp0Ym%2FP%2FpR0dBOZOTbHzGy%2BTusAioC15PqvrQTvbszdDIBJWbxV5grObgYEvpkMVBUY1bKrBmU1TYUEaIsJ8S%2Bmf2qHA9s1gzJ5auxyl43T3SfWR14GShqVg6NGrY3bYSmhp22r0ttaATBL4p3FScAUIHehiDxyUOQ1FYl9%2F0sW%2FEr0YGNYmigSIv8NUpgdGwbgq4v3l67W9wZZWBpoh"
       ],
-      "attachments": [],
-      "first_seen": "2026-11-04T11:56:48.426179+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "1f1d2951ff65106fac00",
-      "institution": "한국항공대학교",
-      "category": "대학",
-      "title": "학생경력개발팀 계약직원(보훈 취업지원대상자) 채용 (재공고) 1. 채용부문 및 담당업무   가. 채용부문 : 학생경력개발팀 보훈 취업지원대상자  나. 채용직종 : 계약직원  다. 채용인원 : 0명  라. 담당업무 및 자격요건  [담당업무][현장실습 운영담당]    · 교육부 현장실습학기제 교과목 운영    · 현장실습 솔루션(WESS) 운영 관리    · 현장실습 기업 관리    · 장학재단 희망사다리 장학 업무 [취업지원 업무]    · 기업 채용 설명회 및 상담회 운영 지원    · 청년 취업아카데미 프로그램 운영 지원    · 중견기업 채용 프로그램 운영 지원 [부서 일반행정업무]    · 비품 소모품 구입 등 부서 운영 지원    · 기타 행정 업무(재물조사 등)   [자격요건(필수)] - 보훈청 발급 '취업지원대상자 증명서' 제출이 가능한 자   [우대요건] - 대학행정 관련 경력자 - 문서작성 우수자 2. 전형절차: 서류전형 → 면접전형3. 접수기간 및 방법  가. 접수기간: 2026.11.24(화) ~ 2026.11.30(월) 24시    나. 접수방법: 사람인(www.saramin.co.kr) 통한 입사 지원 / 첨부 양식 사용    ※ 입사 지원 링크: 바로가기 클릭   4. 급여: 265만원/월 (3,180만원/연)    ※ 식대 및 각종 복리후생 포함, 퇴직금 별도 5. 기 타 가. 입사지원 서류 허위사실 발견, 건강검진, 성범죄경력조회에서 결격사유 확인 시, 채용확정 이후라도 채용이 취소될 수 있습니다.  나. 계약기간(임용일로부터 1년) 만료 시 근로관계는 종료되며, 재계약 여부는 본교 내부기준 및 인력운영 상황 등을 종합적으로 검토하여 별도로 결정합니다. 다. 기타 자세한 사항은 본교 총무팀 인사담당자 (☎ 02-300-0490)에게 문의하시기 바랍니다. 2026-11-27",
-      "url": "https://kau.ac.kr/kaulife/recruitment.php?mode=read&seq=11524",
-      "published": "2026-11-27",
-      "deadline": "2026-11-30",
-      "role_group": "우선 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "2026-11-27\n작성자\n총무팀\n조회수\n61\n첨부\n1. 채용부문 및 담당업무\n가. 채용부문 : 학생경력개발팀 보훈 취업지원대상자\n나. 채용직종 : 계약직원\n다. 채용인원 : 0명\n라.\n담당업무 및 자격요건\n[담당업무]\n[\n현장실습 운영담당\n]\n·\n교육부",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 추가 검증 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "bfd4ad991a0a0fc3c70f",
-      "institution": "한국항공대학교",
-      "category": "대학",
-      "title": "총무팀 계약직원 채용 1. 채용부문 및 담당업무   가. 채용부문 : 총무팀 계약직원  나. 채용직종 : 계약직원  다. 채용인원 : 0명  라. 담당업무 및 자격요건  [담당업무]  · 인사 및 총무업무 지원  · 부서 업무분장에 따른 기타 일반행정 업무 및 대학이 필요에 따라 부여하는 관련 업무   [우대요건] ·  대학 업무 유경험자 2. 전형절차: 서류전형 → 면접전형3. 접수기간 및 방법  가. 접수기간: 2026.11.27(금) ~ 2026.12.3(목) 24시    나. 접수방법: 사람인(www.saramin.co.kr) 통한 입사 지원 / 첨부 양식 사용    ※ 입사 지원 링크: 바로가기 클릭   4. 급여: 월 265만원(연 3,180만원)    ※ 식대 및 각종 복리후생 포함, 퇴직금 별도 5. 기 타 가. 입사지원 서류 허위사실 발견, 건강검진, 성범죄경력조회에서 결격사유 확인 시, 채용확정 이후라도 채용이 취소될 수 있습니다.  나. 계약기간(임용일로부터 1년) 만료 시 근로관계는 종료되며, 재계약 여부는 본교 내부기준 및 인력운영 상황 등을 종합적으로 검토하여 별도로 결정합니다. 다. 기타 자세한 사항은 본교 총무팀 인사담당자 (☎ 02-300-0490)에게 문의하시기 바랍니다. 2026-11-27",
-      "url": "https://kau.ac.kr/kaulife/recruitment.php?mode=read&seq=11523",
-      "published": "2026-11-27",
-      "deadline": "2026-12-03",
-      "role_group": "우선 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "2026-11-27\n작성자\n총무팀\n조회수\n123\n첨부\n1. 채용부문 및 담당업무\n가. 채용부문 : 총무팀 계약직원\n나. 채용직종 : 계약직원\n다. 채용인원 : 0명\n라.\n담당업무 및 자격요건\n[담당업무]\n· 인사 및 총무업무 지원\n·\n부서 업무분장에 따른 기",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 추가 검증 필요"
-      ],
-      "attachments": [],
-      "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "기존"
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
     },
     {
       "id": "84d58a705e5f5276bc5e",
@@ -3562,31 +3617,6 @@
       "attachments": [],
       "first_seen": "2026-11-20T12:54:12.526472+09:00",
       "change": "기존"
-    },
-    {
-      "id": "133ed3d30aa46bf9b69c",
-      "institution": "가톨릭대학교",
-      "category": "대학",
-      "title": "[학사행정팀] 계약직(일반) 직원 채용공고",
-      "url": "https://www.catholic.ac.kr/ko/service/Job-posting.do?article.offset=0&articleLimit=10&articleNo=278035&mode=view",
-      "published": "2026-11-20",
-      "deadline": "2026-11-27",
-      "role_group": "우선 직무",
-      "requirements_evidence": "약직 직원을 모집하오니 많은 관심과 지원을 바랍니다.\n1. 모집분야 및 지원자격\n채용부서\n직종\n모집인원\n담당직무\n지원자격 및 우대사항\n학사행정팀\n계약직(일반)\n1명\n휴·복학,\n자퇴, 공결\n등\n1. 필수사항\n- 학사학위 이상 소지자(졸업예정 포함)\n2. 우대사",
-      "duties_evidence": "지원을 바랍니다.\n1. 모집분야 및 지원자격\n채용부서\n직종\n모집인원\n담당직무\n지원자격 및 우대사항\n학사행정팀\n계약직(일반)\n1명\n휴·복학,\n자퇴, 공결\n등\n1. 필수사항\n- 학사학위 이상 소지자(졸업예정 포함)\n2. 우대사항\n- 관련 실무 유경험자\n2.",
-      "status": "마감",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "근무지 : 가톨릭대학교 성심교정 학사행정팀(경기도 부천시 지봉로 43)",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=278035&attachNo=227698&mode=download"
-      ],
-      "first_seen": "2026-11-20T12:54:12.526472+09:00",
-      "change": "변경"
     },
     {
       "id": "d3e36e31176677ea0c8c",
@@ -3622,8 +3652,8 @@
       "published": "2026-11-11",
       "deadline": null,
       "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "팀\n등록일 :\n2026.11.11\n조회수 :\n1048\n1.\n모집분야 및 지원자격\n채용부서\n채용분야\n모집인원\n담당직무\n지원자격 및 우대사항\n정보통신개발팀\n계약직(전문)\n(프로젝트 계약직)\n1명\nAI 에이전트 개발자(AI Agent Developer)\n- 대학",
-      "duties_evidence": ":\n1048\n1.\n모집분야 및 지원자격\n채용부서\n채용분야\n모집인원\n담당직무\n지원자격 및 우대사항\n정보통신개발팀\n계약직(전문)\n(프로젝트 계약직)\n1명\nAI 에이전트 개발자(AI Agent Developer)\n- 대학 행정 및 학사 서비스를 지원하는 AI",
+      "requirements_evidence": "팀\n등록일 :\n2026.11.11\n조회수 :\n1102\n1.\n모집분야 및 지원자격\n채용부서\n채용분야\n모집인원\n담당직무\n지원자격 및 우대사항\n정보통신개발팀\n계약직(전문)\n(프로젝트 계약직)\n1명\nAI 에이전트 개발자(AI Agent Developer)\n- 대학",
+      "duties_evidence": ":\n1102\n1.\n모집분야 및 지원자격\n채용부서\n채용분야\n모집인원\n담당직무\n지원자격 및 우대사항\n정보통신개발팀\n계약직(전문)\n(프로젝트 계약직)\n1명\nAI 에이전트 개발자(AI Agent Developer)\n- 대학 행정 및 학사 서비스를 지원하는 AI",
       "status": "확인 필요",
       "employment": "제외 또는 혼합공고",
       "employment_evidence": ": 3,800,000원/月(세전)\n※ 근무 성적 평가 결과에 따라 차기 정규직 채용 시 서류전형 가산점 부여 예정\n­-\n근무시간\n: 주 5일 근무(일 8시간 근무)\n­-\n복리후생\n: 4\n대보험 가입\n,\n부속병원 의료비 감면혜택 등\n­-\n근무장소\n:\n가톨릭대",
@@ -3688,32 +3718,6 @@
       "change": "기존"
     },
     {
-      "id": "9ff783fe69f6621a18d4",
-      "institution": "가톨릭대학교",
-      "category": "대학",
-      "title": "[의류학과] 가톨릭대학교 의류학과 사무조교 채용공고",
-      "url": "https://www.catholic.ac.kr/ko/service/Job-posting.do?article.offset=0&articleLimit=10&articleNo=277588&mode=view",
-      "published": "2026-11-09",
-      "deadline": "2026-11-16",
-      "role_group": "우선 직무",
-      "requirements_evidence": "학과\n등록일 :\n2026.11.09\n조회수 :\n780\n가. 모집분야 및 지원자격\n모집분야\n직종\n모집인원\n지원자격 및 우대사항\n사무조교\n(계약직)\n사무조교\n1명\n<지원자격>\n- 4년제 대학 졸업(예정)자\n- 본교 계약직 직원 임용에 결격사유가 없는 자\n- 남자",
-      "duties_evidence": "",
-      "status": "마감",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "0\n입사지원서 및 개인정보수집이용동의서.hwp\n이전글\n[성심산학협력단] 정규직 신입직원 채용공고\n다음글\n2026학년도 하반기 가톨릭대학교 성심교정 정규직(일반직/기술직) 정기 경력채용 공고 (변경공고)\n목록\nQUICK\nMENU\n대학/대학원\n주요사이트\n관련",
-      "location_evidence": "근무장소 : 가톨릭대학교 성심교정 의류학과 의류준비실 (다솔관 441호)",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=277588&attachNo=227391&mode=download"
-      ],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
       "id": "ac1b5ce6390fa8ca2ddc",
       "institution": "가톨릭대학교",
       "category": "대학",
@@ -3735,33 +3739,7 @@
       ],
       "attachments": [],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "181583932f36cf9251b9",
-      "institution": "가톨릭대학교",
-      "category": "대학",
-      "title": "[물리학과] 계약직 사무조교 채용 공고",
-      "url": "https://www.catholic.ac.kr/ko/service/Job-posting.do?article.offset=0&articleLimit=10&articleNo=277275&mode=view",
-      "published": "2026-10-29",
-      "deadline": "2026-11-08",
-      "role_group": "우선 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "마감",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "사지원서 및 개인정보수집이용동의서 양식.hwp\n이전글\n[성심산학협력단] 정규직 신입직원 채용 최종면접 합격자 명단\n다음글\n[성심산학협력단] 정규직 신입직원 채용공고\n목록\nQUICK\nMENU\n대학/대학원\n주요사이트\n관련 기관\n맨위로가기\n가대인\n트리니티\n사이버",
-      "location_evidence": "근무장소: 가톨릭대학교 성심교정 물리학과",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=277275&attachNo=227036&mode=download"
-      ],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "8f38fc541e7264a197d1",
@@ -3787,6 +3765,605 @@
         "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=277110&attachNo=226916&mode=download"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "133ed3d30aa46bf9b69c",
+      "institution": "가톨릭대학교",
+      "category": "대학",
+      "title": "[학사행정팀] 계약직(일반) 직원 채용공고",
+      "url": "https://www.catholic.ac.kr/ko/service/Job-posting.do?article.offset=0&articleLimit=10&articleNo=278035&mode=view",
+      "published": "2026-11-20",
+      "deadline": "2026-11-27",
+      "role_group": "우선 직무",
+      "requirements_evidence": "약직 직원을 모집하오니 많은 관심과 지원을 바랍니다.\n1. 모집분야 및 지원자격\n채용부서\n직종\n모집인원\n담당직무\n지원자격 및 우대사항\n학사행정팀\n계약직(일반)\n1명\n휴·복학,\n자퇴, 공결\n등\n1. 필수사항\n- 학사학위 이상 소지자(졸업예정 포함)\n2. 우대사",
+      "duties_evidence": "지원을 바랍니다.\n1. 모집분야 및 지원자격\n채용부서\n직종\n모집인원\n담당직무\n지원자격 및 우대사항\n학사행정팀\n계약직(일반)\n1명\n휴·복학,\n자퇴, 공결\n등\n1. 필수사항\n- 학사학위 이상 소지자(졸업예정 포함)\n2. 우대사항\n- 관련 실무 유경험자\n2.",
+      "status": "마감",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "근무지 : 가톨릭대학교 성심교정 학사행정팀(경기도 부천시 지봉로 43)",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=278035&attachNo=227698&mode=download"
+      ],
+      "first_seen": "2026-11-20T12:54:12.526472+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "9ff783fe69f6621a18d4",
+      "institution": "가톨릭대학교",
+      "category": "대학",
+      "title": "[의류학과] 가톨릭대학교 의류학과 사무조교 채용공고",
+      "url": "https://www.catholic.ac.kr/ko/service/Job-posting.do?article.offset=0&articleLimit=10&articleNo=277588&mode=view",
+      "published": "2026-11-09",
+      "deadline": "2026-11-16",
+      "role_group": "우선 직무",
+      "requirements_evidence": "학과\n등록일 :\n2026.11.09\n조회수 :\n829\n가. 모집분야 및 지원자격\n모집분야\n직종\n모집인원\n지원자격 및 우대사항\n사무조교\n(계약직)\n사무조교\n1명\n<지원자격>\n- 4년제 대학 졸업(예정)자\n- 본교 계약직 직원 임용에 결격사유가 없는 자\n- 남자",
+      "duties_evidence": "",
+      "status": "마감",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "0\n입사지원서 및 개인정보수집이용동의서.hwp\n이전글\n[성심산학협력단] 정규직 신입직원 채용공고\n다음글\n2026학년도 하반기 가톨릭대학교 성심교정 정규직(일반직/기술직) 정기 경력채용 공고 (변경공고)\n목록\nQUICK\nMENU\n대학/대학원\n주요사이트\n관련",
+      "location_evidence": "근무장소 : 가톨릭대학교 성심교정 의류학과 의류준비실 (다솔관 441호)",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=277588&attachNo=227391&mode=download"
+      ],
+      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "181583932f36cf9251b9",
+      "institution": "가톨릭대학교",
+      "category": "대학",
+      "title": "[물리학과] 계약직 사무조교 채용 공고",
+      "url": "https://www.catholic.ac.kr/ko/service/Job-posting.do?article.offset=0&articleLimit=10&articleNo=277275&mode=view",
+      "published": "2026-10-29",
+      "deadline": "2026-11-08",
+      "role_group": "우선 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "마감",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "사지원서 및 개인정보수집이용동의서 양식.hwp\n이전글\n[성심산학협력단] 정규직 신입직원 채용 최종면접 합격자 명단\n다음글\n[성심산학협력단] 정규직 신입직원 채용공고\n목록\nQUICK\nMENU\n대학/대학원\n주요사이트\n관련 기관\n맨위로가기\n가대인\n트리니티\n사이버",
+      "location_evidence": "근무장소: 가톨릭대학교 성심교정 물리학과",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.catholic.ac.kr/ko/service/Job-posting.do?articleNo=277275&attachNo=227036&mode=download"
+      ],
+      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "9ef169e7c94f49216dca",
+      "institution": "한국항공대학교",
+      "category": "대학",
+      "title": "모집·채용 게시판으로",
+      "url": "https://kau.ac.kr/kaulife/recruitment.php",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "78\n총무팀\n2026-10-07\n778\n454\n2027년 한국항공대학교 정규직 전환형 신규직원 채용(~10/21 까지)\n총무팀\n2026-10-06\n8,538\n총무팀\n2026-10-06\n8,538\n453\n홍보팀 대학 홈페이지 운영 담당(계약직원) 채용\n총무팀",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-04T11:56:48.426179+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "769c42a6bb2ffa112270",
+      "institution": "한국항공대학교",
+      "category": "대학",
+      "title": "채용공고(추천채용)",
+      "url": "https://career.kau.ac.kr/ko/recruit",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "공지사항\n채용정보\n추천 채용정보\n추천채용Q&A\n취업솔루션(EDUCE)\n직무멘토링\n멘토링\n취업자료실\n대학일자리플러스센터 홍보\n취업률/취업가이드\n취업자료실\n강소기업자료실\n사회초년생 직장적응 교육\n정부청년취업정책\n취업뉴스룸\n커뮤니티\n교내 공지사항\n교외 공지사",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-04T11:56:48.426179+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "d55ea807206aa19934d8",
+      "institution": "한국항공대학교",
+      "category": "대학",
+      "title": "[온라인특강] 대기업 채용트렌드취업전략 강의자료 '24.3.18",
+      "url": "https://career.kau.ac.kr/ko/dataroom/data/view/12842?p=1",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-04T11:56:48.426179+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "1f1d2951ff65106fac00",
+      "institution": "한국항공대학교",
+      "category": "대학",
+      "title": "학생경력개발팀 계약직원(보훈 취업지원대상자) 채용 (재공고) 1. 채용부문 및 담당업무   가. 채용부문 : 학생경력개발팀 보훈 취업지원대상자  나. 채용직종 : 계약직원  다. 채용인원 : 0명  라. 담당업무 및 자격요건  [담당업무][현장실습 운영담당]    · 교육부 현장실습학기제 교과목 운영    · 현장실습 솔루션(WESS) 운영 관리    · 현장실습 기업 관리    · 장학재단 희망사다리 장학 업무 [취업지원 업무]    · 기업 채용 설명회 및 상담회 운영 지원    · 청년 취업아카데미 프로그램 운영 지원    · 중견기업 채용 프로그램 운영 지원 [부서 일반행정업무]    · 비품 소모품 구입 등 부서 운영 지원    · 기타 행정 업무(재물조사 등)   [자격요건(필수)] - 보훈청 발급 '취업지원대상자 증명서' 제출이 가능한 자   [우대요건] - 대학행정 관련 경력자 - 문서작성 우수자 2. 전형절차: 서류전형 → 면접전형3. 접수기간 및 방법  가. 접수기간: 2026.11.24(화) ~ 2026.11.30(월) 24시    나. 접수방법: 사람인(www.saramin.co.kr) 통한 입사 지원 / 첨부 양식 사용    ※ 입사 지원 링크: 바로가기 클릭   4. 급여: 265만원/월 (3,180만원/연)    ※ 식대 및 각종 복리후생 포함, 퇴직금 별도 5. 기 타 가. 입사지원 서류 허위사실 발견, 건강검진, 성범죄경력조회에서 결격사유 확인 시, 채용확정 이후라도 채용이 취소될 수 있습니다.  나. 계약기간(임용일로부터 1년) 만료 시 근로관계는 종료되며, 재계약 여부는 본교 내부기준 및 인력운영 상황 등을 종합적으로 검토하여 별도로 결정합니다. 다. 기타 자세한 사항은 본교 총무팀 인사담당자 (☎ 02-300-0490)에게 문의하시기 바랍니다. 2026-11-27",
+      "url": "https://kau.ac.kr/kaulife/recruitment.php?mode=read&seq=11524",
+      "published": "2026-11-27",
+      "deadline": "2026-11-30",
+      "role_group": "우선 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "2026-11-27\n작성자\n총무팀\n조회수\n87\n첨부\n1. 채용부문 및 담당업무\n가. 채용부문 : 학생경력개발팀 보훈 취업지원대상자\n나. 채용직종 : 계약직원\n다. 채용인원 : 0명\n라.\n담당업무 및 자격요건\n[담당업무]\n[\n현장실습 운영담당\n]\n·\n교육부",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 추가 검증 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-27T13:52:14.902741+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "bfd4ad991a0a0fc3c70f",
+      "institution": "한국항공대학교",
+      "category": "대학",
+      "title": "총무팀 계약직원 채용 1. 채용부문 및 담당업무   가. 채용부문 : 총무팀 계약직원  나. 채용직종 : 계약직원  다. 채용인원 : 0명  라. 담당업무 및 자격요건  [담당업무]  · 인사 및 총무업무 지원  · 부서 업무분장에 따른 기타 일반행정 업무 및 대학이 필요에 따라 부여하는 관련 업무   [우대요건] ·  대학 업무 유경험자 2. 전형절차: 서류전형 → 면접전형3. 접수기간 및 방법  가. 접수기간: 2026.11.27(금) ~ 2026.12.3(목) 24시    나. 접수방법: 사람인(www.saramin.co.kr) 통한 입사 지원 / 첨부 양식 사용    ※ 입사 지원 링크: 바로가기 클릭   4. 급여: 월 265만원(연 3,180만원)    ※ 식대 및 각종 복리후생 포함, 퇴직금 별도 5. 기 타 가. 입사지원 서류 허위사실 발견, 건강검진, 성범죄경력조회에서 결격사유 확인 시, 채용확정 이후라도 채용이 취소될 수 있습니다.  나. 계약기간(임용일로부터 1년) 만료 시 근로관계는 종료되며, 재계약 여부는 본교 내부기준 및 인력운영 상황 등을 종합적으로 검토하여 별도로 결정합니다. 다. 기타 자세한 사항은 본교 총무팀 인사담당자 (☎ 02-300-0490)에게 문의하시기 바랍니다. 2026-11-27",
+      "url": "https://kau.ac.kr/kaulife/recruitment.php?mode=read&seq=11523",
+      "published": "2026-11-27",
+      "deadline": "2026-12-03",
+      "role_group": "우선 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "2026-11-27\n작성자\n총무팀\n조회수\n171\n첨부\n1. 채용부문 및 담당업무\n가. 채용부문 : 총무팀 계약직원\n나. 채용직종 : 계약직원\n다. 채용인원 : 0명\n라.\n담당업무 및 자격요건\n[담당업무]\n· 인사 및 총무업무 지원\n·\n부서 업무분장에 따른 기",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 추가 검증 필요"
+      ],
+      "attachments": [],
+      "first_seen": "2026-11-27T13:52:14.902741+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "31c77b4ac90a0e770914",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "성신여자대학교 제2교학팀(경영학과 재직자 전형 담당자) 계약직원 채용 인사총무팀 조회수 526 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161681/artclView.do",
+      "published": "2026-11-12",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n제2교학팀\n(경영학과\n재직자 전형\n담당자)\n1\n<필수자격>\n- 학사 학위 이상 소지자\n<우대사항>\n- 대학 및 공공기관 업무 유경험자\n- 컴퓨터 활용 능력 우수",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115492/download.do"
+      ],
+      "first_seen": "2026-11-12T12:40:02.383697+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "f5d1ad32c73b74c0887f",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "<상시> 성신여대 대학 교학팀(각 교학팀) 계약직원 채용(2026.11.2.) 인사총무팀 조회수 1128 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161450/artclView.do",
+      "published": "2026-11-02",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "2.)\n캠퍼스\n채용분야\n각 교학팀 담당 단과대학\n채용\n인원\n공통 업무\n지원자격 및 우대사항\n비고\n수정\n캠퍼스\n제\n1\n교학팀\n(\n수정캠퍼스 소속 학과\n(\n부\n))\n인문융합예술대학\n사범대학\n1\n각 교학팀 담당\n단과대학\n,\n학과\n(\n부\n)\n및 유관 대학원\n행정업",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115150/download.do"
+      ],
+      "first_seen": "2026-11-12T12:40:02.383697+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "e07cb5d81fe15e496fa8",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "성신여자대학교 인재개발팀 계약직원 채용 인사총무팀 조회수 625 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161786/artclView.do",
+      "published": "2026-11-16",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n인재개발팀\n1\n<필수자격>\n- 학사학위 이상 소지자\n<우대사항>\n- 본교 25.8월 및 26.2월 졸업자 우대\n- 진로·취업 비교과 운영 및 관리\n- 학생진로종",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115335/download.do"
+      ],
+      "first_seen": "2026-11-18T13:07:15.883350+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "ca61c415d860963cb94c",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "2027학년도 비전임교원(현장실습운영팀 대우교원) 공개채용 교무지원팀 조회수 622 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161766/artclView.do",
+      "published": "2026-11-16",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115320/download.do",
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115332/download.do"
+      ],
+      "first_seen": "2026-11-18T13:07:15.883350+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "3fc94cf9d59d9a6942c7",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "성신여자대학교 입학관리실 입학사정관 채용(계약직) 인사총무팀 조회수 661 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161437/artclView.do",
+      "published": "2026-11-02",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n입학관리실\n입학사정관\n2\n<필수자격>\n- 4년제 대학 학사 학위 이상 취득자\n- 입학사정관 또는 교육 관련 업무\n1년 이상 경력자\n<우대사항>\n- 통계학 및 교",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115118/download.do"
+      ],
+      "first_seen": "2026-11-18T13:07:15.883350+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "23ac81724f91fff38ab5",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "[대학혁신지원사업] 교육과정혁신팀 계약직원 채용 인사총무팀 조회수 819 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161217/artclView.do",
+      "published": "2026-10-23",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n교육과정혁신팀\n1\n<필수자격>\n- 학사 학위 이상 소지자\n<우대사항>\n- 대학혁신지원사업 등 국고지원사업 유경험자\n- 인문사회 또는 자연공학 관련 석사학위 이상",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/114971/download.do"
+      ],
+      "first_seen": "2026-11-18T13:07:15.883350+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "4dd68d3d0b590ea68ce0",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "논산시인사위원회 2026년 제4회 논산시의회 지방임기제공무원 채용시험 시행공고 새글 대학일자리플러스센터 조회수 36 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/161782/artclView.do",
+      "published": "2026-11-16",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115326/download.do",
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115327/download.do"
+      ],
+      "first_seen": "2026-11-18T13:07:15.883350+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "380a300cf5ef25729001",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "성신여자대학교 인권상담소(전문위원) 계약직원 채용 인사총무팀 조회수 512 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161927/artclView.do",
+      "published": "2026-11-19",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n인권상담소\n(전문위원)\n1\n<필수자격>\n-\n석사학위(심리/여성/법률 관련 등) 소지자\n<우대사항>\n- 한국양성평등교육진흥원 위촉 폭력예방교육 전문강사\n- 대학인",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115507/download.do"
+      ],
+      "first_seen": "2026-11-20T12:54:12.526472+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "28297689f54b3288d311",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "전북연구원 2026년 제13차 직원 채용 공고 새글 대학일자리플러스센터 조회수 96 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/161939/artclView.do",
+      "published": "2026-11-19",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115512/download.do",
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115513/download.do"
+      ],
+      "first_seen": "2026-11-20T12:54:12.526472+09:00",
+      "change": "기존"
+    },
+    {
+      "id": "e635d9bf230043f344ff",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "<마감> 성신여자대학교 국제교육원운영팀(크로아티아 리예카 세종학당) 계약직원 채용 인사총무팀 조회수 997 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161374/artclView.do",
+      "published": "2026-10-29",
+      "deadline": null,
+      "role_group": "우선 직무",
+      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n국제교육원운영팀\n*세종학당 파견\n(크로아티아 리예카)\n1\n<필수자격>\n- 영어 또는 크로아티아어 가능자\n- 한국어교원자격증 소지자\n- 크로아티아 취업 비자 발급",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115112/download.do"
+      ],
+      "first_seen": "2026-11-24T15:57:01.827048+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "bf740001a0827ff1cc6c",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "재단법인 산청축제관광재단 팀원 공개채용 공고 새글 대학일자리플러스센터 조회수 60 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162111/artclView.do",
+      "published": "2026-11-25",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "마감일 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115632/download.do",
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115633/download.do"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "9fe543382ee9bc439c4e",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "학교법인 세그루학원 2027학년도 신규교사 채용 공고 새글 대학일자리플러스센터 조회수 69 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162108/artclView.do",
+      "published": "2026-11-25",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "마감일 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115629/download.do"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "960f866b05d1ed2c900d",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "제주특별자치도 2026년 제2회 제주시설관리공단 직원 경력경쟁채용 공고 새글 대학일자리플러스센터 조회수 61 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162107/artclView.do",
+      "published": "2026-11-25",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "마감일 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115628/download.do"
+      ],
+      "first_seen": "2026-11-26T13:44:58.542541+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "5d5772518c498b33d77b",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "여수시 2027년도 여수시 도시재생지원센터 기간제근로자 채용 공고 새글 대학일자리플러스센터 조회수 59 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162106/artclView.do",
+      "published": "2026-11-25",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115626/download.do",
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115627/download.do"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
+      "change": "신규"
+    },
+    {
+      "id": "13fc0dc53eb072b41484",
+      "institution": "성신여자대학교",
+      "category": "대학",
+      "title": "한국통계정보원 기간제 근로자 채용공고(통계데이터센터 운영) 새글 대학일자리플러스센터 조회수 49 ※첨부파일",
+      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162105/artclView.do",
+      "published": "2026-11-25",
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "제외",
+      "employment": "제외 또는 혼합공고",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "서울·경기 실제 근무지 확인 필요",
+        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
+      ],
+      "attachments": [
+        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115625/download.do"
+      ],
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
       "change": "신규"
     },
     {
@@ -3801,11 +4378,11 @@
       "requirements_evidence": "",
       "duties_evidence": "",
       "status": "확인 필요",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "결정\n경력 12~15년\n2026-12-13\n유한크린산업 천안점\n배송기사 정규직/계약직 모집 - 경력\n충남 > 아산시\n면접후 결정\n경력무관\n2026-12-28\n에스제이월드주식회사\n면세점 유통업체 영업 관리 경력직 충원\n서울 > 강동구\n면접후 결정\n경력3년↑",
+      "employment": "확인 필요",
+      "employment_evidence": "",
       "location_evidence": "",
       "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
+        "정규직 근거 없음",
         "서울·경기 실제 근무지 확인 필요",
         "게시일·마감일의 수집 기간 확인 필요",
         "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
@@ -3894,7 +4471,7 @@
       "id": "d39424103ee8797b62b7",
       "institution": "경기대학교",
       "category": "대학",
-      "title": "모집기간\n\t            \t\n\t            \t\t\n\t            \t\tD-5 [창업지원단] 창업지원단 전문연구(보조)원 채용 공고(2027.01.01.부) 인원 1명 접수 2026.11.24\n            \t~\n            \t2026.12.03 근무 2027-01-01 부터",
+      "title": "모집기간\n\t            \t\n\t            \t\t\n\t            \t\tD-4 [창업지원단] 창업지원단 전문연구(보조)원 채용 공고(2027.01.01.부) 인원 1명 접수 2026.11.24\n            \t~\n            \t2026.12.03 근무 2027-01-01 부터",
       "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do?bbsNo=683&key=5142&nttNo=627319",
       "published": "2027-01-01",
       "deadline": "2026-12-03",
@@ -3942,7 +4519,7 @@
         "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990602"
       ],
       "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "변경"
+      "change": "기존"
     },
     {
       "id": "73d5ab2752f83fbff790",
@@ -3969,7 +4546,7 @@
         "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990119"
       ],
       "first_seen": "2026-11-27T13:52:14.902741+09:00",
-      "change": "변경"
+      "change": "기존"
     },
     {
       "id": "ae441a4c98a6e5bd04aa",
@@ -3977,6 +4554,85 @@
       "category": "대학",
       "title": "[창업지원단] 창업지원단 전문연구(보조)원 채용 공고(2027.01.01.부)",
       "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do;jsessionid=BC05DC0000DA6AED23E807ED437A3612?bbsNo=683&key=5142&nttNo=627319&pageUnit=10&searchCnd=all",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990602",
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990601"
+      ],
+      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "a36a94027997decf1307",
+      "institution": "경기대학교",
+      "category": "대학",
+      "title": "[자유교양대학] 교양교육연구센터 대학혁신지원사업 전문연구원 신규채용 (2026.12.01.부)",
+      "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do;jsessionid=BC05DC0000DA6AED23E807ED437A3612?bbsNo=683&key=5142&nttNo=627050&pageUnit=10&searchCnd=all",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "",
+      "reasons": [
+        "정규직 근거 없음",
+        "서울·경기 실제 근무지 확인 필요",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990118",
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990119"
+      ],
+      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "8b2239fd88177380483d",
+      "institution": "경기대학교",
+      "category": "대학",
+      "title": "[2027.3.1.부 조교채용] 지식재산학전공 조교 모집",
+      "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do;jsessionid=BC05DC0000DA6AED23E807ED437A3612?bbsNo=683&key=5142&nttNo=627048&pageUnit=10&searchCnd=all",
+      "published": null,
+      "deadline": null,
+      "role_group": "기타·직무 확인 필요",
+      "requirements_evidence": "다.\n1. 모집인원 : 1명\n2. 지원기간 : 11월 20일(금)\n3. 지원자격 : 졸업자 또는 2027년 2월 졸업예정자\n4. 지원방법 : 이메일접수 (lant0411@naver.com)\n5. 지원서류 : 입사지원서 (사진 1매 첨부, 비상연락처 기재) 1",
+      "duties_evidence": "",
+      "status": "확인 필요",
+      "employment": "확인 필요",
+      "employment_evidence": "",
+      "location_evidence": "근무처 : 경기대학교 수원캠퍼스 4강의동(예지관) 4105A 지식재산학전공 사무실",
+      "reasons": [
+        "정규직 근거 없음",
+        "게시일·마감일의 수집 기간 확인 필요"
+      ],
+      "attachments": [
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990115"
+      ],
+      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "change": "변경"
+    },
+    {
+      "id": "95dc675beb6d6d9ff604",
+      "institution": "경기대학교",
+      "category": "대학",
+      "title": "[창업지원단] 창업지원단 전문연구(보조)원 채용 공고(2027.01.01.부)",
+      "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do;jsessionid=BF939BC9E30491E5FF11CF725592DFCC?bbsNo=683&key=5142&nttNo=627319&pageUnit=10&searchCnd=all",
       "published": "2027-01-01",
       "deadline": null,
       "role_group": "기타·직무 확인 필요",
@@ -3992,62 +4648,10 @@
         "게시일이 미래"
       ],
       "attachments": [
-        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990602",
-        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990601"
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990601",
+        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990602"
       ],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "a36a94027997decf1307",
-      "institution": "경기대학교",
-      "category": "대학",
-      "title": "[자유교양대학] 교양교육연구센터 대학혁신지원사업 전문연구원 신규채용 (2026.12.01.부)",
-      "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do;jsessionid=BC05DC0000DA6AED23E807ED437A3612?bbsNo=683&key=5142&nttNo=627050&pageUnit=10&searchCnd=all",
-      "published": "2026-12-01",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일이 미래"
-      ],
-      "attachments": [
-        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990119",
-        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990118"
-      ],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "8b2239fd88177380483d",
-      "institution": "경기대학교",
-      "category": "대학",
-      "title": "[2027.3.1.부 조교채용] 지식재산학전공 조교 모집",
-      "url": "https://www.kyonggi.ac.kr/www/selectBbsNttView.do;jsessionid=BC05DC0000DA6AED23E807ED437A3612?bbsNo=683&key=5142&nttNo=627048&pageUnit=10&searchCnd=all",
-      "published": "2027-03-01",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "다.\n1. 모집인원 : 1명\n2. 지원기간 : 11월 20일(금)\n3. 지원자격 : 졸업자 또는 2027년 2월 졸업예정자\n4. 지원방법 : 이메일접수 (lant0411@naver.com)\n5. 지원서류 : 입사지원서 (사진 1매 첨부, 비상연락처 기재) 1",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "근무처 : 경기대학교 수원캠퍼스 4강의동(예지관) 4105A 지식재산학전공 사무실",
-      "reasons": [
-        "정규직 근거 없음",
-        "게시일이 미래"
-      ],
-      "attachments": [
-        "https://www.kyonggi.ac.kr/www/downloadBbsFile.do?atchmnflNo=990115"
-      ],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
+      "first_seen": "2026-11-29T12:33:52.872646+09:00",
       "change": "신규"
     },
     {
@@ -4556,7 +5160,7 @@
         "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "5d10fb7ec44de334220f",
@@ -4582,7 +5186,7 @@
         "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "111cd3a8652933683a3c",
@@ -4608,7 +5212,7 @@
         "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "9a167fd823eea3e6ec58",
@@ -4635,7 +5239,7 @@
         "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "7eef2a727e02b7518d6d",
@@ -4661,7 +5265,7 @@
         "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     },
     {
       "id": "fb1718561b882106611c",
@@ -4687,380 +5291,6 @@
         "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
       ],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "2c9233e109aa4b896791",
-      "institution": "서울과학기술대학교",
-      "category": "대학",
-      "title": "서울과학기술대학교 국제대학 초빙교수 공개채용 공고(2026년 3차) 2026-3 SeoulTech_Announcement of Recruitment_for Invited Professor",
-      "url": "https://www.seoultech.ac.kr/service/info/recruit?allboard=false&bidx=898225&bnum=3601&cate=10&do=commonview&nowpage=1&nowpage=1&qidx=3601&searchtext=&searchtype=-1",
-      "published": "2026-11-27",
-      "deadline": "2026-12-04",
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "http://www.seoultech.ac.kr/storage/www/intro/uvstat/rules/2019guide.pdf"
-      ],
-      "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
-    },
-    {
-      "id": "31c77b4ac90a0e770914",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "성신여자대학교 제2교학팀(경영학과 재직자 전형 담당자) 계약직원 채용 인사총무팀 조회수 514 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161681/artclView.do",
-      "published": "2026-11-12",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n제2교학팀\n(경영학과\n재직자 전형\n담당자)\n1\n<필수자격>\n- 학사 학위 이상 소지자\n<우대사항>\n- 대학 및 공공기관 업무 유경험자\n- 컴퓨터 활용 능력 우수",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115492/download.do"
-      ],
-      "first_seen": "2026-11-12T12:40:02.383697+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "f5d1ad32c73b74c0887f",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "<상시> 성신여대 대학 교학팀(각 교학팀) 계약직원 채용(2026.11.2.) 인사총무팀 조회수 1109 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161450/artclView.do",
-      "published": "2026-11-02",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "2.)\n캠퍼스\n채용분야\n각 교학팀 담당 단과대학\n채용\n인원\n공통 업무\n지원자격 및 우대사항\n비고\n수정\n캠퍼스\n제\n1\n교학팀\n(\n수정캠퍼스 소속 학과\n(\n부\n))\n인문융합예술대학\n사범대학\n1\n각 교학팀 담당\n단과대학\n,\n학과\n(\n부\n)\n및 유관 대학원\n행정업",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115150/download.do"
-      ],
-      "first_seen": "2026-11-12T12:40:02.383697+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "e07cb5d81fe15e496fa8",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "성신여자대학교 인재개발팀 계약직원 채용 인사총무팀 조회수 607 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161786/artclView.do",
-      "published": "2026-11-16",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n인재개발팀\n1\n<필수자격>\n- 학사학위 이상 소지자\n<우대사항>\n- 본교 25.8월 및 26.2월 졸업자 우대\n- 진로·취업 비교과 운영 및 관리\n- 학생진로종",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115335/download.do"
-      ],
-      "first_seen": "2026-11-18T13:07:15.883350+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "ca61c415d860963cb94c",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "2027학년도 비전임교원(현장실습운영팀 대우교원) 공개채용 교무지원팀 조회수 603 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161766/artclView.do",
-      "published": "2026-11-16",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115320/download.do",
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115332/download.do"
-      ],
-      "first_seen": "2026-11-18T13:07:15.883350+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "3fc94cf9d59d9a6942c7",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "성신여자대학교 입학관리실 입학사정관 채용(계약직) 인사총무팀 조회수 648 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161437/artclView.do",
-      "published": "2026-11-02",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n입학관리실\n입학사정관\n2\n<필수자격>\n- 4년제 대학 학사 학위 이상 취득자\n- 입학사정관 또는 교육 관련 업무\n1년 이상 경력자\n<우대사항>\n- 통계학 및 교",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115118/download.do"
-      ],
-      "first_seen": "2026-11-18T13:07:15.883350+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "23ac81724f91fff38ab5",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "[대학혁신지원사업] 교육과정혁신팀 계약직원 채용 인사총무팀 조회수 809 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161217/artclView.do",
-      "published": "2026-10-23",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n교육과정혁신팀\n1\n<필수자격>\n- 학사 학위 이상 소지자\n<우대사항>\n- 대학혁신지원사업 등 국고지원사업 유경험자\n- 인문사회 또는 자연공학 관련 석사학위 이상",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/114971/download.do"
-      ],
-      "first_seen": "2026-11-18T13:07:15.883350+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "4dd68d3d0b590ea68ce0",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "논산시인사위원회 2026년 제4회 논산시의회 지방임기제공무원 채용시험 시행공고 새글 대학일자리플러스센터 조회수 36 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/161782/artclView.do",
-      "published": "2026-11-16",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115326/download.do",
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115327/download.do"
-      ],
-      "first_seen": "2026-11-18T13:07:15.883350+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "380a300cf5ef25729001",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "성신여자대학교 인권상담소(전문위원) 계약직원 채용 인사총무팀 조회수 502 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161927/artclView.do",
-      "published": "2026-11-19",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n인권상담소\n(전문위원)\n1\n<필수자격>\n-\n석사학위(심리/여성/법률 관련 등) 소지자\n<우대사항>\n- 한국양성평등교육진흥원 위촉 폭력예방교육 전문강사\n- 대학인",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115507/download.do"
-      ],
-      "first_seen": "2026-11-20T12:54:12.526472+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "28297689f54b3288d311",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "전북연구원 2026년 제13차 직원 채용 공고 새글 대학일자리플러스센터 조회수 96 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/161939/artclView.do",
-      "published": "2026-11-19",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "게시일·마감일의 수집 기간 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115512/download.do",
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115513/download.do"
-      ],
-      "first_seen": "2026-11-20T12:54:12.526472+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "e635d9bf230043f344ff",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "<마감> 성신여자대학교 국제교육원운영팀(크로아티아 리예카 세종학당) 계약직원 채용 인사총무팀 조회수 988 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/161374/artclView.do",
-      "published": "2026-10-29",
-      "deadline": null,
-      "role_group": "우선 직무",
-      "requirements_evidence": "리보기\n▶\n인터넷접수 바로가기\n1. 채용분야 및 업무 등\n채용분야\n인원\n지원자격 및 우대사항\n업무\n국제교육원운영팀\n*세종학당 파견\n(크로아티아 리예카)\n1\n<필수자격>\n- 영어 또는 크로아티아어 가능자\n- 한국어교원자격증 소지자\n- 크로아티아 취업 비자 발급",
-      "duties_evidence": "",
-      "status": "제외",
-      "employment": "제외 또는 혼합공고",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "기간제 등 제외 조건 포함: 직종별 원문 확인",
-        "서울·경기 실제 근무지 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3207/115112/download.do"
-      ],
-      "first_seen": "2026-11-24T15:57:01.827048+09:00",
-      "change": "변경"
-    },
-    {
-      "id": "bf740001a0827ff1cc6c",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "재단법인 산청축제관광재단 팀원 공개채용 공고 새글 대학일자리플러스센터 조회수 42 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162111/artclView.do",
-      "published": "2026-11-25",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "마감일 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115632/download.do",
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115633/download.do"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "9fe543382ee9bc439c4e",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "학교법인 세그루학원 2027학년도 신규교사 채용 공고 새글 대학일자리플러스센터 조회수 41 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162108/artclView.do",
-      "published": "2026-11-25",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "마감일 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115629/download.do"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
-      "change": "기존"
-    },
-    {
-      "id": "960f866b05d1ed2c900d",
-      "institution": "성신여자대학교",
-      "category": "대학",
-      "title": "제주특별자치도 2026년 제2회 제주시설관리공단 직원 경력경쟁채용 공고 새글 대학일자리플러스센터 조회수 37 ※첨부파일",
-      "url": "https://www.sungshin.ac.kr/bbs/main_kor/3183/162107/artclView.do",
-      "published": "2026-11-25",
-      "deadline": null,
-      "role_group": "기타·직무 확인 필요",
-      "requirements_evidence": "",
-      "duties_evidence": "",
-      "status": "확인 필요",
-      "employment": "확인 필요",
-      "employment_evidence": "",
-      "location_evidence": "",
-      "reasons": [
-        "정규직 근거 없음",
-        "서울·경기 실제 근무지 확인 필요",
-        "마감일 확인 필요",
-        "본문 영역 자동 분리 불가: 공통 문구 혼입 가능"
-      ],
-      "attachments": [
-        "https://www.sungshin.ac.kr/bbs/main_kor/3183/115628/download.do"
-      ],
-      "first_seen": "2026-11-26T13:44:58.542541+09:00",
       "change": "기존"
     },
     {
@@ -5430,7 +5660,7 @@
       ],
       "attachments": [],
       "first_seen": "2026-11-28T13:36:31.862035+09:00",
-      "change": "신규"
+      "change": "기존"
     }
   ],
   "sources": [
@@ -5452,12 +5682,17 @@
     },
     {
       "institution": "가천대학교",
-      "state": "확인 필요",
-      "pages": 1,
+      "state": "접속 실패",
+      "pages": 0,
       "candidates": 0,
       "parsed": 0,
       "javascript_links": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.gachon.ac.kr/",
+          "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.gachon.ac.kr/\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "limit_reached": false,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -5499,7 +5734,7 @@
       "state": "부분 실패",
       "pages": 8,
       "candidates": 27,
-      "parsed": 10,
+      "parsed": 12,
       "javascript_links": 0,
       "errors": [
         {
@@ -5511,12 +5746,16 @@
     },
     {
       "institution": "경기대학교",
-      "state": "부분 확인",
+      "state": "부분 실패",
       "pages": 8,
-      "candidates": 10,
-      "parsed": 10,
+      "candidates": 13,
+      "parsed": 11,
       "javascript_links": 0,
-      "errors": [],
+      "errors": [
+        {
+          "error": "120초 탐색 예산 도달: 일부 상세 미확인"
+        }
+      ],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -5576,35 +5815,23 @@
     },
     {
       "institution": "국민대학교",
-      "state": "부분 실패",
+      "state": "부분 확인",
       "pages": 8,
       "candidates": 6,
-      "parsed": 3,
+      "parsed": 6,
       "javascript_links": 1,
-      "errors": [
-        {
-          "url": "http://research.kookmin.ac.kr/information/application/",
-          "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"http://research.kookmin.ac.kr/information/application/\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "error": "120초 탐색 예산 도달: 일부 상세 미확인"
-        }
-      ],
+      "errors": [],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
     {
       "institution": "단국대학교",
       "state": "부분 실패",
-      "pages": 5,
+      "pages": 6,
       "candidates": 0,
       "parsed": 0,
       "javascript_links": 10,
       "errors": [
-        {
-          "url": "https://www.dankook.ac.kr/web/kor/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD",
-          "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.dankook.ac.kr/web/kor/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD\", waiting until \"domcontentloaded\"\n"
-        },
         {
           "url": "https://apply.dankook.ac.kr/",
           "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://apply.dankook.ac.kr/\", waiting until \"domcontentloaded\"\n"
@@ -5681,17 +5908,12 @@
     },
     {
       "institution": "분당서울대학교병원",
-      "state": "부분 실패",
+      "state": "부분 확인",
       "pages": 8,
       "candidates": 9,
-      "parsed": 8,
+      "parsed": 9,
       "javascript_links": 3,
-      "errors": [
-        {
-          "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273183&systemKindCode=MRS2",
-          "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://snubh.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273183&systemKindCode=MRS2\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
+      "errors": [],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -5719,12 +5941,16 @@
     },
     {
       "institution": "삼성서울병원",
-      "state": "부분 확인",
+      "state": "부분 실패",
       "pages": 8,
-      "candidates": 10,
-      "parsed": 10,
+      "candidates": 9,
+      "parsed": 7,
       "javascript_links": 6,
-      "errors": [],
+      "errors": [
+        {
+          "error": "120초 탐색 예산 도달: 일부 상세 미확인"
+        }
+      ],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -5742,12 +5968,12 @@
     {
       "institution": "서강대학교",
       "state": "확인 필요",
-      "pages": 1,
+      "pages": 8,
       "candidates": 0,
       "parsed": 0,
       "javascript_links": 0,
       "errors": [],
-      "limit_reached": false,
+      "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
     {
@@ -5755,7 +5981,7 @@
       "state": "부분 실패",
       "pages": 8,
       "candidates": 26,
-      "parsed": 25,
+      "parsed": 24,
       "javascript_links": 0,
       "errors": [
         {
@@ -5767,21 +5993,12 @@
     },
     {
       "institution": "서울대학교",
-      "state": "부분 실패",
+      "state": "부분 확인",
       "pages": 8,
-      "candidates": 10,
+      "candidates": 9,
       "parsed": 9,
       "javascript_links": 0,
-      "errors": [
-        {
-          "url": "https://admission.snu.ac.kr/graduate/vocational-contract-program/notice",
-          "error": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://admission.snu.ac.kr/graduate/vocational-contract-program/notice\nCall log:\n  - navigating to \"https://admission.snu.ac.kr/graduate/vocational-contract-program/notice\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.snu.ac.kr/snunow/notice/job-openings?bbsidx=180014&md=v",
-          "error": "RuntimeError: HTTP 404"
-        }
-      ],
+      "errors": [],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -5828,7 +6045,7 @@
       "state": "부분 실패",
       "pages": 8,
       "candidates": 24,
-      "parsed": 14,
+      "parsed": 15,
       "javascript_links": 0,
       "errors": [
         {
@@ -5840,24 +6057,12 @@
     },
     {
       "institution": "성신여자대학교",
-      "state": "부분 실패",
-      "pages": 7,
-      "candidates": 16,
-      "parsed": 13,
+      "state": "부분 확인",
+      "pages": 8,
+      "candidates": 15,
+      "parsed": 15,
       "javascript_links": 0,
-      "errors": [
-        {
-          "url": "https://www.sungshin.ac.kr/main_kor/11116/subview.do",
-          "error": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.sungshin.ac.kr/main_kor/11116/subview.do\nCall log:\n  - navigating to \"https://www.sungshin.ac.kr/main_kor/11116/subview.do\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.sungshin.ac.kr/bbs/main_kor/3207/160740/artclView.do",
-          "error": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.sungshin.ac.kr/bbs/main_kor/3207/160740/artclView.do\nCall log:\n  - navigating to \"https://www.sungshin.ac.kr/bbs/main_kor/3207/160740/artclView.do\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "error": "120초 탐색 예산 도달: 일부 상세 미확인"
-        }
-      ],
+      "errors": [],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -5888,7 +6093,7 @@
       "state": "부분 실패",
       "pages": 5,
       "candidates": 35,
-      "parsed": 27,
+      "parsed": 30,
       "javascript_links": 0,
       "errors": [
         {
@@ -5965,17 +6170,12 @@
     },
     {
       "institution": "이화여자대학교",
-      "state": "부분 실패",
+      "state": "부분 확인",
       "pages": 8,
-      "candidates": 4,
+      "candidates": 3,
       "parsed": 3,
       "javascript_links": 0,
-      "errors": [
-        {
-          "url": "https://www.ewha.ac.kr/ewha/news/notice.do?article.offset=0&articleLimit=10&articleNo=368177&mode=view&no=344",
-          "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.ewha.ac.kr/ewha/news/notice.do?article.offset=0&articleLimit=10&articleNo=368177&mode=view&no=344\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
+      "errors": [],
       "limit_reached": true,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -6008,12 +6208,17 @@
     },
     {
       "institution": "중앙대학교",
-      "state": "부분 확인",
-      "pages": 7,
+      "state": "부분 실패",
+      "pages": 6,
       "candidates": 1,
       "parsed": 1,
-      "javascript_links": 34,
-      "errors": [],
+      "javascript_links": 26,
+      "errors": [
+        {
+          "url": "http://public.cau.ac.kr/04_pov/pov_02a.php",
+          "error": "TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"http://public.cau.ac.kr/04_pov/pov_02a.php\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "limit_reached": false,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
@@ -6091,12 +6296,12 @@
     {
       "institution": "한국항공대학교",
       "state": "부분 확인",
-      "pages": 8,
+      "pages": 1,
       "candidates": 5,
       "parsed": 5,
-      "javascript_links": 1,
+      "javascript_links": 0,
       "errors": [],
-      "limit_reached": true,
+      "limit_reached": false,
       "note": "결과 0건은 공고 부재를 확정하지 않습니다."
     },
     {
@@ -6217,7 +6422,7 @@
       "query": "제2판교테크노밸리 직원 채용",
       "group": "company_discovery",
       "state": "검색 응답 확인",
-      "hits": 10,
+      "hits": 7,
       "errors": []
     },
     {

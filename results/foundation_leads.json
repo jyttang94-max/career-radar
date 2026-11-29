@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-28T13:36:29.884228+09:00",
+  "run_at": "2026-11-29T12:33:51.065929+09:00",
   "leads": [
     {
       "id": "84f4bb76bdfcff30f1ee",
@@ -18,6 +18,16 @@
       "published": "2026-11-28T12:06:31+09:00",
       "source": "SNS 타임즈",
       "first_seen": "2026-11-28T13:36:29.884228+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "c72494d1527611b72e7b",
+      "title": "씨에스글로벌·저스피스재단, 청년 예술가 지원 프로그램 출범 - 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12YXkwYzdiaGdaT0tMYV9pWS1KS1ZQTXRaM0pwQnYxZlZ4akRyUGZCOThCdV9BUzFkRkhTdXNKZjIxU3FsSkcwUEtMb1dQVHdwSDFRaEcxcHRnSDF2M1pMVVotWkFqcng2SURqbjM5cGNJcW8?oc=5",
+      "published": "2026-11-27T15:36:58+09:00",
+      "source": "스페셜타임스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
@@ -179,7 +189,7 @@
       "source": "뉴시스",
       "first_seen": "2026-11-24T15:57:00.154080+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 장학재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "7d02a09cf53ea4f07002",
@@ -239,7 +249,7 @@
       "source": "K-Classic News",
       "first_seen": "2026-11-26T13:44:56.796176+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "3327d494bce1540ed80a",
@@ -302,6 +312,16 @@
       "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
+      "id": "9888d9e52daae8858204",
+      "title": "섬산련 장학재단, 장학생 25명과 멘토링 학술캠프 - 한국섬유신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04Vm1RWGpEQ3hqbWxwNm9sTTEwNmJoUFV4U040Sl9zUUxnVUJtbEtDYUpPR3pUeW9TYl9nOU5YT3VHRlNKYUlCbUFndUkwcEhLT3d5ZnU2TDYzaGgyYmRFWHNJSlBnX0RU?oc=5",
+      "published": "2026-11-20T10:55:14+09:00",
+      "source": "한국섬유신문",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 장학재단 (설립 OR 출범) when:3y"
+    },
+    {
       "id": "18929849f1b6215b818a",
       "title": "섬산련 장학재단 ‘멘토링 학술캠프’ 성료 - TIN뉴스",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpbE0wX3NGcTByNU56UXRGTS1jUmQzLTJlOWZtdFhlRFRkd3Q0TmNXclhaZEV5REEzQVhtTldySEJudXlnQVE?oc=5",
@@ -318,6 +338,16 @@
       "published": "2026-11-20T09:34:07+09:00",
       "source": "연합뉴스",
       "first_seen": "2026-11-26T13:44:56.796176+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "147d0b556b8533f902fa",
+      "title": "용산구, 아모레퍼시픽·용산문화재단과 지역 상생 맞손 - 저스트 이코노믹스",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwenZHYUpCMzQzTUFZWDBGN3ZsVTdkMG1lTVBUbFlrcGRiSk1uY0pINEZGenZtR3ZWSERnZ09uRFBxZUpubEduRmZIMGZOU0hZRDhwS0wtVFB0dmVTZ3lr?oc=5",
+      "published": "2026-11-20T09:13:42+09:00",
+      "source": "저스트 이코노믹스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
@@ -339,7 +369,7 @@
       "source": "주간현대",
       "first_seen": "2026-11-22T11:55:56.583105+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "bacbbd817b526565b295",
@@ -519,7 +549,7 @@
       "source": "뉴스밸류",
       "first_seen": "2026-11-18T13:07:14.256136+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "58cd4b09e32698033041",
@@ -529,7 +559,7 @@
       "source": "월요신문",
       "first_seen": "2026-11-18T13:07:14.256136+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "0348e2bb0f8c4861833a",
@@ -552,6 +582,16 @@
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
+      "id": "f630ecc23480643db0b7",
+      "title": "CJ문화재단, 한국예술경영학회서 설립 20주년 창작자 지원 성과 발표 - KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMVMtcm9GZEhvdlgwSWpnNWtqZWp1Mkx3enZOZ3dqVUhPYUhmSlMwcFkzc0FYV0hkWEhOTzZkR2I2SUJXbWlRU1gxZlNvblNtcElxN1FPNNIBU0FVX3lxTE1jZkhzZUZvaWJfa1lPS0pwbVVVWnEzaHoydkRBelVTelp5cFV1dHVZWFl0Rm9QY2hfejlSbjdnTnhOZTdRZml2TnV1MkJFZmNWa3Uw?oc=5",
+      "published": "2026-11-16T14:06:23+09:00",
+      "source": "KPI뉴스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
       "id": "63039ab26fe378fb6131",
       "title": "설립 20주년 CJ문화재단, 젊은 창작자에 917억 후원 - 남다른디테일",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wT3hmeVlKTnJUVkxQM3VaT3VMSWNJdG5FQ3VtalFSaEZsOHhIaWJiZ20tQzZfTmFoLTNnY3I2Q0dPQQ?oc=5",
@@ -559,7 +599,7 @@
       "source": "남다른디테일",
       "first_seen": "2026-11-16T11:36:55.051454+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "1ea9de53815fa7b3fd31",
@@ -759,7 +799,7 @@
       "source": "문화일보",
       "first_seen": "2026-11-11T11:35:56.254386+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "fa4cf29e581bcdb9f5b3",
@@ -899,7 +939,7 @@
       "source": "데일리한국",
       "first_seen": "2026-11-14T11:56:45.387179+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "5308fa901b6bb9af0268",
@@ -945,9 +985,39 @@
       "id": "dc81f9f6af3df46031a8",
       "title": "\"문화예술 후원 앞장\" 롯데문화재단, '2026 메세나대상' 수상 - 뉴데일리",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2VW9mdXdyVkVLRlFqaGdmcWtnWWNPN3U3cnNsVV9FN3RtWHk3dl9oRHpZYjdMRmk5Yy04NGktbUxzcjJJVFBWbW92UnVOUFlLSFEyOExxTlpBN3BtM1oxcHl1djFJR1lscVJUNm55a2duenl6QkZhVlg5a9IBgAFBVV95cUxQY2VwOVlDVG03c25TV2FPLTg4SDh5SnRTeTlfbER0SVVkNDFYeUVVckRUT0t6WEhlQnYySkVkLXpHQ2pQMnMwbDBjQ3VaYm15SGJycGdxTEFESGhpOEJ5VEJESC1UVlpsbTZ5VUd1blVVWWRqVk5wb2FSSnBQVlA1QQ?oc=5",
-      "published": "2026-11-10T16:32:00+09:00",
+      "published": "2026-11-10T17:00:00+09:00",
       "source": "뉴데일리",
       "first_seen": "2026-11-13T12:15:08.381170+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "4798ac03b6b869987262",
+      "title": "천안시복지재단 창립 10주년…‘나눔의 주역’ 36명·단체에 감사와 영예 - 충청매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVWtKb3lGYjlGM08xLURvbjJsd1FQNXFUcXczbzdQNUhwcEpXRWFvZTVCMHpWN04zVmxBWVM1UUJWSzJaX2UySVpwVFlkR3ZuZXdkZ2hBb2tSYlk5TklXUy1ZZE84YjZ1YkE?oc=5",
+      "published": "2026-11-10T17:00:00+09:00",
+      "source": "충청매일",
+      "first_seen": "2026-11-11T11:35:56.254386+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "b03cb3d11c006633a108",
+      "title": "'문화예술 후원' 롯데문화재단, '메세나대상' 수상 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xeUFxbUpGeHdVaXRBSEhyUERDUktsemVuMTItMGVJbnZadW1SVFJBc09rakRqVlFGTlJUelJ6a0Ztcm1GaU9WdnlrZGxlX1o4dGhvSE1mUE4zRTBYLXh1bNIBeEFVX3lxTE5KbnVzN0NJYXluX1VlSi1FS2RNNm0ybkR1aUx4bWpJMjJBRjJEU09rNm5mVm5EdEp2SXhOaTVXaDliZE5melVlZkgzSHRXV01SR1RZWTlLXzFUaEcySDYzR0xYeExHU0FfT1k1eWdQTTdjQUdGcHF6Mw?oc=5",
+      "published": "2026-11-10T17:00:00+09:00",
+      "source": "뉴시스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "c53898ca4ebedd6cb913",
+      "title": "롯데문화재단, 2026 메세나대상 ‘대상’ 수상 - 서울문화투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvM1dqNE81eWFSMlhwaGVJX2dIQm1LYTJ3dDdrNXJCMGloQzB0ZTR6WkY5UUIxUnRaOS1mZTJLV0tkVmcyX3drNVBRbk9qYmZBWGVMVEF1SGR0U1lLbVV6MFR2R3NsSVBRYThV?oc=5",
+      "published": "2026-11-10T17:00:00+09:00",
+      "source": "서울문화투데이",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
@@ -960,16 +1030,6 @@
       "first_seen": "2026-11-11T11:35:56.254386+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "신설 재단 (채용 OR 사무국 OR 직원) when:30d"
-    },
-    {
-      "id": "4798ac03b6b869987262",
-      "title": "천안시복지재단 창립 10주년…‘나눔의 주역’ 36명·단체에 감사와 영예 - 충청매일",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVWtKb3lGYjlGM08xLURvbjJsd1FQNXFUcXczbzdQNUhwcEpXRWFvZTVCMHpWN04zVmxBWVM1UUJWSzJaX2UySVpwVFlkR3ZuZXdkZ2hBb2tSYlk5TklXUy1ZZE84YjZ1YkE?oc=5",
-      "published": "2026-11-10T10:35:03+09:00",
-      "source": "충청매일",
-      "first_seen": "2026-11-11T11:35:56.254386+09:00",
-      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "eedb670530a0451b81e6",
@@ -1015,7 +1075,7 @@
       "id": "53e554b7fdcc13f24c11",
       "title": "천안시복지재단, 나눔문화확산 실천 유공자 표창식서 36명 표창 - 매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqR0tPWDJFRm1lUnN2YzJxZ1Zza1N0THMxTm9sdm9ZSktjZjVpUGRDa252M09lNHVqd2VoeWFocTBMZ0pja3AxZmxITTduMW5BajBOVWdMLXF1czduYmhvbDVJQWo?oc=5",
-      "published": "2026-11-09T17:01:27+09:00",
+      "published": "2026-11-09T17:00:00+09:00",
       "source": "매일일보",
       "first_seen": "2026-11-11T11:35:56.254386+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
@@ -1059,7 +1119,7 @@
       "source": "데일리대구경북뉴스",
       "first_seen": "2026-11-13T12:15:08.381170+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "bd1421d6d7d1a1cffd6d",
@@ -1070,6 +1130,36 @@
       "first_seen": "2026-11-18T13:07:14.256136+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "신설 재단 (채용 OR 사무국 OR 직원) when:30d"
+    },
+    {
+      "id": "3d28bd89d8e3b5b9c9da",
+      "title": "김천시, 관광문화재단 설립 본격 추진...전담 TF팀 신설 - 산청인터넷신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rTWo5Q1NDVWVnTTVqYXhmMm94UHR3LTJLWHRMV3M3WUFyVFdFaG41WUg1TlBvcy1vRS14NlU3V0V5WHEta1ZLZGd6SmdyYzlpM281VlRYcmNEZw?oc=5",
+      "published": "2026-11-09T17:00:00+09:00",
+      "source": "산청인터넷신문",
+      "first_seen": "2026-11-11T11:35:56.254386+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
+      "id": "ef58322afd3ce7902588",
+      "title": "김천시, 관광문화재단 설립 본격 추진...전담 TF팀 신설 - 경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yaHBsTlNZNFUyY290SG9keENDRGpVN0VyQ0FMZ2Jkell5TVYzUngtUWM3VkNUenU0RkxkUEpSTEpIZVA2clBDMDZlMG1fMkN2OUprbHRZVXNZOXBlWnF5dWVWeU1lX2l1WnhF?oc=5",
+      "published": "2026-11-09T17:00:00+09:00",
+      "source": "경북뉴스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "fa87c02b110dd9acee7c",
+      "title": "천안시복지재단, 창립 10주년 나눔문화확산 실천 유공자 표창 - 엠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00cWc0a1B6c2dQc2hzZ29xbjZDUUpMSHQ0OERRbmoxeXh0RFlmZXhFaEZCS3h5Q3FNaGFwVi11RnJxdmZqNVpja2dMT3dBSWxBQmNvaVhsb0Y0NUxzeU54ZlpTSQ?oc=5",
+      "published": "2026-11-09T17:00:00+09:00",
+      "source": "엠뉴스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "2074a983b1a5f7edd0b4",
@@ -1120,16 +1210,6 @@
       "first_seen": "2026-11-11T11:35:56.254386+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "샘표 우리맛문화재단 채용 when:30d"
-    },
-    {
-      "id": "3d28bd89d8e3b5b9c9da",
-      "title": "김천시, 관광문화재단 설립 본격 추진...전담 TF팀 신설 - 산청인터넷신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rTWo5Q1NDVWVnTTVqYXhmMm94UHR3LTJLWHRMV3M3WUFyVFdFaG41WUg1TlBvcy1vRS14NlU3V0V5WHEta1ZLZGd6SmdyYzlpM281VlRYcmNEZw?oc=5",
-      "published": "2026-11-09T15:17:00+09:00",
-      "source": "산청인터넷신문",
-      "first_seen": "2026-11-11T11:35:56.254386+09:00",
-      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "신설 재단 (채용 OR 사무국 OR 직원) when:30d"
     },
     {
       "id": "c0da6e7f59500ab82cdc",
@@ -1218,6 +1298,16 @@
       "published": "2026-11-08T18:13:48+09:00",
       "source": "비즈트리뷴",
       "first_seen": "2026-11-09T11:28:08.423477+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "3e6f939efa6784c52aa4",
+      "title": "NC문화재단, 특수교육 현장 위한 '나의AAC' 수업 자료집 배포 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XVWVBeWMzVFVyUXpTTFJtMEd5Mi13bVB4ZFd1ZjlsQ1ZBSWcwSHFVY3I3MVN3ZHNIbldwVThVVjUwUEFkNzNUM1ZvMFcydw?oc=5",
+      "published": "2026-11-06T17:00:00+09:00",
+      "source": "전자신문",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
@@ -1352,6 +1442,16 @@
       "query": "신설 재단 (채용 OR 사무국 OR 직원) when:30d"
     },
     {
+      "id": "ad948fe2849dbbd851f8",
+      "title": "우덕윤덕병재단, ‘우덕글로벌장학금’ 수여… 외국인 유학생 48명 지원 - 뉴스드림",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lSjNzeU1qbGNmaW9LSksxYlVEaGljX2dYNjhtbTAtZkVSQ1U4emdJQXBXUTRNWFNNOV9VUDhuRDZmSW9SZTZvVmc2OFBBV21feWh2WnUwRGltYnVIc2Y2YXBIa2E2d05VMUHSAW5BVV95cUxQUGdTMUZxclF5LUVFOG1hbDhOcWhacWNPVjlVYktDRjY4LVZ3Tl93S2pGM1l0NmxVVEdrd2FhcVB1NV95OXpGU2hHNHBvZWwxODJYdjdOV3lJaDRTTjlhQXVZaTY0QlhPc1NCMXNBdw?oc=5",
+      "published": "2026-11-04T17:00:00+09:00",
+      "source": "뉴스드림",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
       "id": "9fb5b3a8ecc1c6acd57b",
       "title": "오금란 서울시의원 “120다산콜재단, 반복되는 직원 처우 불만… 실질적 보상체계 마련해야” - 서울신문",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhYzZfVUowSTdSUk1qaXJYbk9HbndfWjlEemlDMXVzS2pWb1Vkc3l4dkE3QmxvdFpnVWhDNjlxeTRSSUpnOHFjRGs4eGtXR0ZJWldj?oc=5",
@@ -1429,7 +1529,7 @@
       "source": "뉴스밸류",
       "first_seen": "2026-11-04T11:56:45.941349+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "52903fbbb59dd6c05667",
@@ -1439,7 +1539,7 @@
       "source": "핀포인트뉴스",
       "first_seen": "2026-11-22T11:55:56.583105+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
       "id": "78e6e849b0797c44a6be",
@@ -1555,7 +1655,7 @@
       "id": "349cc148cca78334b268",
       "title": "에쓰오일 과학문화재단과 함께한 아랍 청년들의 서울 8일과 에쓰오일 주황색 현수막이 걸어간 길 - 이로운뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSVlSdGRNT3pLTVRyUlZZSmpodkE3bEFROXZWQ1RWWFFHTzNYNERMbTZGTTljVkJkLWZ6anFydVQ5XzZ1NjFQUWtfOEJ5ZE1mbS1SNTh0TDdmbXJNMGI2YVF4d2ZGb0E?oc=5",
-      "published": "2026-11-01T17:15:18+09:00",
+      "published": "2026-11-01T16:00:00+09:00",
       "source": "이로운뉴스",
       "first_seen": "2026-11-02T11:10:55.986517+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
@@ -1630,6 +1730,16 @@
       "first_seen": "2026-11-28T13:36:29.884228+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
+      "id": "e22cbc0cf0723dacb5ce",
+      "title": "한국사학진흥재단, 사립대학 구조개선 중심으로 조직 전면 개편 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jejE3Ql9od2ttX1dzYlUwVlZuR3JkN1Q2bl9URFo5dHBibzByZU5rc0FqSlg5Uy0zd0txdi1hLVEya2VUYm5NMlNQM3o1R1ppSDJoUGhhdU5QYXRsRmtwWTFB?oc=5",
+      "published": "2026-10-30T16:00:00+09:00",
+      "source": "매일신문",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "신설 재단 (채용 OR 사무국 OR 직원) when:30d"
     },
     {
       "id": "8fc4fe5107175c10c9c2",
@@ -2742,6 +2852,16 @@
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
+      "id": "d95f8475c49096c94632",
+      "title": "샘표, 창립 80주년 맞아 '우리맛문화재단' 설립 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wX1d2Vk5hVGxFbUlBZkFUbXh1RmVTZlN5T0I4WXl0SjFEVlNSNllGR1gyb0U2VTJ6ODU2Y1lheWFGU1dXZWZqclk5WkVUQQ?oc=5",
+      "published": "2026-10-15T16:00:00+09:00",
+      "source": "전자신문",
+      "first_seen": "2026-10-19T09:00:11.628656+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
       "id": "30696db82dc4b8e64ee5",
       "title": "박진선 샘표 대표, ‘우리맛문화재단’ 설립…식문화 공익사업 나선다 - 매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wWkVsTnFRM2VOal9yRGMxSWlBeXV5TnBrN2RnbE9qeFY0aGJNYndyYmptU1hERnY4NFFXUEFoV2pRbWIxd2VGU2N5b09hM2lMT3hsNDlQeUc0djRsNFRvMXl4Mks?oc=5",
@@ -2857,16 +2977,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRaWpjZXJnUkhMV3VoYnFzaEh1Y05XdzJsbXNTVDdnRjRfN3oyRmdEdnpsZWVhbFc5RDVJMVFiY3lSRUhJTFBzSGJoRWM2UWN4bWJzLVRCSmlWRnpJZVE?oc=5",
       "published": "2026-10-15T09:57:00+09:00",
       "source": "뉴스투데이",
-      "first_seen": "2026-10-19T09:00:11.628656+09:00",
-      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 문화재단 (설립 OR 출범) when:3y"
-    },
-    {
-      "id": "d95f8475c49096c94632",
-      "title": "샘표, 창립 80주년 맞아 '우리맛문화재단' 설립 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wX1d2Vk5hVGxFbUlBZkFUbXh1RmVTZlN5T0I4WXl0SjFEVlNSNllGR1gyb0U2VTJ6ODU2Y1lheWFGU1dXZWZqclk5WkVUQQ?oc=5",
-      "published": "2026-10-15T09:28:23+09:00",
-      "source": "전자신문",
       "first_seen": "2026-10-19T09:00:11.628656+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
@@ -3633,7 +3743,7 @@
     },
     {
       "id": "052a8596db9add804e76",
-      "title": "CJ문화재단, 설립 20주년 기념 ‘리더스 토크’ 성료… 대중문화예술 생태계 지속가능성 논의 – CJ 뉴스룸 - CJ 뉴스룸",
+      "title": "CJ문화재단, 설립 20주년 기념 ‘리더스 토크’ 성료… 대중문화예술 생태계 지속가능성 논의 - CJ 뉴스룸",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVkQwSlpVbC1UeGFJbUEzc2xIRkZDemVSdXBzWjNIZXZucWo4QlNNU2l6UVgzbGp2YURCcWl1Rzk0ZEN4eWQ4Wll1VzVOamxxNGZ4eGNvN1JRMkxsWXNSSXZjTl81c1R2VVNDbmxyLXlmQ19ubl9Ha0l0VnRnTlN5NV91Rnk2S1JGUFdfSXJNbV9rQkZ5bzJCSXJMUnlyLVhwLTFueGkyYVpaMG1KbUdVWTVOUnlfcUZmV2dpV0hjSDZIOVViQnB0YlQ0NWdYLS04YVhBSVdFR01EaGNCWjJHV3pjbk5wS0Z5V2Yxd09BZ1RBOVRvRTVlbnktaXgyaTA1cUlzMjdkZi02SzZsbVBMc2dVTGVFMmxiQVZjN0MybGt3UQ?oc=5",
       "published": "2026-05-13T16:00:00+09:00",
       "source": "CJ 뉴스룸",
@@ -3712,12 +3822,32 @@
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
+      "id": "629662b6b2e269cc1db8",
+      "title": "용산문화재단 출범… 지역 역사·문화 유기적 연결 - 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DT0xGell2dmVrMVFZUXFkakliNkgtNHU5TlF2WHF6RGF6Z09ENFUzMXU1UzRQYkdoVkF3REV5M2dIN2NtdHU0bWt4V1FHdGxvd2xiSGxaZU1PVVdyNjBHUk01NHQ5eXhISEE?oc=5",
+      "published": "2026-03-05T17:00:00+09:00",
+      "source": "서울Pn",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
       "id": "940a87f2bfcf5342fe11",
       "title": "평택시문화재단, 문화예술 후원 플랫폼 ‘WAT’ 공식 출범 - Daum",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95dlpoczBHRzRJWGlEdTI0ZHkxX3F1OTdlM1NBR1pCa29CQmZYb0NVbUhmNFZwSEY0eXlmQ2dkOHdvMmZNTVhsTm94N24weTA?oc=5",
       "published": "2026-03-03T17:00:00+09:00",
       "source": "Daum",
       "first_seen": "2026-10-19T09:00:11.628656+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
+      "id": "73a005a11a719bd179d7",
+      "title": "용산문화재단 내달 3일 출범…'문화도시 용산' 시동 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ldXJJVGltT2tfUlh4bmpmMDc5QTRSZkFYem1TTjQ2NUhlc1dDY2lRbDJaNDNQckpZUFBMd1RXMWNaR0t5WHJaRVhCdHZ0RjJ2b2JBTnhYRk9GajTSAWBBVV95cUxOaVB5Wjk4MXhJTlJpd1JOUjNUcjhhSVRkRDhTWG96bndnQXVqV1hnelNQeHFaR1BRSGMzOFBGNi1ETFRwYnkzZ1plTWVxY3NhSENqcVFOS05QZ2NzV1lIZTk?oc=5",
+      "published": "2026-02-27T17:00:00+09:00",
+      "source": "연합뉴스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
@@ -3880,6 +4010,16 @@
       "first_seen": "2026-10-19T13:35:08.163471+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 장학재단 (설립 OR 출범) when:3y"
+    },
+    {
+      "id": "9ce6b4fe00b67b7c8682",
+      "title": "부산 기업인, 클래식문화재단 설립해 통큰 기부…20억원 쾌척 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EM1NMSWVfcURESzM2Wkt1Z1o4MEQyU3Z3RWhWWVIzX05ld1Y4RXZmSjdFNXNKd2NrVVQ3XzFCVnhCRkk2alpLdElHc3JnMm1zeHd3YWZzOGh3WHfSAWBBVV95cUxQNTdLaElNYW4wNFpvZ3B5THY5YXVtSXZUdk9NWVhOMHIwZFZOVFJXYVhqbkpOWExla3VuRjNlMUhWVHNLeExjV2dldWtmYXloejZaU0JCZjUxcWdEanJuRVE?oc=5",
+      "published": "2025-12-30T17:00:00+09:00",
+      "source": "연합뉴스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
       "id": "ba3bac8aebc03ffbb66e",
@@ -4362,6 +4502,16 @@
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
+      "id": "3deb65815af4ededd62f",
+      "title": "남양주 문화재단 설립 추진…내년 9월 출범 목표 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tdWVXNGNoV0FYQVEzMUFZVDlYLXVMcVJfOGNoZGdOQkZzZFl6R1pWTWo4WUMtSXZ2bm9jSllrWmhraEVsSGJYalZQb2RHa3FJcEc5X0N3aW9NWW_SAWBBVV95cUxOSU1XRjlVRDEzcWwtWWtXVlI2SGlXN3huRFc4TDA1QzFrUWp0cTRSQVZVWTUyNTIzdk5PeGJwQW40NjJOb18zS3hHbjM5cF9CNnY3Q1FiNHBLOENQLTFXZUU?oc=5",
+      "published": "2024-09-12T16:00:00+09:00",
+      "source": "연합뉴스",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
       "id": "223855f994134a6e0a82",
       "title": "“재능 있는 청소년·청년 음악가 키워준다”...씨앤엠문화재단 공식 출범 - 데일리한국",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XX0ZXMEN4UmZFbFlHY1pCdjgxVm9VQ003UkVjXzB0Q3NHT25SeF9RT084VktCOEpkT2tBbW1vNHdMWHlNWTNfc3pweUVsY2NSUnlxb0pvQkZrOWhMN2NMQjFCSXg0TDhHV3NUSUI5TdIBc0FVX3lxTFA1dmdiUENvdWYzNkVMdngxbVlHZFB1bHJHNmJxdDJFRTlFWWoxRVFPOURJTHhDeENUcWN5RE5CNGhCd2ZaQ1Iyc3VjcU5FNWQzU0pLTVZieUMxa3VrdXY5X1BiTFo1eUZmaXZFU012blM1ZWc?oc=5",
@@ -4388,6 +4538,16 @@
       "published": "2024-08-29T16:00:00+09:00",
       "source": "인더스트리뉴스",
       "first_seen": "2026-10-23T10:19:33.005530+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
+      "id": "ce5798a09be4400c5311",
+      "title": "GS문화재단 공식 출범, LG아트센터 GS아트센터로 재단장 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54aTA0OTZwcnJyemtlSUgwTHRHc3BERVZWOXNFZGNNZ3p5X3g0d2QyaGFicXVZQWtiTkg1OGR1cVJxeS1TZUJWRDhTVDFyellxRzdrZ3dZVlZVTThIWWc5ZnhfT3MtX096S1FmMVptTDNoV2s?oc=5",
+      "published": "2024-08-29T16:00:00+09:00",
+      "source": "비즈니스포스트",
+      "first_seen": "2026-11-29T12:33:51.065929+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
