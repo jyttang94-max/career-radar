@@ -1,9 +1,29 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-11-29T12:33:51.065929+09:00
+수집 시각: 2026-11-30T13:00:20.835258+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [남원시 제85차 춘향장학재단 이사회 개최 - 시사일보](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxaWxaNzZhMksxODl5T1VDOUVlMWxCQlRpVHB3QXNLeUYwT2pIcDdKT2pKWnkyX3kwTElUT1d0Y3l5RXE4U2JDbklweUo?oc=5)
+  - 기사일: 2026-11-30
+  - 출처: 시사일보
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [롯데장학재단, 희망장학생 자치회 '로프'와 취약계층에 빵 1,080개 전달…전액 지원 체제로 사회공헌 고도화 - 청년투데이](https://news.google.com/rss/articles/CBMiakFVX3lxTE1fckltQzBKeF9ZZUEwb1RabHRPMHBfS1BaazV1M3JNVnVyeWVxMjYxYXMzRW5Vb2NlOFM3cWRWNklYSlhCYUNzT2c5SURMUTZKMjhUa0FNeW92N2J5cVJ6T29tNUs4dURNX1E?oc=5)
+  - 기사일: 2026-11-30
+  - 출처: 청년투데이
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- ['집 짓던 건설인' 정치관 월파장학재단 이사장, 이제는 사람의 미래 짓는다 - 더팩트](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TVWU4UnZzVng3OExJMmVkVkVTelNmZW8xSlRqN2NCb0FfNDBEMC1sNkVQTEJ5eWIyUUl6RUZDYzkwcERYaEhSNkxGZkpqa2ZZUjNlQlg4aEZaQVnSAVZBVV95cUxOUFVaQnhRRmxZYS04d2V4dnprRWk1OXM2OGRzTnZmRWtvZ01SamplcWtMWjN5YzhqUi1QeGJJRElMcGJfY21rNXhFMlhRVDQyTU1kRWJlZw?oc=5)
+  - 기사일: 2026-11-30
+  - 출처: 더팩트
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- ['집 짓던 건설인' 정치관 월파장학재단 이사장, 이제는 사람의 미래 짓는다 - 더팩트](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QVVpCeFFGbFlhLTh3ZXh2emtFaTU5czY4ZHNOdmZFa29nTVJqamVxa0xaM3ljOGpSLVB4YklESUxwYl9jbWs1eEUyWFFUNDJNTWRFYmVn0gFWQVVfeXFMTlBVWkJ4UUZsWWEtOHdleHZ6a0VpNTlzNjhkc052ZkVrb2dNUmpqZXFrTFozeWM4alItUHhiSURJTHBiX2NtazV4RTJYUVQ0Mk1NZEViZWc?oc=5)
+  - 기사일: 2026-11-30
+  - 출처: 더팩트
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [‘K-FOOD 수출’에서 ‘청년 예술 인재 양성’으로… 씨에스글로벌, 저스피스재단 통해 청년예술인재 양성 프로그램 시작 - https://www.koreasprint.com/](https://news.google.com/rss/articles/CBMibkFVX3lxTE1hNk5zXzlGcUlIakZlVmZhaXRibWF0QzNueTlpNHk3ZUUtcm5VTzZhc1VjcThFMkJXYTltd004ZHF0YmRuX1NaQTNvUlZPM2VsUjhBa281dGVZZmFrbXBKOXI0X1Z5N3JFRDZNZV9B?oc=5)
+  - 기사일: 2026-11-30
+  - 출처: https://www.koreasprint.com/
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [(주)씨에스글로벌, 저스피스재단과 청년 예술인 육성 협력 - 디스커버리뉴스(DISCOVERYNEWS)](https://news.google.com/rss/articles/CBMickFVX3lxTE1ETUctRjdiajQxaDlyMHRYLWlaNFRSZGNaVnNkOXVjb1pwdnBNSE1tSXh3NEtZRXc5MWNpQTZNR1kxa2ZvaDhkNGJzWDhGejJlUG1ObXVqZVhfX1NrX0p1eTJ2d0hLTnVYMUVqSzRDQjhJUQ?oc=5)
   - 기사일: 2026-11-28
   - 출처: 디스커버리뉴스(DISCOVERYNEWS)
@@ -80,6 +100,10 @@
   - 기사일: 2026-11-23
   - 출처: 뉴시스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [인사담당자가 알려주는 입사 전략…서울미래인재재단, 원티드랩과 장학생 취업 멘토링 - 서프라이즈뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5aa1JIWGsweFMteWRFWnlKOW5Sdjhtc0V1YXdWRkVYQlJ0STJMVTBVRDZPNUJ6YjhsQU1kWEVaYnBhVmJ5eFFrZjhCTGlNZXpaOTF1bDgwRnlHQ1J3T2ExSnRSRmxva2VZSDVpSXlR?oc=5)
+  - 기사일: 2026-11-23
+  - 출처: 서프라이즈뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [대상문화재단, 장학생 연구성과 공유 학술제 개최 - 파이낸셜포스트](https://news.google.com/rss/articles/CBMidEFVX3lxTFBPUHhFRDlfUHRhQXFxTFZyT3pfemhHdnZFOGhZN1ctbktjRng3RmEyaGY2ODFpYzN3NkJxUFZ5ejJXWlVjZmhxenl1NzBBT182TjZCUHQwZ2xUTmJnOXNuMTJaR09XRU1va1FrejBFSFlZSHp6?oc=5)
   - 기사일: 2026-11-23
   - 출처: 파이낸셜포스트
@@ -123,6 +147,10 @@
 - [스포츠 재단이 출범하며, 모두를 위한 스포츠(Sport for All) 계획을 소개합니다. - Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxObEN1NklXTjlrNUthSEEyb2d3anNMWWtVeXhHUUZRV1ZzcG81d3U1V3lWa1pGU2ZOQlFmTkc0TjlyQkJ5ZDY1TEJNVFpsU1FNZzE0dThRanRwVzNIUG8zWnVSR1ppNnFXS1V6ZGZHM0w4TjNTWEM4VGtfZE5OOGRxS1RhUGNvdndnS2hqWTdLY2p3QlVtdUtTRg?oc=5)
   - 기사일: 2026-11-21
   - 출처: Vietnam.vn
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [집단지성에 묻는다- 고성문화관광재단의 존재 목적 경남고성공룡세계엑스포 개최인가? - 고성신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWjJOWV90NF9fTTllWlUtdmR2aWRXYXlrWndqV0toYmFTb3haNWFoSXJxVnFPME04OVpuUXZEQ1VaaEpBX1RHM2w0WElTMkVfanNuaXRodGllTDhLc2lxVEpUXzVLaGZldVdLczJYaUdabzZQS0lxLXg0TTQ?oc=5)
+  - 기사일: 2026-11-20
+  - 출처: 고성신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [메트라이프생명사회공헌재단, ‘꽃보다 시니어 나들이 DAY’로 10년째 어르신 지원 - 보험신보](https://news.google.com/rss/articles/CBMia0FVX3lxTE5NZnpud0pEc2ItR1BWZnJqS05RS3J2MGNJWFZ0TVYzSzYtNVBPQk05R21YTERsNUlNcVJ2TlZEWFQ4V3ZrWUVEZkVWUGJfWkdPSUUxWkh6d1ZfRTlSTmRjazU1TDFaMjA2VlJR?oc=5)
   - 기사일: 2026-11-20
@@ -200,6 +228,10 @@
   - 기사일: 2026-11-17
   - 출처: 더퍼블릭
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [반도문화재단, 美 팝스타 멜라니 아마로 초청 무료 콘서트 개최 - 조세금융신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5aThraExoa0NFZVhYUWVqcTVjSFNfd2NVSHYwYkpMazl5YkxJWVYwYTRnYzdheklSd2VsNFV5N3lwcU1GM2FGZk8yVFF0Um1YdFp6ZGJQRUhfYnQ5bDlMc0FIaw?oc=5)
+  - 기사일: 2026-11-17
+  - 출처: 조세금융신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [반도문화재단, 멜라니 아마로 초청 무료 콘서트 개최 - 아시아타임즈](https://news.google.com/rss/articles/CBMiXkFVX3lxTE15djcyeG1vU2t3VTJEeTdBc01IZUV1eU02TkdEa3pkSUpXOHNUcS13TjgyNEI4eWVoUVdqZW4xWTFFdE5maDFMZ19xSFpzeTF2MTd5T3g4c1BpNlp5ZVE?oc=5)
   - 기사일: 2026-11-17
   - 출처: 아시아타임즈
@@ -211,10 +243,6 @@
 - [반도문화재단, 美 팝 보컬 멜라니 아마로 초청 무료 콘서트 개최 - 비욘드포스트](https://news.google.com/rss/articles/CBMifEFVX3lxTE9nalVzZnVLeUhrZFhZSHJvVmZ3ZG1ZbWszUzF3MVVRVUdzSHhoamtLVGhNQ1NiNHZ4TkVZYlE4UTJpYXlOcDVjc2hHQ0htdG5ldGM1dVl5WExmNlFmalctcjBoc0lzZzVkZjRtM0VDaE9OaXJJeGdLdnVka0Y?oc=5)
   - 기사일: 2026-11-17
   - 출처: 비욘드포스트
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [반도문화재단, 美 팝스타 멜라니 아마로 초청 무료 콘서트 개최 - 조세금융신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5aThraExoa0NFZVhYUWVqcTVjSFNfd2NVSHYwYkpMazl5YkxJWVYwYTRnYzdheklSd2VsNFV5N3lwcU1GM2FGZk8yVFF0Um1YdFp6ZGJQRUhfYnQ5bDlMc0FIaw?oc=5)
-  - 기사일: 2026-11-17
-  - 출처: 조세금융신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [반도문화재단, 美 팝스타 멜라니 아마로 초청 무료 콘서트 개최 - 조세금융신문](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMTlMUU1GVDFlZVBtdzVmMk45dE84RlY4SC0yZjRkelpteTNZVjRtNEJmOWRlQlZUcEEzdzRjNlgtMlh6djhVNnNTMDIwS3Z0YlpESFdpM20yYjFXdmJYZg?oc=5)
   - 기사일: 2026-11-17
@@ -232,6 +260,14 @@
   - 기사일: 2026-11-16
   - 출처: 전자신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 20년간 창작자 지원에 917억원 투입...성과 공유 - 우먼타임스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nS3BRUk42U0w0SWlxVFhUeVV6UC16VTZzcDlaSnV5OW1XanlCVElkdnBVaU05djEzQTY0bUhsU3B6eS1wNDk4aDRsaVE4VjZId1Fsb0FMQXJ1QUZ2YkdpWTUxc1lZNnRjMzNWemxvaTfSAXRBVV95cUxOVDBuaV9nc0MzOURFNjlnVVBub0xTdnMtTjZTUlV3TlZNOWN5YlJvQlBva2QyUDUtRWtWc3drSG1VcVg4TGp2bmpVWFdDQWl0SC1xdjBwYmxVNjE1Y2dTX0JMT1Uyc3VlWEFhSldsWDNqMjZRWQ?oc=5)
+  - 기사일: 2026-11-16
+  - 출처: 우먼타임스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [인디·영화·뮤지컬 창작자 917억 후원…CJ문화재단, 20년 성과 발표 - 뉴스웍스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9LZC1abjIyN0h0UGljTXh0Y0luX3pOVTJKZjRZMnZhXzNkcWh6dXYxbFdOOEgwVHZmWC1URDY4SDkxaG1idVJvb0dLM09nZjV0MWJZWm9xS3ZVOHVyZlI5NGY4eXM0NHV2ZHI5WDNDQdIBc0FVX3lxTE5QVGYtZkpnbDBrb2pWV09ETlRHb1FfU2JQaWZMSkRZVXRQbUQzQmdzemFFUnlVbExFUm9wbHdkLWVvMVJ4bkI4eld0VW5kZl9ER2h2cks4ZHpGNHEtdUNqVFRhVGVFYVpyX05fRTJrRUp3X1k?oc=5)
+  - 기사일: 2026-11-16
+  - 출처: 뉴스웍스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단, 설립 20주년 '꿈지기 철학' 창작자 지원 성과 발표 - 마일드경제](https://news.google.com/rss/articles/CBMia0FVX3lxTE5LbnZiWV9LXzY0UUVzRnRxU0IwSFNKeEVfcTJhcHNLU3I2bTloMVZDbGZ6TG5venZGNW1QZzkwU256Rm9jdDA0T1BMMGF6V1VSdTR6UVFpbENUdVJWVk5xeXFCb3lucU1jTnRn?oc=5)
   - 기사일: 2026-11-16
   - 출처: 마일드경제
@@ -243,10 +279,6 @@
 - [설립 20주년 CJ문화재단, 젊은 창작자에 917억 후원 - 남다른디테일](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wT3hmeVlKTnJUVkxQM3VaT3VMSWNJdG5FQ3VtalFSaEZsOHhIaWJiZ20tQzZfTmFoLTNnY3I2Q0dPQQ?oc=5)
   - 기사일: 2026-11-16
   - 출처: 남다른디테일
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [CJ문화재단, 20년간 창작자 지원에 917억원 투입...성과 공유 - 우먼타임스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5nS3BRUk42U0w0SWlxVFhUeVV6UC16VTZzcDlaSnV5OW1XanlCVElkdnBVaU05djEzQTY0bUhsU3B6eS1wNDk4aDRsaVE4VjZId1Fsb0FMQXJ1QUZ2YkdpWTUxc1lZNnRjMzNWemxvaTfSAXRBVV95cUxOVDBuaV9nc0MzOURFNjlnVVBub0xTdnMtTjZTUlV3TlZNOWN5YlJvQlBva2QyUDUtRWtWc3drSG1VcVg4TGp2bmpVWFdDQWl0SC1xdjBwYmxVNjE1Y2dTX0JMT1Uyc3VlWEFhSldsWDNqMjZRWQ?oc=5)
-  - 기사일: 2026-11-16
-  - 출처: 우먼타임스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단, 설립 20주년 맞아 창작자 지원 성과 공개 - 뉴스웰](https://news.google.com/rss/articles/CBMibEFVX3lxTFBlT19vak1UZEdTVjVTWFZZS1I5eTBKNjMtaW1ndHVJX3ZlQjhkM2pnWlI1YUh5LXJDWWNiT05QWnhIcG00b2xMTV9Ta1pnVXd5VGFqUWc1emhLMy0yY01rQl9UY1hNQS1QekJrTQ?oc=5)
   - 기사일: 2026-11-16
@@ -1516,6 +1548,10 @@
   - 기사일: 2026-04-30
   - 출처: 매일경제
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [우리다문화장학재단, 다문화 장학생 1,200명 선발 - 한국재난안전뉴스](https://news.google.com/rss/articles/CBMiXkFVX3lxTE10NlV3NGptM1U4c0RQeDlSTTV2NnJONDNhWHRXUEoyYm5fVkRhOEJIZUItazFYWjlmRHJnNjBNUjJpT0VFSm9yWkJZbTJVandrTlVtbTBibjh1RU1IbXc?oc=5)
+  - 기사일: 2026-03-26
+  - 출처: 한국재난안전뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [금천문화재단, ‘꿈의 오케스트라 금천’ 출범…지역기반 문화예술교육 연주 시작~ - G밸리타임스](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wa3ducmFwdWlGZnFFMWxQbnVJN2FjcktvZDNvR0I5Q1FLMjk0bTZhZlU1dWtaOEw1dS1qN0dYaDFicDRfMkp2am05MUtLb1VXQU9QWHF3OUxZTmlfcFNfSEdDdUNuRnpOQW41WURn?oc=5)
   - 기사일: 2026-03-17
   - 출처: G밸리타임스
@@ -1539,6 +1575,10 @@
 - [평택시문화재단, 문화예술 후원 플랫폼 ‘WAT’ 공식 출범 - Daum](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95dlpoczBHRzRJWGlEdTI0ZHkxX3F1OTdlM1NBR1pCa29CQmZYb0NVbUhmNFZwSEY0eXlmQ2dkOHdvMmZNTVhsTm94N24weTA?oc=5)
   - 기사일: 2026-03-03
   - 출처: Daum
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [종근당고촌재단, 학생 403명 장학금·무상기숙사 지원 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGQV94ZXJOeHNuV2pqUzJ2TUkzdzE2cVpEaG84VHdWZzZFblZqTUpodTU0WFVZenRGUEo0ZTI2ekI5UjZvYmNZZUtQalBwOGRmV2h5MEtFNi1EcEXSAWBBVV95cUxPVGxiRTBHdl9CeThNb1hQQzdtUHQ3MmFOMnZ3RDM2azJyNG5kZ3U5eERZRXUyVWt2MFQzZHB2aC03TUY4OHBXRGRLaEgyVVcwejlDZ2lMN2plOWpIYk5WcTk?oc=5)
+  - 기사일: 2026-03-03
+  - 출처: 연합뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [용산문화재단 내달 3일 출범…'문화도시 용산' 시동 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ldXJJVGltT2tfUlh4bmpmMDc5QTRSZkFYem1TTjQ2NUhlc1dDY2lRbDJaNDNQckpZUFBMd1RXMWNaR0t5WHJaRVhCdHZ0RjJ2b2JBTnhYRk9GajTSAWBBVV95cUxOaVB5Wjk4MXhJTlJpd1JOUjNUcjhhSVRkRDhTWG96bndnQXVqV1hnelNQeHFaR1BRSGMzOFBGNi1ETFRwYnkzZ1plTWVxY3NhSENqcVFOS05QZ2NzV1lIZTk?oc=5)
   - 기사일: 2026-02-27
@@ -1571,6 +1611,10 @@
 - [뮤지컬 콘서트·컬처 토크…CJ문화재단, 설립 20주년 잔치 연다 - 뉴데일리](https://news.google.com/rss/articles/CBMie0FVX3lxTE15RDgxd1Rkand3ZTNRV0VzWUg1bkVER0daS3kzYnZIZmhYb2tEcWJjWnFTUDFvT2EtekhmQ3liTkFveWlnQUFqMkd2c2JaOWtZWTlRZEwyaVdsdmMxWVBKc2V3Wkd5eHo0eFRvaTRqSWZiTF8xT0NKX3VsRdIBgAFBVV95cUxNTmtwSFJkeUZ2YmZNSXptWVp6Q1VOSWFqbEdReUdhZ2lWVHBkaGtPWE0xampNXy1FTzJySExwNHprR2x0ZjR6YnhZTElOX2lTRFpzSld3LTVnSDBGbGZydXZ3blFBYms4dEJjUk4xblNITkl1TmRLTVhCQVYzcXlQdg?oc=5)
   - 기사일: 2026-02-04
   - 출처: 뉴데일리
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [고흥문화재단 설립 '순항'…올 상반기 출범 목표 - LG헬로비전](https://news.google.com/rss/articles/CBMickFVX3lxTE9ROVZnc21XaXpCZlE4ZVUwZmN2UmZCZnRGLWgwMmE4OXR5Mlg3WlFwZ040R3gyUVk2NUZTeGRtaS1rRWh3T0Q1aFdXeFN4ZnZFSVhjeHR4OUo4NGFYekQ5dzhHUjdrUWRkREpVNHlESUVOUdIBdkFVX3lxTE1XZ0RoZEswb2VHa0lTTjhkbnRRWUZIRUM1aEdWY1JxX2ZPc0E5eUhJWHJpbWhfUEx3SXM3MzFZX3lfVWtJOUxoT2NpSWVGMUFxU2tKbDZsR2Nyb05tNERaY01hcFplWnprU09zVVVnVzVuRm1mOUE?oc=5)
+  - 기사일: 2026-02-02
+  - 출처: LG헬로비전
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [TJB 우성문화재단, ‘충남 38호 나눔명문기업’ 가입 - 돼지와사람](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HT3FNdU1nOEI2SGRPbklsSlNpSDIxbFR1UXJBY3NaWWRsVmtaWVZnLUlVU3lUNzZKbVNtLXFSSEx2V0ZLYTV4M3NJY0NrdEZ3XzdOQlBNWXJWTF9tdXpIQVlB?oc=5)
   - 기사일: 2026-01-29
