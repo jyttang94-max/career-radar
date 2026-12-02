@@ -1,9 +1,93 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-01T20:35:03.567747+09:00
+수집 시각: 2026-12-03T03:02:54.814371+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [파주시청소년재단 5주년 기념식 및 학술 세미나 원희복 대표이사 “청소년 활동 상담, 감 아닌 과학으로” - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTFpIQllaY0tXNnVfdzE4amVCaHVUNFlwQUttdXFGZDJpbWtKYzRVdTBrc2luUDBSUmdaRGV1RC03Umc4dUdTY3pDNGp2bkxkc0FvTWY2eHJibDZTR0VTYng4V3JnZndzMjZyOXVFOA?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 뉴스파이어
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 특별전 개최…한국 단편영화의 새로운 가능성 조명 - 나눔경제뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE1fazNpTXUxTGVnN2lLQk9iM3pjWHpVd3BPY2FrTnBNWThta0NsYzZ4NXhpQnRQWnY0MV9nOGpDZDhJQi1RNWhETExtbWlSUE4waG9EdXlnZ0Z6TERoZG01VEhfSV8xZjdkenJGXw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 나눔경제뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 맞아 단편영화 10편 특별전 개최 - 핀포인트뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTE94bG1LbjdvSU9OV0JkM1JmV3VVWUc5VHJZbTN2alRXd2EyVUVTM0l0ZTNWbVpKLUhpZ2lPUXB5SG1sRlFiSk1mN2laMzJscjlySml6dFpGaFZVMG5oUEhSM19mWEtLMmVnUWwzelU0Ykg2WWfSAXdBVV95cUxObVlvbVBMSjJUdjhOR2lhTGN0RDdQSGk2ZTRoaDg4SFdHX1F0NEVSMXV6Ry1fZV93OVJLcTFSWFZkdzV4b2NxZnR3QVdFbTg1WnZJWWtPMXp6ZEdnZFFuY2xuelpRRE54MWxPaW1jUXJrVjdKNWxqdw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 핀포인트뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 맞아 짧은 영화에 담긴 무한한 가능성 조명 - 시사브리핑](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWmhpY2FOVDQ5dnJuTTdOMTVlRnZKXzV6UExGQnRibm5rcmdxOGtIUFVCQnFQWXBUSFBMaW1OcldkbktiZm5UM2tjd0lQX0kzWU9sclR3dHZwOC1LaWQ0aWVyQzUzNW53?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 시사브리핑
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(문화트렌드) CJ문화재단, 설립 20주년 기념 '스토리업 쇼츠 특별전' 개최 外 - 베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE82Vnk2bFhXUzFLaHNEOWFSbE9zTmZYckNLNERVWE5sTnBGU0t0NzhRUFJPVDJXSzI2MVlOVjlUQk0weWNERjFRYmZOWUZ0RFd5RmJKdDl5dE9jb3dMM290UDg1LUM4RGVUX2lyag?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 베이비뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용산문화재단, 공익법인 이어 서울시 전문예술법인 지정 - 뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjZGQnRhNDFEZlhBZm5weXpCQ2dtTmVPOGwydDM3UTVVdjBXQ2ZwcVpCdUFvZVpDSWFEbUMyYTg1Q0FJMmxtT0E5VVFHc1c0WThld3ZMQnV2U1BLQUZJS9IBeEFVX3lxTE1IUnlCUHVfdlh1bi12SGFKUDhBaElLeFpkOU5BX01lQ1BqVGt4eklXR1B0MVFxdjFaMjBaR3JZTklXaGZ5TTlwZTlodFpxbXJ2dkxMZUVaM09CRWljNXk1ejNON1VwTEVEOUhXZTJKWklxdWpKdGFlSw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 뉴시스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [한국 영화의 미래를 만나다…CJ문화재단, 설립 20주년 기념 단편영화 특별전 개최 - 뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KYlRfZHJzVTJidXQtNXZXdkNnRDJnRmJ2OTVRWkcyVEtGNnV4MTRLM05CQlJfT3BJYUgwbXB0OTN3bzZWdlZHRGY5R1BxX3NoRmxGbVMtNjB2T1RjTWFLbVBKYlBCX3VFQjI5Ng?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 뉴스탭
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단 20년, 한국 영화의 다음 장면을 만나다…단편영화 10편 특별전 - 스포츠월드](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMdFB4UzRTWU9KbklyUjFwVDJMWWhVYllxbEtaS1lfcDFrcnpLejJlRjF4ZDhVM0RveGljZ1A2NkpianVyeE1idnQzX21PYUFNWkFiVG85dXdsb2lZYTZhdm9n?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 스포츠월드
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(산업-라운지) 오뚜기 / BBQ / CJ문화재단 / 애경산업 ‘럽센트' / LF 킨 / 넷마블 / 오비맥주 / - 비즈니스리포트](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VaGdMcGpaNEExbEo4b21fT0tKbW5uOEdIVHgtQ0hsQVdaZzFZWmFBXzhDa2MwZ1JpSEdnV2Ixal9UdkFsU2d1M29IUi1EbXE5bVBRcDZpUzctYWdKN0JpeFNsTVdDeUdJTk1J?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 비즈니스리포트
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [한국 영화의 ‘다음 장면’을 만나다…CJ문화재단, 20주년 특별전 개최 - 더퍼블릭](https://news.google.com/rss/articles/CBMib0FVX3lxTE5BeXdIZUxOX1BxSWNyN19PZDVWS1VkLXE0WkVzUW5Ebi1XdFZ2djRNUlY2SzJMcVlhaU9yc2wyc2laMTBJRU51RGszb2RseHR1Z3F6aERESWtGaWRCR011WmZSUjlPMWZHN1RwRzNVc9IBb0FVX3lxTE5BeXdIZUxOX1BxSWNyN19PZDVWS1VkLXE0WkVzUW5Ebi1XdFZ2djRNUlY2SzJMcVlhaU9yc2wyc2laMTBJRU51RGszb2RseHR1Z3F6aERESWtGaWRCR011WmZSUjlPMWZHN1RwRzNVcw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 더퍼블릭
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [한국 영화의 ‘다음 장면’을 만나다…CJ문화재단, 20주년 특별전 개최 - 더퍼블릭](https://news.google.com/rss/articles/CBMia0FVX3lxTE1hT1RvNl9QekpDS3M5aWVSUHE5UHlyZlEtVFBib2tXbjM0d0RkWjY5RVNUSEE1cVc3dm9hNmk3VGtYY016UHN1OEp3OHlLa1ozME9fTVFub2Y1THN6WGljdG1QTGdqczRkamtr0gFvQVVfeXFMTkF5d0hlTE5fUHFJY3I3X09kNVZLVWQtcTRaRXNRbkRuLVd0VnZ2NE1SVjZLMkxxWWFpT3JzbDJzaVoxMElFTnVEazNvZGx4dHVncXpoRERJa0ZpZEJHTXVaZlJSOU8xZkc3VHBHM1Vz?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 더퍼블릭
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 '스토리업 쇼츠' 특별전 개최 - 뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRFNyRFBFZDJmMEx5eGV2WXZJcUphaXVCQ0kzejNJTENtSEpEWWtzV1FKWnFkZFFkUXEwR3piVjJHN0pBVkZieHVZOUctTnBzQzJPTVlxQ3RtZDB4?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 뉴스핌
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 기념 단편영화 특별전 개최 - 베이비타임즈](https://news.google.com/rss/articles/CBMibkFVX3lxTE9IUXVidm12RzYwSVU3T0pzdWtOc3FhUi13Q2JwNlRHdFg4cUVSejgzcjBpWUMzVndDRVJwaGdyd1VNc3RENGRyMElKd0RVcjNCZmtWTTQwVlQ0Qlk2S2tfSUdYMnhlNHVDQmp4YVFn?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 베이비타임즈
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 기념 단편영화 특별전 개최 - 베이비타임즈](https://news.google.com/rss/articles/CBMibEFVX3lxTFBuamFFU0xiSF9PWVllWk50WVJBTHZrTDg2MEtTZnI2cDNlWG8zVEo0X3hzRkc4OHdFRTNyc2FWTU9qS2xBQzEzZG1YSTl6RDZ6T25lRGh0YVh5LVB6S2E1aXR4WkNmS1pyU1UyVA?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 베이비타임즈
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- ['임형주 초대 이사장' 용산문화재단, 출범 첫해 '공익법인·전문예술법인' 모두 지정 - SPOTV NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE9WeW9SOG9xRl9TTXRhcXhnQjRiUUhjb1FOa0pta25QbGdYaHBiX0VINkpfdTRlQ01IakNXSld5M09DXzk0ZW4wTXpjSDZNNmpuYjBhWkRmOGhMRmpZT1BHZy1vUjZ6S2gwQl9vWi1FOV8?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: SPOTV NEWS
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 기념 단편영화 특별전 5~6일 개최 - BBS불교방송](https://news.google.com/rss/articles/CBMia0FVX3lxTE9TRm5aRnlCWWxCaXVQX3dWTFBYeU4tTHdLRUYtRDRzWDgyRnVnLThSN1dicHAwc2xnLWRya3prRWl4cXpILXdHTkFqYmRDTXVEXzFaQXhUTnhHWFNWd2s3elFYUjFMYzE4eXFJ?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: BBS불교방송
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 기념 ‘스토리업 쇼츠 특별전’ 개최 - 스마트경제](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvQTNKcVZYZ1laMzl3LWNPSGhEQUZ3bklMTTdqSDh5RzkwYVNlWmxXTl83aWZoODh0LVlNV2JvRTNHRW51cjdTRkZGVVQzckd6aXM1ZGxPUmdWX195TU1TdDIwV2h3dS14UmNDWGEzcw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 스마트경제
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, '스토리업 쇼츠 특별전'서 단편영화 10편 상영 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kSlFDVTV4Q2VCcWtJYm5tVkZoaExkeHlwT0FxVmd2SVBnLUFuSjEwdUNEY1ktX3A3dVBnOVlPWm9BdVgydFFKMUlSX0Izb2Zaam14ekl4bHdQYURjT0F2RERxNVY?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 매일일보
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단·CGV, 설립 20주년 기념 ‘스토리업 쇼츠 특별전’ 개최·‘일월오봉도’ 재해석 K-Text 굿즈 출시 - 여성소비자신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SRkRIY0taeHJraVM1MGNrZHZMdkwya0t0X2ItRmdNV3VwcWdMWGhPcFhNeVV1VHBrbU12QVhReWluQjhDSnRCQm04MzlnbFRKcEdETi01NnpxWVVyaDVwXzNTNGVjLW8?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 여성소비자신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 맞아 짧은 영화에 담긴 무한한 가능성 조명… ‘스토리업 쇼츠 특별전’ 마련 - CJ 뉴스룸](https://news.google.com/rss/articles/CBMiugJBVV95cUxNbG1GQWtqNjVvbDdvNWlqcXhJNE81Wlhscjk1MmNXTGFJTUx3dEt3SEJJbDNzYUYxeFdYZ2VBYjJBcHgwUFdkTGdmNGpjMUNILUl2VUh1d2R2Z2duMXNHMWtWQXFNZ1JDamIza28zNnJueWdiaVV0S2k1MlJJVHF4ZzVZdllIU3lKVDk0RkpPOTJ1RldzUnNCY3FDUzIyMWpxekk3OFFYb19yd3FzNndMMVZwTTV6LWtXMVNTNV9fQ01CYzdLdTRFRzl3VHBiUk1hd0wtOUhYUzFpSU9fVXlCcFNOcXNDTjJRN1VYdGFFVHBQQXhfSU55Z05YV21wSmhBTUhCbTNNdlhRSkY3ZjltdWVySTFRS3ZJcDJvaWs4NWNmT2JiRGZRTnl1MUN6cWdzYWozVUlXMWh5Zw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: CJ 뉴스룸
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [양산시 장학재단, 장학금 지급대상자 대폭 확대, 장학백서 등 발간 - 울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hQ2w1SThyZHNGbk55SExQY0M2TEQ3dFFRZVFWLXZydzBBQk5rNmpJY3dseXJIazVYcVJacExESGZDNUdCNFRZc2QyY3ZTSWRYWmdEMmxqSERRNXoxT0o3eUFuSThlWDBS0gFsQVVfeXFMT3MtQ1hSQ2V2ZlRPYzB1MVFhRWpTTU0yZVNDSFJTZURNbTItZ3QzVW42VkZzM3hNVGk4TUtRdTBkUzJFdi03VkF2ZzRNbS1hd2VKaThVWHVIOFBSbnc1QmVVaGZWOWstdkJJOTk4?oc=5)
+  - 기사일: 2026-12-01
+  - 출처: 울산매일 - 울산최초, 최고의 조간신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [전북문화관광재단, 베트남서 관광기업 해외 진출 성과 - 투데이안](https://news.google.com/rss/articles/CBMiakFVX3lxTE15WWNzU1FDaEkyRHFnTlh5bkI3QXdZUGdUVURBX2Q0YTRkTXcxdGNnc29iUUZjczltbWh6RnNEc3VMVUd1bTBCd0poMVZhdmRqUzNaYUZ0Rm9wa2FwWjIwZkxtUnBCbjJRMFE?oc=5)
   - 기사일: 2026-12-01
   - 출처: 투데이안
@@ -300,13 +384,13 @@
   - 기사일: 2026-11-16
   - 출처: 뉴스드림
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [CJ문화재단, 설립 20주년 '꿈지기 철학' 창작자 지원 성과 발표 - 마일드경제](https://news.google.com/rss/articles/CBMia0FVX3lxTE5LbnZiWV9LXzY0UUVzRnRxU0IwSFNKeEVfcTJhcHNLU3I2bTloMVZDbGZ6TG5venZGNW1QZzkwU256Rm9jdDA0T1BMMGF6V1VSdTR6UVFpbENUdVJWVk5xeXFCb3lucU1jTnRn?oc=5)
-  - 기사일: 2026-11-16
-  - 출처: 마일드경제
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단, 한국예술경영학회서 설립 20주년 창작자 지원 성과 발표 - KPI뉴스](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMVMtcm9GZEhvdlgwSWpnNWtqZWp1Mkx3enZOZ3dqVUhPYUhmSlMwcFkzc0FYV0hkWEhOTzZkR2I2SUJXbWlRU1gxZlNvblNtcElxN1FPNNIBU0FVX3lxTE1jZkhzZUZvaWJfa1lPS0pwbVVVWnEzaHoydkRBelVTelp5cFV1dHVZWFl0Rm9QY2hfejlSbjdnTnhOZTdRZml2TnV1MkJFZmNWa3Uw?oc=5)
   - 기사일: 2026-11-16
   - 출처: KPI뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 '꿈지기 철학' 창작자 지원 성과 발표 - 마일드경제](https://news.google.com/rss/articles/CBMia0FVX3lxTE5LbnZiWV9LXzY0UUVzRnRxU0IwSFNKeEVfcTJhcHNLU3I2bTloMVZDbGZ6TG5venZGNW1QZzkwU256Rm9jdDA0T1BMMGF6V1VSdTR6UVFpbENUdVJWVk5xeXFCb3lucU1jTnRn?oc=5)
+  - 기사일: 2026-11-16
+  - 출처: 마일드경제
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [설립 20주년 CJ문화재단, 젊은 창작자에 917억 후원 - 남다른디테일](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wT3hmeVlKTnJUVkxQM3VaT3VMSWNJdG5FQ3VtalFSaEZsOHhIaWJiZ20tQzZfTmFoLTNnY3I2Q0dPQQ?oc=5)
   - 기사일: 2026-11-16
