@@ -1,9 +1,29 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-04T07:00:43.293705+09:00
+수집 시각: 2026-12-04T20:28:02.007615+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [생거진천문화재단 ‘진천의 사계’, 대한민국 공공브랜드 대상 최우수상 - 중앙매일](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50LUxPV1RfbkVheGdfTUl3N3VHM0RjZU1ON1lrcVVhTTducy1FejFNQWs2M2lSalg0a1p4R3RfcFdjYjBRcENsWm04QV81UDlrZDRwVWRCQVlsckRHWUpCTXkyOEVIdw?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 중앙매일
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [경북대 발전 위한 통 큰 기부… 에스엘이충곤재단, 경북대에 5억원 쾌척 - 매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94aTVNUTA1M3l0cTRYcUZZWDlaT3k4VnpjT0s1ZDl0eFpabWsyT3RObXJvaldjY1hHM1VrTGhVRl9aNWYxM2pfYWNLRmFreDZ1V0hMMk4wYUZLZHhaUUdtTmVn?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 매일신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [천안사랑장학재단, 웨스글로벌㈜ 장학기금 1000만 원 기탁 - 엠뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TblM4SDBtQ0s2Yl9DczJVTkJTc0s4dnpqZTN6ajhoX2FKWUlvSGZqZGc5dWh5TGR0UlZxNExhZlJYcjRmZWFRWnhfb3NDX2tJQUJKUHU0TWFNUk5CSldoNzkxR2R1aW8?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 엠뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [웨스글로벌㈜, 천안사랑장학재단에 지역 인재 장학기금 1000만원 기탁 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjVlhDR1dBMTZlT1JaczNsMk1QcXkxNVV3cVlRVEpURHV1cmhNN19hbzJqMmFmT2FMNWRvaXhob2xoTGpLWnFuVmkyUDhpN0Q2d2QyTjdXTGV4ZGhJendLcnJhTVk?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 매일일보
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [설립 20주년 앞둔 현대차 정몽구 재단 “지원 넘어 사회문제 해결 주도할 것” - 더나은미래](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zeXAxd1lfNW84Z05WZzVJOFp3dUdySU1OSFhBcFZvckJfMi1tNGs4emRLSlJhVTNBeUY4RTIzLWx4OHJXU09fTklUdzBYSmVoaFE?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 더나은미래
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [한국장학재단 입주기업 ‘공간지각’, 스마트 주문 서비스로 전국 17개 행사 운영 - 포인트데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWGRQZFBuSDRfOENDMnR3OG1XZndicWVSQ05yYVh4aFZBS292ZUJYSzlVZVdsQ1I1bThwVVNkYW0ycGM4bW1SR2Q5cEE1UGtiZTJHX09xZG91aDlvdmtzcTV5LXZpLXRxVWtUZVN1QnnSAXRBVV95cUxPZkY2TUZEUW5fODNkZHlKRVI3VHZodjduaE9Ea3RaOGRQRnFVU2ZrWnR3MmVfRVRuQUFEMk14SGhNSmJ1ME9rR1NnSDhkSm5wb0dJYk9DemVQR2NuY0hkX2k5bTJnYkJvTjJhV0JPbjU0blB4OA?oc=5)
   - 기사일: 2026-12-03
   - 출처: 포인트데일리
