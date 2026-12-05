@@ -1,20 +1,24 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-04T20:28:02.007615+09:00
+수집 시각: 2026-12-05T13:08:40.969126+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [CJ문화재단, 설립 20주년 단편영화 특별전 - 한국금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE5BbEdHN3JvUWlvbk4wZkp4OFB5YWx6SjhRZ0VLdzU0LTNIOTZvenVHX2F5WFpWN3M3eXlzM0JINldqRGVmN0lnM3VnVm1HOUd4eEtkOERUeC1iYWpxX3A3NlcyZk5jUmtaVTFHVdIBcEFVX3lxTE9PWVltLS10dHdFSUdHNmpiRHV4cXROTlJSUXpRMl9FRHlqMGZuel9iZDZJMTRyZ05Bd0llczF6XzM5Vm81cFNld3hEaFZlLTFzVVRGWS1ybnJCS1l5UG8yb0xodzc1T2Z4VHVSLVV3S0E?oc=5)
+  - 기사일: 2026-12-05
+  - 출처: 한국금융경제신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [생거진천문화재단 ‘진천의 사계’, 대한민국 공공브랜드 대상 최우수상 - 중앙매일](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50LUxPV1RfbkVheGdfTUl3N3VHM0RjZU1ON1lrcVVhTTducy1FejFNQWs2M2lSalg0a1p4R3RfcFdjYjBRcENsWm04QV81UDlrZDRwVWRCQVlsckRHWUpCTXkyOEVIdw?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 중앙매일
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [생거진천문화재단 ‘진천의 사계’, 대한민국 공공브랜드 대상 최우수상 - 중앙매일](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1naUlyQkUzdlVnXzI4d1ladjFKS2JjME83V0t1YTlYU2dzcDZhN0hvMmJRcEpydUFkUF9hU2hDejNhNzNNTzJrTDN1X1dvOFRBX0FxS0EzSEROU3hjWDVrN0tFT3l5Nmc?oc=5)
   - 기사일: 2026-12-04
   - 출처: 중앙매일
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [경북대 발전 위한 통 큰 기부… 에스엘이충곤재단, 경북대에 5억원 쾌척 - 매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94aTVNUTA1M3l0cTRYcUZZWDlaT3k4VnpjT0s1ZDl0eFpabWsyT3RObXJvaldjY1hHM1VrTGhVRl9aNWYxM2pfYWNLRmFreDZ1V0hMMk4wYUZLZHhaUUdtTmVn?oc=5)
   - 기사일: 2026-12-04
   - 출처: 매일신문
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [천안사랑장학재단, 웨스글로벌㈜ 장학기금 1000만 원 기탁 - 엠뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TblM4SDBtQ0s2Yl9DczJVTkJTc0s4dnpqZTN6ajhoX2FKWUlvSGZqZGc5dWh5TGR0UlZxNExhZlJYcjRmZWFRWnhfb3NDX2tJQUJKUHU0TWFNUk5CSldoNzkxR2R1aW8?oc=5)
-  - 기사일: 2026-12-04
-  - 출처: 엠뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [웨스글로벌㈜, 천안사랑장학재단에 지역 인재 장학기금 1000만원 기탁 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjVlhDR1dBMTZlT1JaczNsMk1QcXkxNVV3cVlRVEpURHV1cmhNN19hbzJqMmFmT2FMNWRvaXhob2xoTGpLWnFuVmkyUDhpN0Q2d2QyTjdXTGV4ZGhJendLcnJhTVk?oc=5)
   - 기사일: 2026-12-04
@@ -23,6 +27,10 @@
 - [설립 20주년 앞둔 현대차 정몽구 재단 “지원 넘어 사회문제 해결 주도할 것” - 더나은미래](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zeXAxd1lfNW84Z05WZzVJOFp3dUdySU1OSFhBcFZvckJfMi1tNGs4emRLSlJhVTNBeUY4RTIzLWx4OHJXU09fTklUdzBYSmVoaFE?oc=5)
   - 기사일: 2026-12-04
   - 출처: 더나은미래
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [천안사랑장학재단, 웨스글로벌㈜ 장학기금 1000만 원 기탁 - 엠뉴스](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TblM4SDBtQ0s2Yl9DczJVTkJTc0s4dnpqZTN6ajhoX2FKWUlvSGZqZGc5dWh5TGR0UlZxNExhZlJYcjRmZWFRWnhfb3NDX2tJQUJKUHU0TWFNUk5CSldoNzkxR2R1aW8?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 엠뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [한국장학재단 입주기업 ‘공간지각’, 스마트 주문 서비스로 전국 17개 행사 운영 - 포인트데일리](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWGRQZFBuSDRfOENDMnR3OG1XZndicWVSQ05yYVh4aFZBS292ZUJYSzlVZVdsQ1I1bThwVVNkYW0ycGM4bW1SR2Q5cEE1UGtiZTJHX09xZG91aDlvdmtzcTV5LXZpLXRxVWtUZVN1QnnSAXRBVV95cUxPZkY2TUZEUW5fODNkZHlKRVI3VHZodjduaE9Ea3RaOGRQRnFVU2ZrWnR3MmVfRVRuQUFEMk14SGhNSmJ1ME9rR1NnSDhkSm5wb0dJYk9DemVQR2NuY0hkX2k5bTJnYkJvTjJhV0JPbjU0blB4OA?oc=5)
   - 기사일: 2026-12-03
@@ -1020,6 +1028,10 @@
   - 기사일: 2026-10-28
   - 출처: 나눔경제뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단·퐁피두센터 한화, 설립 20주년 맞아 ‘재즈위크’ 개최·두번째 컬렉션 전시 ‘샤갈, 너머의 여정’ 진행 - 여성소비자신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPRTFyMHlBcFNFRTFZRFgxc2JSVUc0amJ0X0tIMWpZa0NsOWxRd1dsNldBTU5kT1VUazhKZlVfNk12bi1aM052b0FUTm9LM3pkSUY5OUY1LWstbWlkZFFBRXdoYVNudw?oc=5)
+  - 기사일: 2026-10-28
+  - 출처: 여성소비자신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단, 설립 20주년 맞아 ‘재즈위크’ 개최 - 핀테크경제신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vWXJ6Rzg5VXhGdkhEdGdBd0ctRl80TjRoNzNVNHBZSHdHaDRTeG5aQ0kzM05NY0ExYXhhWEtVS2RwVV9ER0RZT3B4N3d5SnpSMXh3NFpTQTEtLU5YdVVjRU9qYjJiNE1W?oc=5)
   - 기사일: 2026-10-28
   - 출처: 핀테크경제신문
@@ -1039,10 +1051,6 @@
 - [“재즈 8팀이 나흘간 무료 공연”…CJ문화재단, 창립 20주년 맞아 ‘재즈위크’ 개최 - 더게이트](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KQ1RWaW85WjE4dTd0VTJIU3hkdFZzVlJvZUVrVlVJc0dweWp3bGVrM1p0YjhzWnB1T1F6Y05vLVdRR1hkc1ZCazhQQTR3Sko1bEJUQzRHOEVCbDBVTVg1cURMWV9pbmJL0gFsQVVfeXFMTnJySk1pc1kyMFhMeTdnbXQ0QWxLdUs2ZDV0NThSU3JOTVdock53bm1tdEkxQUZ6VWJKT0REUHVRMUlPSHdUalQ0TkJid2dQQzJKS243QlZyZm95TzZSTEdnYTdRRzNvUXgta25o?oc=5)
   - 기사일: 2026-10-28
   - 출처: 더게이트
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [CJ문화재단·퐁피두센터 한화, 설립 20주년 맞아 ‘재즈위크’ 개최·두번째 컬렉션 전시 ‘샤갈, 너머의 여정’ 진행 - 여성소비자신문](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPRTFyMHlBcFNFRTFZRFgxc2JSVUc0amJ0X0tIMWpZa0NsOWxRd1dsNldBTU5kT1VUazhKZlVfNk12bi1aM052b0FUTm9LM3pkSUY5OUY1LWstbWlkZFFBRXdoYVNudw?oc=5)
-  - 기사일: 2026-10-28
-  - 출처: 여성소비자신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단·퐁피두센터 한화, 설립 20주년 맞아 ‘재즈위크’ 개최·두번째 컬렉션 전시 ‘샤갈, 너머의 여정’ 진행 - 여성소비자신문](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QREMtR0NuVXYtQm1VdkpISDVzVHM5Q3d3alp4SWozSlZFQWk0UnJfcngtWmROajJtbFdFaFZNYy1RblU5TU9rSTdKTl9jSXV2SlA4TzFsNU10TnhMaEgwd0tBSQ?oc=5)
   - 기사일: 2026-10-28
@@ -1743,6 +1751,10 @@
 - [용산문화재단 출범… 지역 역사·문화 유기적 연결 - 서울Pn](https://news.google.com/rss/articles/CBMiakFVX3lxTE9DT0xGell2dmVrMVFZUXFkakliNkgtNHU5TlF2WHF6RGF6Z09ENFUzMXU1UzRQYkdoVkF3REV5M2dIN2NtdHU0bWt4V1FHdGxvd2xiSGxaZU1PVVdyNjBHUk01NHQ5eXhISEE?oc=5)
   - 기사일: 2026-03-05
   - 출처: 서울Pn
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용산문화재단 공식 출범…임형주 이사장 "K-컬쳐 중심 될 것" - YTN 사이언스](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSEpYS0RuTGxRYVd1Sm9lOW1IYWdhWXppbXZyR2VMWlNNSm5mRTJzY1JodWd5RlhtY0dfQjczS3lzalZQZThhNmZCNmNHVnRNSWgxdVh0TXF5SlB0SHRCYlNReXN1Q3RLSGl4VlEtWC1mOVc1Z2Z2X1VMS1FDS2N1ZjFLQm8?oc=5)
+  - 기사일: 2026-03-04
+  - 출처: YTN 사이언스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [평택시문화재단, 문화예술 후원 플랫폼 ‘WAT’ 공식 출범 - Daum](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95dlpoczBHRzRJWGlEdTI0ZHkxX3F1OTdlM1NBR1pCa29CQmZYb0NVbUhmNFZwSEY0eXlmQ2dkOHdvMmZNTVhsTm94N24weTA?oc=5)
   - 기사일: 2026-03-03
