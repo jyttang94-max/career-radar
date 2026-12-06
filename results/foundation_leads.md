@@ -1,9 +1,13 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-05T13:08:40.969126+09:00
+수집 시각: 2026-12-06T12:44:40.985702+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- ["천안의 미래 인재 키우는 든든한 나눔"… 웨스글로벌㈜, 천안사랑장학재단에 첫 장학기금 1,000만 원 기탁 - 충청탑뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QSEtndWQ1aEtUMzYzcnppYWVNcDllOTVLRWlWTUtzRm5hcElwcXBJa2ZrOWR4WHEyTmlibDYtVTB4cFFERW1RZ0NVOVM2dHlZSXNmYjBjSGh6R3plVW1GTG1tVkU?oc=5)
+  - 기사일: 2026-12-05
+  - 출처: 충청탑뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단, 설립 20주년 단편영화 특별전 - 한국금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE5BbEdHN3JvUWlvbk4wZkp4OFB5YWx6SjhRZ0VLdzU0LTNIOTZvenVHX2F5WFpWN3M3eXlzM0JINldqRGVmN0lnM3VnVm1HOUd4eEtkOERUeC1iYWpxX3A3NlcyZk5jUmtaVTFHVdIBcEFVX3lxTE9PWVltLS10dHdFSUdHNmpiRHV4cXROTlJSUXpRMl9FRHlqMGZuel9iZDZJMTRyZ05Bd0llczF6XzM5Vm81cFNld3hEaFZlLTFzVVRGWS1ybnJCS1l5UG8yb0xodzc1T2Z4VHVSLVV3S0E?oc=5)
   - 기사일: 2026-12-05
   - 출처: 한국금융경제신문
@@ -24,6 +28,10 @@
   - 기사일: 2026-12-04
   - 출처: 매일일보
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [양산시 장학재단, 장학금 지급대상자 대폭 확대, 장학백서 등 발간 - 울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hQ2w1SThyZHNGbk55SExQY0M2TEQ3dFFRZVFWLXZydzBBQk5rNmpJY3dseXJIazVYcVJacExESGZDNUdCNFRZc2QyY3ZTSWRYWmdEMmxqSERRNXoxT0o3eUFuSThlWDBS0gFsQVVfeXFMT3MtQ1hSQ2V2ZlRPYzB1MVFhRWpTTU0yZVNDSFJTZURNbTItZ3QzVW42VkZzM3hNVGk4TUtRdTBkUzJFdi03VkF2ZzRNbS1hd2VKaThVWHVIOFBSbnc1QmVVaGZWOWstdkJJOTk4?oc=5)
+  - 기사일: 2026-12-04
+  - 출처: 울산매일 - 울산최초, 최고의 조간신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [설립 20주년 앞둔 현대차 정몽구 재단 “지원 넘어 사회문제 해결 주도할 것” - 더나은미래](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zeXAxd1lfNW84Z05WZzVJOFp3dUdySU1OSFhBcFZvckJfMi1tNGs4emRLSlJhVTNBeUY4RTIzLWx4OHJXU09fTklUdzBYSmVoaFE?oc=5)
   - 기사일: 2026-12-04
   - 출처: 더나은미래
@@ -41,6 +49,10 @@
   - 출처: 월드장애인사랑뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [한국새생명복지재단 송창익 이사장, 창립 20주년 맞아 ‘새로운 20년 미래 비전’ 선포 - 서울복지신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiOEZyX01mUVFQNnNIbHE5NHpoYVNKRFJPTFRjdWpqTGFxUl91Zkc2QnNOYVU1WGw5UXFJc1dzU1ViTkpDOXl3UFRjdW9DQjlweWZvdHk4LThxd0x1Vi1NQjd4R21pcWd60gFoQVVfeXFMUGI4RnJfTWZRUVA2c0hscTk0emhhU0pEUk9MVGN1ampMYXFSX3VmRzZCc05hVTVYbDlRcUlzV3NTVWJOSkM5eXdQVGN1b0NCOXB5Zm90eTgtOHF3THVWLU1CN3hHbWlxZ3o?oc=5)
+  - 기사일: 2026-12-03
+  - 출처: 서울복지신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [한국새생명복지재단 송창익 이사장, 창립 20주년 맞아 ‘새로운 20년 미래 비전’ 선포 - 서울복지신문](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpTUhMLUZvQ2VQV0pfVWhpY3hnOTc0My10bWdjMmhaeE5yVk9VaGNKU3FhQWtUUmw1SUtyZmhtVW03d1RqaGMweWtXY1N3YzdONlA3b0toZVBSV1Vfd1RYQ0RLWVHSAWhBVV95cUxQYjhGcl9NZlFRUDZzSGxxOTR6aGFTSkRST0xUY3VqakxhcVJfdWZHNkJzTmFVNVhsOVFxSXNXc1NVYk5KQzl5d1BUY3VvQ0I5cHlmb3R5OC04cXdMdVYtTUI3eEdtaXFneg?oc=5)
   - 기사일: 2026-12-03
   - 출처: 서울복지신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
@@ -77,6 +89,10 @@
   - 출처: 스포츠월드
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [(산업-라운지) 오뚜기 / BBQ / CJ문화재단 / 애경산업 ‘럽센트' / LF 킨 / 넷마블 / 오비맥주 / - 비즈니스리포트](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VaGdMcGpaNEExbEo4b21fT0tKbW5uOEdIVHgtQ0hsQVdaZzFZWmFBXzhDa2MwZ1JpSEdnV2Ixal9UdkFsU2d1M29IUi1EbXE5bVBRcDZpUzctYWdKN0JpeFNsTVdDeUdJTk1J?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 비즈니스리포트
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(산업-라운지) 오뚜기 / BBQ / CJ문화재단 / 애경산업 ‘럽센트' / LF 킨 / 넷마블 / 오비맥주 / - 비즈니스리포트](https://news.google.com/rss/articles/CBMib0FVX3lxTE5TUmE1ekNxUjMtSmlIN3htdkJjQVBGX3ZBN2JzRkdEVi1mSXVNVWg5NmNORDZnWGtTUFVzR0ZjVGxVaEtkT2pvbkxVZ1BYMTJOQ0xobDdlb2dFWTNuUVM5R3pOUk1SMG5RSS1maEFYTQ?oc=5)
   - 기사일: 2026-12-02
   - 출처: 비즈니스리포트
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
@@ -128,10 +144,6 @@
   - 기사일: 2026-12-02
   - 출처: CJ 뉴스룸
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [양산시 장학재단, 장학금 지급대상자 대폭 확대, 장학백서 등 발간 - 울산매일 - 울산최초, 최고의 조간신문](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hQ2w1SThyZHNGbk55SExQY0M2TEQ3dFFRZVFWLXZydzBBQk5rNmpJY3dseXJIazVYcVJacExESGZDNUdCNFRZc2QyY3ZTSWRYWmdEMmxqSERRNXoxT0o3eUFuSThlWDBS0gFsQVVfeXFMT3MtQ1hSQ2V2ZlRPYzB1MVFhRWpTTU0yZVNDSFJTZURNbTItZ3QzVW42VkZzM3hNVGk4TUtRdTBkUzJFdi03VkF2ZzRNbS1hd2VKaThVWHVIOFBSbnc1QmVVaGZWOWstdkJJOTk4?oc=5)
-  - 기사일: 2026-12-01
-  - 출처: 울산매일 - 울산최초, 최고의 조간신문
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [전북문화관광재단, 베트남서 관광기업 해외 진출 성과 - 투데이안](https://news.google.com/rss/articles/CBMiakFVX3lxTE15WWNzU1FDaEkyRHFnTlh5bkI3QXdZUGdUVURBX2Q0YTRkTXcxdGNnc29iUUZjczltbWh6RnNEc3VMVUd1bTBCd0poMVZhdmRqUzNaYUZ0Rm9wa2FwWjIwZkxtUnBCbjJRMFE?oc=5)
   - 기사일: 2026-12-01
   - 출처: 투데이안
@@ -147,6 +159,10 @@
 - [부천여성청소년재단, AI에 상담 맡기지 않는다 - 팩트공감](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfMHJXbVpnUVhkQTY3MzJYaExpWHgzckM1X0FCYmhWQ0ZKZWxrLUpkVGJKclBWVlpMN29DdHlJQzM2ZzJpS09kRjlsN05NTDlwaXZPNjhfbkdjSmlxLUlkNE93Nld2MzJu?oc=5)
   - 기사일: 2026-11-30
   - 출처: 팩트공감
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(재)고령군인재육성재단 창립총회 개최 - 다경뉴스](https://news.google.com/rss/articles/CBMiREFVX3lxTE5OSm5OYXRpYUR1VFN0X2F1WXphS1EtNVBaRWJRSVd4cXZUcEtQTEkwWENQSTA1SGYtNzRsZHQxRnFNdzMt?oc=5)
+  - 기사일: 2026-11-30
+  - 출처: 다경뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [남원시 춘향장학재단, 2027년 사무국 신설…장학·교육사업 전담 - 국제뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE15dEh4Um5wMmFlWGlNZWtCWGN6T3VMUzVVdGRvc2FTVzhudGZ2OUtsLXgxNWt1WW1KQU1SVGZyY1lycTktdnh3WW91ZXBpc1k3bWVJLVRFV0Rna1hOcFFfTWFtbFVGaUVRN2JSSk5B?oc=5)
   - 기사일: 2026-11-30
@@ -296,11 +312,11 @@
   - 기사일: 2026-11-22
   - 출처: 파이낸셜투데이
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [김현정 강남구의회 부의장, 강남문화재단·문화원 예산 집행 및 사업 운영 적정성 집중 점검 - 강남포스트](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoYlR6SnNkakhGZnB4QzRpQ1RHSno3OWlSYktMcXA5MWpsNDJ5eW96ZDEwby1Qd2hzNGJ4TEJGTzFiLUNtWVdJTVl5Zkg0azI0NU9iQWFCcUlxVjJ5RXRmV0l1ek1mUQ?oc=5)
+- [김현정 강남구의회 부의장, 강남문화재단·문화원 예산 집행 및 사업 운영 적정성 집중 점검 - 강남포스트](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0QlVVamN1dGJLdWcyd2ZGbmJtVkxZVXRLeTdZVlV0M3ItX1dZS1ZlRmJGUUZBWmNUMlJiMVI3T0ZvdjU2dTJKOW5YYUhsSEYwSTFwakl0QlAzVnE4VUlZRjR0TQ?oc=5)
   - 기사일: 2026-11-22
   - 출처: 강남포스트
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [김현정 강남구의회 부의장, 강남문화재단·문화원 예산 집행 및 사업 운영 적정성 집중 점검 - 강남포스트](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0QlVVamN1dGJLdWcyd2ZGbmJtVkxZVXRLeTdZVlV0M3ItX1dZS1ZlRmJGUUZBWmNUMlJiMVI3T0ZvdjU2dTJKOW5YYUhsSEYwSTFwakl0QlAzVnE4VUlZRjR0TQ?oc=5)
+- [김현정 강남구의회 부의장, 강남문화재단·문화원 예산 집행 및 사업 운영 적정성 집중 점검 - 강남포스트](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoYlR6SnNkakhGZnB4QzRpQ1RHSno3OWlSYktMcXA5MWpsNDJ5eW96ZDEwby1Qd2hzNGJ4TEJGTzFiLUNtWVdJTVl5Zkg0azI0NU9iQWFCcUlxVjJ5RXRmV0l1ek1mUQ?oc=5)
   - 기사일: 2026-11-22
   - 출처: 강남포스트
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
@@ -484,6 +500,10 @@
   - 기사일: 2026-11-12
   - 출처: 더쎈뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [﻿종근당고촌재단, ﻿베트남·인도네시아 대학생 장학금 지원 - 뉴스웍스](https://news.google.com/rss/articles/CBMib0FVX3lxTE1pWXFSdDVibkNKRkZhRWVURnJuNUxpMEt5OEYteEVDcmV1NVRoZ2R4eDUxdFVYZTBuYzFvVVJaSmJnaEkwSU55SUJtRWRZZGsxRnNRWko2RXNNMVVTWWgtVUxxbmpzUmRHMHE3bXlFSdIBc0FVX3lxTFBEN1dJNmR5dDIydWxlcFVldEhOY3FtNEtCV1Vxck1iLUdzY01IbzcyV01hMTJHZHh0djdPdEdQWmJLTlhJb2pROGYzTXNfWHhaRkJWY2ZCaW1TcVA4bVl6Rzh5WjNOekhacnFIQnVRUGRxTjg?oc=5)
+  - 기사일: 2026-11-12
+  - 출처: 뉴스웍스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [김천시, ‘관광문화재단’ 설립한다 - 대구일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2YVNZajkwYnVzenE0YWdzaWpfeW5wREVuV3lWa0VlOTdUd0txS1ViTTk5TU1NX2JydUVONnkxei1IcXplQlNMa1VVTl96bVpKb1pKM1I4UkJQQnRXcTJGM1Y1WHp1Qmlv?oc=5)
   - 기사일: 2026-11-12
   - 출처: 대구일보
@@ -523,6 +543,14 @@
 - [파마리서치문화재단, 2026 메세나대상 '문화공헌상' 수상 - 월요신문](https://news.google.com/rss/articles/CBMiakFVX3lxTFBjXzNJNXRJWUdBbHdYc0FuSkdUTzYxZFNVT0dla0ZVQU90VUEtMWdFdUhNdTAwSW1MMW5MajBYMXduMzJwbnhZM0U4NHFxcmZfbjlCcDRDczlfSTRhT1FxWUVMUkw3X0VxMXc?oc=5)
   - 기사일: 2026-11-11
   - 출처: 월요신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [롯데문화재단 ‘메세나대상’ 대상 수상...“예술생태계 든든한 동반자 역할 다할 것” - 데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE1sSms4NUF0bl85ZjJzbXp0VnVxU2Vicmk5QXhYMndLaGZLZlJlb3N4dWdMaV9XSzA2dkk5X21OZ2xfUDJlckp3XzQ3X3ZBOVpfbFJQVlgxMFpvSi1rZE5QZmN2aFpkYi0wWndrNXZ5SdIBc0FVX3lxTFB0dXBGakloUTI2QzF5djNPbEZpOU5xZmZuc3RWbWstdHhZNEx3UlJ3U3lpODcyTmVQamN6UFdZU2Qwd0ZseWZvSFdQRzhiRkMwQnR4S0tyWG9pNmNiWjg2SURCZVhxWXVXc0paRXE2WmNTbms?oc=5)
+  - 기사일: 2026-11-11
+  - 출처: 데일리한국
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [파마리서치문화재단, 2026 메세나대상 '문화공헌상' 수상 - 마일드경제](https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WGE4Nkk2cU1JWkZyM0NfMTYtZHZNV0pHem5zY1l3b08tejM2ZGdMcENYQmVfcTItLWJCWFpwYTBhV3BwOVJDMjdzWm53UlZCNHQzOWdBV0hDVjVOaXItcjI0azRNWE5tMHc4?oc=5)
+  - 기사일: 2026-11-11
+  - 출처: 마일드경제
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [평화재단, 12일 창립 22주년 심포지엄…생존전략 모색 : 문화 - 재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IOWhRdFQ4ajZwVldyYVZKNlJZNUNxbHRGLVl2ZUVvSEMycEtXYmtDUHFtaWJFdE5ad1l3SFcxNm9UQnFaTUx3VGdvbw?oc=5)
   - 기사일: 2026-11-11
@@ -575,10 +603,6 @@
 - [롯콘 300만명·롯뮤 80만명…롯데문화재단 메세나 대상 - 아주경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdG1KTDBWS24tdGlYV1hBdTF3MlhzaEJhTkN2NUZlZVJ6OHlxYmx3V05TUlg0Z2JBUnR4bHV3MlM2d3dWMV9QTjVEMGtIb2hvYmRsMmt5OGhPQdIBWEFVX3lxTE9qNHZtMWZ6TngwNkhlREFtQkJJNDdrT0dqWnA1N0FrMzhmdWRhQWNUcG9YUUxFRVRzNDJzMU9GeFIwSGhhbDFvdjdoRmV3WVZ4eWxoRktZMEE?oc=5)
   - 기사일: 2026-11-11
   - 출처: 아주경제
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [롯데문화재단 ‘메세나대상’ 대상 수상...“예술생태계 든든한 동반자 역할 다할 것” - 데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE1sSms4NUF0bl85ZjJzbXp0VnVxU2Vicmk5QXhYMndLaGZLZlJlb3N4dWdMaV9XSzA2dkk5X21OZ2xfUDJlckp3XzQ3X3ZBOVpfbFJQVlgxMFpvSi1rZE5QZmN2aFpkYi0wWndrNXZ5SdIBc0FVX3lxTFB0dXBGakloUTI2QzF5djNPbEZpOU5xZmZuc3RWbWstdHhZNEx3UlJ3U3lpODcyTmVQamN6UFdZU2Qwd0ZseWZvSFdQRzhiRkMwQnR4S0tyWG9pNmNiWjg2SURCZVhxWXVXc0paRXE2WmNTbms?oc=5)
-  - 기사일: 2026-11-11
-  - 출처: 데일리한국
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [김천시, 관광문화재단 설립 본격 추진...전담 TF팀 신설:시대일보 - 시대일보](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVT19OSHVYUmt3Z0JjVUMzbmppVlg1QVdSMzQyeHZOQjF1a0xIS2Vta0daUmIzOE9TZlBOckJENG1QX0dGMHBSaWNB0gFnQVVfeXFMTlJsN2FYWVRSVHRsYkJVRTl3T3AycEwxMnRPeHI3M0tZWGNveE5yR3ZEX2V2MHlHZlZnS2RKX3NiV2VleGtEc1hFTVRKeFRDTGtKR2k2ZlJMS014b3VkSWNNNnVYUWU4SQ?oc=5)
   - 기사일: 2026-11-10
@@ -1908,6 +1932,10 @@
   - 기사일: 2025-10-28
   - 출처: 경인일보
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [명인 다문화장학재단, 2학기 장학생 50명 모집…1인당 400만원 지원 - 더나은미래](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94WHZSZjlMWEZzY1JVOGRmSzVqV0lMZFB5bkNUczNtMVh2T0JQX0V2a0lrNkM0Smc2TnZRTHJIMmZPQUctTlFDS2huNUlKT1hKQ2c?oc=5)
+  - 기사일: 2025-10-14
+  - 출처: 더나은미래
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [천안문화재단, 제3기 정책자문위원회 출범 - 지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DNWdsUk1QcExCdGRsbVUxdHFrUTlLYXM3T29VOEY1cWstc1d5S2RSSURTNzlTRElTSHZfVTl0TGdBYndrTEgyUzI5ekJheGRadXAzNTVn?oc=5)
   - 기사일: 2025-10-02
   - 출처: 지디넷코리아
@@ -2023,6 +2051,10 @@
 - [국내 첫 민간장학재단 설립 ‘인재보국’… “인재육성 뜻 계승, 나라의 미래 준비” - 동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE42bTRBZzdaemhpSmIwQzRiSktuQ0Q2SGFPbGtRRUF4cndzd2tpQkdibEV5QkUtVTZ0ajBTMl94Ykh1aUEtaHYwWUlZVlNDTFJOczNEY3F1QmJ4RDlFc0JGUmdraTBIbDNUQjA5NGc0bUlsUUVDcGc?oc=5)
   - 기사일: 2024-12-06
   - 출처: 동아일보
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(단독) 최기원 SK행복나눔재단 이사장, 개인회사 설립해 부동산 임대사업 - 비즈한국](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVZU1CVDdlTEhsdG9YWTA0cWtfVzBIcGFnR3E5Qy1GaVllY2FHdEdJNFdya2ROc0EzX0xuQ1ZYU3RUWjZweFhTeXBxNFpNcmhSYXpUQw?oc=5)
+  - 기사일: 2024-12-04
+  - 출처: 비즈한국
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [고연장학재단, 장학금·후원금 6000만 원 전달 - 국제신문](https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1V5OTBQbUpOUW1NZDNhaW9JN0hZbGotQ2JibDNEenBQS256Y1VaNnBJRzRRRFFlbHFGWG91QWRIeGQtOEZwWkg5UGI0VWJFcmFoZkhaeERXVldEUzNVclU3WHllVkYzckhocncxQzFuNl8zZGF2V3JOcDFabl9XZ1VmT1l2T2c2NEQ2RVFB?oc=5)
   - 기사일: 2024-12-02
