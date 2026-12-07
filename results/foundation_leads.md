@@ -1,9 +1,17 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-06T12:44:40.985702+09:00
+수집 시각: 2026-12-07T13:04:39.380224+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [롯데장학재단, 베트남 한국어교육 지원사업 신설…5000만원 규모 지원 - 잡포스트](https://news.google.com/rss/articles/CBMibkFVX3lxTE5JcURXblRIVmdTWWdfWmtpaDE3N3A5UTVLS1ZJN3ZkV3JNWFFMenVkeTktU1JMajZwbUdTeElyQi1HaVR2TExPajZtdk1Zb3pVMlRXUjk4Y0pmTXdCRTZ0NTZpbXFiTGhWMWJOVXln0gFyQVVfeXFMUG5mMEhyWkJmRGtDT20zX01TRlJmNm1NSkVzZnRTYVZpdWc0ZXR2aktjQ29PVThnbWVOZ3NVbUo4am9ad3kyNGcxbmk1N3QtYVdVM0plS3F5b3l6Y25pUml2ZUdJS0UzTnpFXy1OZHBBR1BB?oc=5)
+  - 기사일: 2026-12-07
+  - 출처: 잡포스트
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [고암장학재단, 경주 지역 학생 52명에 장학금 5,200만원 전달 - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fOWFERnV1MmRZRjRaSllzdkpYUUdWNzRvZmRQS25hY3NFRUx2WXBNZlJIVk1QUjd1SU9tNGdlY1pnNlNjMjhZNGFSenVXRU5rNF92aG9rNGUyelUySUY0SHdGT0N1cjl1YVUwRkN2Zw?oc=5)
+  - 기사일: 2026-12-06
+  - 출처: 뉴스파이어
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - ["천안의 미래 인재 키우는 든든한 나눔"… 웨스글로벌㈜, 천안사랑장학재단에 첫 장학기금 1,000만 원 기탁 - 충청탑뉴스](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QSEtndWQ1aEtUMzYzcnppYWVNcDllOTVLRWlWTUtzRm5hcElwcXBJa2ZrOWR4WHEyTmlibDYtVTB4cFFERW1RZ0NVOVM2dHlZSXNmYjBjSGh6R3plVW1GTG1tVkU?oc=5)
   - 기사일: 2026-12-05
   - 출처: 충청탑뉴스
@@ -11,6 +19,10 @@
 - [CJ문화재단, 설립 20주년 단편영화 특별전 - 한국금융경제신문](https://news.google.com/rss/articles/CBMibEFVX3lxTE5BbEdHN3JvUWlvbk4wZkp4OFB5YWx6SjhRZ0VLdzU0LTNIOTZvenVHX2F5WFpWN3M3eXlzM0JINldqRGVmN0lnM3VnVm1HOUd4eEtkOERUeC1iYWpxX3A3NlcyZk5jUmtaVTFHVdIBcEFVX3lxTE9PWVltLS10dHdFSUdHNmpiRHV4cXROTlJSUXpRMl9FRHlqMGZuel9iZDZJMTRyZ05Bd0llczF6XzM5Vm81cFNld3hEaFZlLTFzVVRGWS1ybnJCS1l5UG8yb0xodzc1T2Z4VHVSLVV3S0E?oc=5)
   - 기사일: 2026-12-05
   - 출처: 한국금융경제신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 설립 20주년 맞아 짧은 영화에 담긴 무한한 가능성 조명... ‘스토리업 쇼츠 특별전’ 마련 - 뉴스에이](https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUG0yOTVUYU9NNl9zTFNJTEtKUzlRekZZSmZqRUY2U3ZCdmM2SWpmSWNGQU52WG11a1ZJMlhXQmpjSF9fYnoyTGVFcFk5Q2toT2ZqMGNLUHFGbC1fR19Famo4dHRWVmY5OGc?oc=5)
+  - 기사일: 2026-12-05
+  - 출처: 뉴스에이
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [생거진천문화재단 ‘진천의 사계’, 대한민국 공공브랜드 대상 최우수상 - 중앙매일](https://news.google.com/rss/articles/CBMiZkFVX3lxTE50LUxPV1RfbkVheGdfTUl3N3VHM0RjZU1ON1lrcVVhTTducy1FejFNQWs2M2lSalg0a1p4R3RfcFdjYjBRcENsWm04QV81UDlrZDRwVWRCQVlsckRHWUpCTXkyOEVIdw?oc=5)
   - 기사일: 2026-12-04
@@ -20,7 +32,7 @@
   - 기사일: 2026-12-04
   - 출처: 중앙매일
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [경북대 발전 위한 통 큰 기부… 에스엘이충곤재단, 경북대에 5억원 쾌척 - 매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94aTVNUTA1M3l0cTRYcUZZWDlaT3k4VnpjT0s1ZDl0eFpabWsyT3RObXJvaldjY1hHM1VrTGhVRl9aNWYxM2pfYWNLRmFreDZ1V0hMMk4wYUZLZHhaUUdtTmVn?oc=5)
+- [에스엘이충곤재단, 경북대에 5억원 쾌척 - 매일신문](https://news.google.com/rss/articles/CBMiYkFVX3lxTE94aTVNUTA1M3l0cTRYcUZZWDlaT3k4VnpjT0s1ZDl0eFpabWsyT3RObXJvaldjY1hHM1VrTGhVRl9aNWYxM2pfYWNLRmFreDZ1V0hMMk4wYUZLZHhaUUdtTmVn?oc=5)
   - 기사일: 2026-12-04
   - 출처: 매일신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
@@ -1999,6 +2011,10 @@
 - [‘이공계 인재 육성’ 운해장학재단, 장학생 400명에 장학금 32억원 전달 - 서울신문](https://news.google.com/rss/articles/CBMid0FVX3lxTFBkRzdBWC1vZUJMZEhGS2lDa3I1bnVZakhBam92c3pPd0RaeGhxWmN2TTVxaWhiUUJJN3FqS3FVLTBYN0dzdmVUUW5qNC1sRks5WkduTHkzWEVocm5ZeHJrZmRJR3Zhb1pNdlMwTmVMMXUzS014cExJ?oc=5)
   - 기사일: 2025-02-27
   - 출처: 서울신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [K컬처 수혜기업, 예술 투자엔 소극적...대기업 60% 문화재단도 없어 - 여성신문](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fYUFQT0xINERJb2lkYXowaUdvYThITEljc2cxU2xLRGFHNFdaenZyUjVYbEZRYWpfTWsyWXVGUjlYQXhjZXZRRkgxNGw4MW1GdHlUa2pJSDFIZzN1Z3NyN1pVbmxKMG43empKYk1lTdIBc0FVX3lxTE5GQXpIejVTZnRBLVJvb2llYllwX2ZFVnZIdHVxbG9CblZzS2Q4a0JScE9DQXU3ajk4SE5hLXBCQUZKVExFeGtiLUR2WFhOTE53YUluVkNkcjJJODc3OHotMHNCNllFTmpZTFhWSHFPZDdWak0?oc=5)
+  - 기사일: 2025-02-16
+  - 출처: 여성신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [문화예술 키우는 기업문화재단들…10년간 1조1천억원 후원 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0SDVUT2JHbGFmTl9lQTJMMmp2aGtoRjZhRVBMWDFVdnctbUJPdnZfWU5EbEU3SUx5OFhCbWh2NG1OR2JTZXQ5N0R5NFY3MG1WbUhYc0JiY1Z1XzDSAWBBVV95cUxPV0o4RlJ4aC14NGVrMnhEUjUwVm9HVHdkOU9NVmprcnpzbU9GeHdqSEtldzZiS1ExUVBJU2tCMWtjVlpmb29xSERGd3VZcFlfQXM2OEVjdHFGS3l4UDJjdWQ?oc=5)
   - 기사일: 2025-02-11
