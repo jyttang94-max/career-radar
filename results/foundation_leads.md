@@ -1,16 +1,44 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-08T17:04:04.939959+09:00
+수집 시각: 2026-12-09T16:31:57.242541+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [함양군, 문화관광재단 설립추진위원회 2차 회의 개최 - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE9pY1NtczBlSlQxalJES3RZcFN4ME8tUXRmYmdZM19hTDlZdm53WjhFV3Fha09ldWVyOXg3TjJqUE15c0J3VEU1M0dPSF9xTU12aFBfWjBJdWg5MldFYVZpSmlMbFJ5ZjUtem1CaWpVVQ?oc=5)
+  - 기사일: 2026-12-09
+  - 출처: 뉴스파이어
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [농업회사법인 ㈜대동농산, 밀양시민장학재단에 장학기금 500만 원 기탁 - 영남신문](https://news.google.com/rss/articles/CBMibkFVX3lxTE1zN1hwTnB5RzZtR0NkTGVVcERXWUJjVjdGWEZta2IzYU9uY25aUENsUUpBMHh3SnZNc1BRLURkTXVtOURsRjNQeGp0WHJtNGNSbXJYS2JPdy1MZ3IwdUNkOEV5ZjRCRE44NG9qQ19R?oc=5)
+  - 기사일: 2026-12-09
+  - 출처: 영남신문
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [대전시교육청, 파인네스트 장학금 5000만원 기탁…통합재단 출범 이후 민간기업 최대 규모 - 뉴스충청인](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JdkhKOFRmc0VwQmtiUDI2MnBBV1doLVNGRk9GYXFUU3RHNDJiTU42aUZvampmUnQtUktrUG95b0ZaWXlEOUE?oc=5)
+  - 기사일: 2026-12-08
+  - 출처: 뉴스충청인
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [대전 파인네스트, 행복교육장학금 5000만원 기탁…재단 출범 후 최대 규모 - 중도일보](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zS0QyTWp3SUk0OWNWbU9VbW9NNnJ6V1F5c2JaUlpNWnM5U2twOExlbGVfTkIwdTVjWmpZRXRHbHZJNy1LVlZLVEU2NHQzaWktclJlRG1HWERTSWFXS3pDekdsUQ?oc=5)
+  - 기사일: 2026-12-08
+  - 출처: 중도일보
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [대전시교육청, 파인네스트서 장학금 5천만 원 기탁…통합재단 출범 후 최대 - www.sejongmedia.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE14bVJDQWZvTWhWSS14UmJLSWhYTHRUSUlUNHRvWUJYUEFEb2dwUGZSU2hnYmJfMHRLSVFtZHhGREVYWlU4VTAwdmMxT2FhVDRWNjlxU054QzNmbFNvTndNNXUxLW1lTjdnTTE4Y2ZR?oc=5)
+  - 기사일: 2026-12-08
+  - 출처: www.sejongmedia.com
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [지역 기업·단체, 익산사랑장학재단에 총 1600만원 기탁 - 노컷뉴스](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRnhIcWZROXJodEhfMkNyaHNaUHM3XzRzR2o4blhrRFJSSXpZeWpnUjRuVVhyd09pTGdKb2lfNWpjekFlOFo4OGpNX294NFBRdVE?oc=5)
   - 기사일: 2026-12-08
   - 출처: 노컷뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [익산사랑장학재단에 기업-단체 장학금 1600만원 기탁 - 전북중앙](https://news.google.com/rss/articles/CBMia0FVX3lxTE1TTkN5aUVkeUxNdXlac2hFR1hxN1dpMTN4M2g1bXpveThxM09yOFdvdGIwTW9VWXF4c2swNkRIc1h6RXJmRWlKdFVPRmtsa3JSOTlKVkt5UDBJWVk1OVc1Mk50SzNlMk1ydXFF0gFrQVVfeXFMTVNOQ3lpRWR5TE11eVpzaEVHWHE3V2kxM3gzaDVtem95OHEzT3I4V290YjBNb1VZcXhzazA2REhzWHpFcmZFaUp0VU9Ga2xrclI5OUpWS3lQMElZWTU5VzUyTnRLM2UyTXJ1cUU?oc=5)
+  - 기사일: 2026-12-08
+  - 출처: 전북중앙
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [파인네스트, 대전 학생 위해 장학금 5000만 원 쾌척…통합재단 출범 후 최대 규모 - 보도자료 | 기사 - 더팩트](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5Y0Jfaktrb3ljZGVMOU1YclVaLXlQWmNQcG9WZ0paMUNVbnpiVWFZWS1FdVdfRzhLMnl1YVVleWZXRzFVa3VPUHJJODQ1a2JUMlhQbXRkeXFTcnZRUnFR?oc=5)
   - 기사일: 2026-12-08
   - 출처: 더팩트
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [고흥문화재단, 출범 후 첫 ‘제1회 정기 이사회’ 개최 - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE1jXzdmQUdtUEdsZzBmX3BfWkpWUWFpZmZNaGgzM1lYaUNJUGluSHpYYmMyWDZtaEdEYU9IdVp4eExNU0tFX2xLZzFMMVZMazNMRTV2TERJa2Z4cFFBU051MGFxaF9rbXhxYl80eHVSaw?oc=5)
+  - 기사일: 2026-12-08
+  - 출처: 뉴스파이어
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [신한장학재단, 장학생 신규 모집...긴급지원제도 신설해 안전망 강화 - 데일리팝](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yWi1TNk1nU0dKS2lmNmo3cDJDZGY1NE9aOVR2MjdPWVZadDVIWlk0dC02WkI4SWNpWGV2aFBQOU02SDFiZW10NnpuSHlqcmplZjk0SUp4d2ZONFNsenFfVHZDZ2dWNnYw?oc=5)
   - 기사일: 2026-12-08
@@ -203,6 +231,10 @@
 - [CJ문화재단, 설립 20주년 맞아 짧은 영화에 담긴 무한한 가능성 조명… ‘스토리업 쇼츠 특별전’ 마련 - CJ 뉴스룸](https://news.google.com/rss/articles/CBMiugJBVV95cUxNbG1GQWtqNjVvbDdvNWlqcXhJNE81Wlhscjk1MmNXTGFJTUx3dEt3SEJJbDNzYUYxeFdYZ2VBYjJBcHgwUFdkTGdmNGpjMUNILUl2VUh1d2R2Z2duMXNHMWtWQXFNZ1JDamIza28zNnJueWdiaVV0S2k1MlJJVHF4ZzVZdllIU3lKVDk0RkpPOTJ1RldzUnNCY3FDUzIyMWpxekk3OFFYb19yd3FzNndMMVZwTTV6LWtXMVNTNV9fQ01CYzdLdTRFRzl3VHBiUk1hd0wtOUhYUzFpSU9fVXlCcFNOcXNDTjJRN1VYdGFFVHBQQXhfSU55Z05YV21wSmhBTUhCbTNNdlhRSkY3ZjltdWVySTFRS3ZJcDJvaWs4NWNmT2JiRGZRTnl1MUN6cWdzYWozVUlXMWh5Zw?oc=5)
   - 기사일: 2026-12-02
   - 출처: CJ 뉴스룸
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, 20년 창작자 지원 성과 한자리에…단편영화 특별전 개최 - PRESS9](https://news.google.com/rss/articles/CBMiZkFVX3lxTE01dk96R1FiQjZtOWtnYzJIM1RRMVRGLWdTM0JzWHcwRG42QThMR0JlQ0YxT3ltYmo1NTE4Y1Zlbk5GUzlhcklXNngwUGMzZk1kRy1TXzdta2lzdm5SQkt5bjlPdFpCZw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: PRESS9
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [전북문화관광재단, 베트남서 관광기업 해외 진출 성과 - 투데이안](https://news.google.com/rss/articles/CBMiakFVX3lxTE15WWNzU1FDaEkyRHFnTlh5bkI3QXdZUGdUVURBX2Q0YTRkTXcxdGNnc29iUUZjczltbWh6RnNEc3VMVUd1bTBCd0poMVZhdmRqUzNaYUZ0Rm9wa2FwWjIwZkxtUnBCbjJRMFE?oc=5)
   - 기사일: 2026-12-01
@@ -612,6 +644,10 @@
   - 기사일: 2026-11-11
   - 출처: 마일드경제
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [롯콘 300만명·롯뮤 80만명…롯데문화재단 메세나 대상 - 아주경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdG1KTDBWS24tdGlYV1hBdTF3MlhzaEJhTkN2NUZlZVJ6OHlxYmx3V05TUlg0Z2JBUnR4bHV3MlM2d3dWMV9QTjVEMGtIb2hvYmRsMmt5OGhPQdIBWEFVX3lxTE9qNHZtMWZ6TngwNkhlREFtQkJJNDdrT0dqWnA1N0FrMzhmdWRhQWNUcG9YUUxFRVRzNDJzMU9GeFIwSGhhbDFvdjdoRmV3WVZ4eWxoRktZMEE?oc=5)
+  - 기사일: 2026-11-11
+  - 출처: 아주경제
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [평화재단, 12일 창립 22주년 심포지엄…생존전략 모색 : 문화 - 재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IOWhRdFQ4ajZwVldyYVZKNlJZNUNxbHRGLVl2ZUVvSEMycEtXYmtDUHFtaWJFdE5ad1l3SFcxNm9UQnFaTUx3VGdvbw?oc=5)
   - 기사일: 2026-11-11
   - 출처: 재경일보
@@ -657,10 +693,6 @@
   - 출처: 스포츠월드
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [롯콘 300만명·롯뮤 80만명…롯데문화재단 메세나 대상 - 아주경제](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNHZtMWZ6TngwNkhlREFtQkJJNDdrT0dqWnA1N0FrMzhmdWRhQWNUcG9YUUxFRVRzNDJzMU9GeFIwSGhhbDFvdjdoRmV3WVZ4eWxoRktZMEHSAVhBVV95cUxPajR2bTFmek54MDZIZURBbUJCSTQ3a09HalpwNTdBazM4ZnVkYUFjVHBvWFFMRUVUczQyczFPRnhSMEhoYWwxb3Y3aEZld1lWeHlsaEZLWTBB?oc=5)
-  - 기사일: 2026-11-11
-  - 출처: 아주경제
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [롯콘 300만명·롯뮤 80만명…롯데문화재단 메세나 대상 - 아주경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xdG1KTDBWS24tdGlYV1hBdTF3MlhzaEJhTkN2NUZlZVJ6OHlxYmx3V05TUlg0Z2JBUnR4bHV3MlM2d3dWMV9QTjVEMGtIb2hvYmRsMmt5OGhPQdIBWEFVX3lxTE9qNHZtMWZ6TngwNkhlREFtQkJJNDdrT0dqWnA1N0FrMzhmdWRhQWNUcG9YUUxFRVRzNDJzMU9GeFIwSGhhbDFvdjdoRmV3WVZ4eWxoRktZMEE?oc=5)
   - 기사일: 2026-11-11
   - 출처: 아주경제
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
@@ -2204,6 +2236,10 @@
   - 기사일: 2024-06-28
   - 출처: 주간조선
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(단독) ‘이재명 지지모임’ 인사, 장학재단 횡령 의혹 - 주간조선](https://news.google.com/rss/articles/CBMia0FVX3lxTE5HS2dKV1hmTEZnWDhYMHlEV2h2NGN5SDE4NVlRWERtRDJLc1FkSHhhUHp2aGxvMklvbk9LZmJoaks0N29JRGktdEs3QW0yYk1XNXF1WjJrWjZPaDBVSHJhRmdnOHJxSTMwY3BV?oc=5)
+  - 기사일: 2024-06-28
+  - 출처: 주간조선
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [김해문화관광재단, 7월 새롭게 출범…3팀 신설 조직 혁신 - 경남도민일보](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qU2lYVEhnbWxqT1Z5TEVlWVQ1X1FmM3pZQWhFNk1aVmRUYldSZE9VRlkxLXRpX3hnWERSRzRscG0xQmlrakpNYU52bEtzbjZCT19qOTZyOExiank0UGF4VjUzR0dobGVS?oc=5)
   - 기사일: 2024-06-24
   - 출처: 경남도민일보
@@ -2300,3 +2336,6 @@
   - 기사일: 2023-11-10
   - 출처: 시장경제신문
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+
+검색 요청 오류: 1건
+foundation_leads.json의 errors를 확인하세요.
