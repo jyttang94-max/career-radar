@@ -1,6 +1,16 @@
 {
-  "run_at": "2026-12-10T20:09:00.900486+09:00",
+  "run_at": "2026-12-11T20:57:57.522060+09:00",
   "leads": [
+    {
+      "id": "b6291400b055c70ecfeb",
+      "title": "LG, 공익재단 3곳 이사장에 이명관 前 LG인화원장 선임…1조원대 사회공헌 인프라 이끈다 - 이코노미트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxYjkzcFhQb25Id21RVGdkY05GM3ZQV3FGd0l6Z0J0UXJuRGNSTTB0MzZkNnA3MmU3UlpuMk40a0lCQ2dibE1ROUk2LWY0UmRmX1U2SThBSzFQaW02dU53dm1BMExBSmVNeFdwRlpIc3RnLTRNd21J?oc=5",
+      "published": "2026-12-11T10:34:57+09:00",
+      "source": "이코노미트리뷴",
+      "first_seen": "2026-12-11T20:57:57.522060+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
     {
       "id": "e778c3bea233629072e6",
       "title": "대전 중구의회 김석환 의원, '247억 출연금 감당되나'... 재단·기금 폐지 추궁 - 뉴스워커",
@@ -29,7 +39,7 @@
       "source": "자치의정브리핑",
       "first_seen": "2026-12-10T20:09:00.900486+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+      "query": "기업 장학재단 (설립 OR 출범) when:3y"
     },
     {
       "id": "d62ee73a24285afb0f6e",
@@ -472,6 +482,16 @@
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },
     {
+      "id": "a32b7773714a086f67dd",
+      "title": "용산문화재단, 공익법인 이어 서울시 전문예술법인 지정 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjZGQnRhNDFEZlhBZm5weXpCQ2dtTmVPOGwydDM3UTVVdjBXQ2ZwcVpCdUFvZVpDSWFEbUMyYTg1Q0FJMmxtT0E5VVFHc1c0WThld3ZMQnV2U1BLQUZJS9IBeEFVX3lxTE1IUnlCUHVfdlh1bi12SGFKUDhBaElLeFpkOU5BX01lQ1BqVGt4eklXR1B0MVFxdjFaMjBaR3JZTklXaGZ5TTlwZTlodFpxbXJ2dkxMZUVaM09CRWljNXk1ejNON1VwTEVEOUhXZTJKWklxdWpKdGFlSw?oc=5",
+      "published": "2026-12-02T17:00:00+09:00",
+      "source": "뉴시스",
+      "first_seen": "2026-12-03T03:02:54.814371+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
+    },
+    {
       "id": "77e2bcc9a695c492e439",
       "title": "파주시청소년재단 5주년 기념식 및 학술 세미나 원희복 대표이사 “청소년 활동 상담, 감 아닌 과학으로” - 뉴스파이어",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTFpIQllaY0tXNnVfdzE4amVCaHVUNFlwQUttdXFGZDJpbWtKYzRVdTBrc2luUDBSUmdaRGV1RC03Umc4dUdTY3pDNGp2bkxkc0FvTWY2eHJibDZTR0VTYng4V3JnZndzMjZyOXVFOA?oc=5",
@@ -520,16 +540,6 @@
       "first_seen": "2026-12-03T03:02:54.814371+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
-    },
-    {
-      "id": "a32b7773714a086f67dd",
-      "title": "용산문화재단, 공익법인 이어 서울시 전문예술법인 지정 - 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjZGQnRhNDFEZlhBZm5weXpCQ2dtTmVPOGwydDM3UTVVdjBXQ2ZwcVpCdUFvZVpDSWFEbUMyYTg1Q0FJMmxtT0E5VVFHc1c0WThld3ZMQnV2U1BLQUZJS9IBeEFVX3lxTE1IUnlCUHVfdlh1bi12SGFKUDhBaElLeFpkOU5BX01lQ1BqVGt4eklXR1B0MVFxdjFaMjBaR3JZTklXaGZ5TTlwZTlodFpxbXJ2dkxMZUVaM09CRWljNXk1ejNON1VwTEVEOUhXZTJKWklxdWpKdGFlSw?oc=5",
-      "published": "2026-12-02T13:31:32+09:00",
-      "source": "뉴시스",
-      "first_seen": "2026-12-03T03:02:54.814371+09:00",
-      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
-      "query": "기업 재단 (설립 OR 출범 OR 창립) (문화 OR 예술 OR 학술 OR 장학) when:30d"
     },
     {
       "id": "b6caf4596c738a847aa5",
@@ -1605,7 +1615,7 @@
       "id": "b8cbea458d877b29ef7d",
       "title": "김천시, ‘관광문화재단’ 설립한다 - 대구일보",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2YVNZajkwYnVzenE0YWdzaWpfeW5wREVuV3lWa0VlOTdUd0txS1ViTTk5TU1NX2JydUVONnkxei1IcXplQlNMa1VVTl96bVpKb1pKM1I4UkJQQnRXcTJGM1Y1WHp1Qmlv?oc=5",
-      "published": "2026-11-12T11:40:14+09:00",
+      "published": "2026-11-12T17:00:00+09:00",
       "source": "대구일보",
       "first_seen": "2026-11-19T13:00:23.140614+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
@@ -5318,6 +5328,16 @@
       "published": "2025-05-26T16:00:00+09:00",
       "source": "월드코리안뉴스",
       "first_seen": "2026-10-25T09:54:44.686254+09:00",
+      "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
+      "query": "기업 문화재단 (설립 OR 출범) when:3y"
+    },
+    {
+      "id": "9fc1c0483f8baa04fbdd",
+      "title": "[지배구조 리포트] [SGC그룹] 신설 문화재단, 이복영 회장 지분 정리 '실마리' - 딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuMndjbnE0QlA2bGotYVRRVC1TN1Z6aXlSMkNqSlZaUGMyZ2dBZFlDNmRXZ3FyMFFhSlp1NlctTlBpNEZLb0FMbm9PN3hIaWs?oc=5",
+      "published": "2025-04-03T16:00:00+09:00",
+      "source": "딜사이트",
+      "first_seen": "2026-12-11T20:57:57.522060+09:00",
       "status": "기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요",
       "query": "기업 문화재단 (설립 OR 출범) when:3y"
     },

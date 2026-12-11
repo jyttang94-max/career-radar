@@ -1,9 +1,13 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-10T20:09:00.900486+09:00
+수집 시각: 2026-12-11T20:57:57.522060+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [LG, 공익재단 3곳 이사장에 이명관 前 LG인화원장 선임…1조원대 사회공헌 인프라 이끈다 - 이코노미트리뷴](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxYjkzcFhQb25Id21RVGdkY05GM3ZQV3FGd0l6Z0J0UXJuRGNSTTB0MzZkNnA3MmU3UlpuMk40a0lCQ2dibE1ROUk2LWY0UmRmX1U2SThBSzFQaW02dU53dm1BMExBSmVNeFdwRlpIc3RnLTRNd21J?oc=5)
+  - 기사일: 2026-12-11
+  - 출처: 이코노미트리뷴
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [대전 중구의회 김석환 의원, '247억 출연금 감당되나'... 재단·기금 폐지 추궁 - 뉴스워커](https://news.google.com/rss/articles/CBMidEFVX3lxTE4tR0hETkZPYmlLbF9paFlhTEdMNkcwS0tZbWNmcmtrNlVra1VuZjJTNFpaYVlhcXpVTWZTYXpiZHJwRjBXc1c4MGpkYUY4R09qaEt5UEVSVXRjUGRURGQxV3JFMTdfQ0lFYkI1Qy1FZTZWNGJJ0gF0QVVfeXFMTi1HSERORk9iaUtsX2loWWFMR0w2RzBLS1ltY2Zya2s2VWtrVW5mMlM0WlphWWFxelVNZlNhemJkcnBGMFdzVzgwamRhRjhHT2poS3lQRVJVdGNQZFREZDFXckUxN19DSUViQjVDLUVlNlY0Ykk?oc=5)
   - 기사일: 2026-12-10
   - 출처: 뉴스워커
@@ -192,6 +196,10 @@
   - 기사일: 2026-12-02
   - 출처: SPOTV NEWS
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용산문화재단, 공익법인 이어 서울시 전문예술법인 지정 - 뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjZGQnRhNDFEZlhBZm5weXpCQ2dtTmVPOGwydDM3UTVVdjBXQ2ZwcVpCdUFvZVpDSWFEbUMyYTg1Q0FJMmxtT0E5VVFHc1c0WThld3ZMQnV2U1BLQUZJS9IBeEFVX3lxTE1IUnlCUHVfdlh1bi12SGFKUDhBaElLeFpkOU5BX01lQ1BqVGt4eklXR1B0MVFxdjFaMjBaR3JZTklXaGZ5TTlwZTlodFpxbXJ2dkxMZUVaM09CRWljNXk1ejNON1VwTEVEOUhXZTJKWklxdWpKdGFlSw?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 뉴시스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [파주시청소년재단 5주년 기념식 및 학술 세미나 원희복 대표이사 “청소년 활동 상담, 감 아닌 과학으로” - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTFpIQllaY0tXNnVfdzE4amVCaHVUNFlwQUttdXFGZDJpbWtKYzRVdTBrc2luUDBSUmdaRGV1RC03Umc4dUdTY3pDNGp2bkxkc0FvTWY2eHJibDZTR0VTYng4V3JnZndzMjZyOXVFOA?oc=5)
   - 기사일: 2026-12-02
   - 출처: 뉴스파이어
@@ -211,10 +219,6 @@
 - [(문화트렌드) CJ문화재단, 설립 20주년 기념 '스토리업 쇼츠 특별전' 개최 外 - 베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE82Vnk2bFhXUzFLaHNEOWFSbE9zTmZYckNLNERVWE5sTnBGU0t0NzhRUFJPVDJXSzI2MVlOVjlUQk0weWNERjFRYmZOWUZ0RFd5RmJKdDl5dE9jb3dMM290UDg1LUM4RGVUX2lyag?oc=5)
   - 기사일: 2026-12-02
   - 출처: 베이비뉴스
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [용산문화재단, 공익법인 이어 서울시 전문예술법인 지정 - 뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjZGQnRhNDFEZlhBZm5weXpCQ2dtTmVPOGwydDM3UTVVdjBXQ2ZwcVpCdUFvZVpDSWFEbUMyYTg1Q0FJMmxtT0E5VVFHc1c0WThld3ZMQnV2U1BLQUZJS9IBeEFVX3lxTE1IUnlCUHVfdlh1bi12SGFKUDhBaElLeFpkOU5BX01lQ1BqVGt4eklXR1B0MVFxdjFaMjBaR3JZTklXaGZ5TTlwZTlodFpxbXJ2dkxMZUVaM09CRWljNXk1ejNON1VwTEVEOUhXZTJKWklxdWpKdGFlSw?oc=5)
-  - 기사일: 2026-12-02
-  - 출처: 뉴시스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [한국 영화의 미래를 만나다…CJ문화재단, 설립 20주년 기념 단편영화 특별전 개최 - 뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KYlRfZHJzVTJidXQtNXZXdkNnRDJnRmJ2OTVRWkcyVEtGNnV4MTRLM05CQlJfT3BJYUgwbXB0OTN3bzZWdlZHRGY5R1BxX3NoRmxGbVMtNjB2T1RjTWFLbVBKYlBCX3VFQjI5Ng?oc=5)
   - 기사일: 2026-12-02
@@ -2131,6 +2135,10 @@
 - [동북아공동체문화재단, ‘의미 있는 삶의 징검다리’ 출판기념회 - 월드코리안뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1aXZNU0dNMl9FYmtiVkhnZXhQZ0tBbUp2aFNqdURhcmFtdHhKcEx0T0VhWWtSbE5KUXJUdUtqQnpUZUYxQy1UUzdaT0VKc1VPOXlNejBMbEY5QjZ3czc2ZDVzMTVWSjFSOWJsYWZB?oc=5)
   - 기사일: 2025-05-26
   - 출처: 월드코리안뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(지배구조 리포트) (SGC그룹) 신설 문화재단, 이복영 회장 지분 정리 '실마리' - 딜사이트](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuMndjbnE0QlA2bGotYVRRVC1TN1Z6aXlSMkNqSlZaUGMyZ2dBZFlDNmRXZ3FyMFFhSlp1NlctTlBpNEZLb0FMbm9PN3hIaWs?oc=5)
+  - 기사일: 2025-04-03
+  - 출처: 딜사이트
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [진주교대 장학재단 설립 고 정환기 선생 “교육이 나라 발전 원동력” - 경남일보](https://news.google.com/rss/articles/CBMia0FVX3lxTFBTTzVienZMUFFMWWFXUG5tSldQZGhFbzlJczRIVmxaM3o1X0tra3NjTmpUQ2dZMDNocUdXQlNyZnNWWE9pOVJlVWRJNmxPSTA2bmRKbFdIZTc0WmcxaGpJWGRWUFltdm83MmlJ?oc=5)
   - 기사일: 2025-03-30
