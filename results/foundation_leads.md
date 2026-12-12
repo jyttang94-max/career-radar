@@ -1,9 +1,41 @@
 # 신설·초기 기업재단 발굴
 
-수집 시각: 2026-12-11T20:57:57.522060+09:00
+수집 시각: 2026-12-12T21:13:19.009238+09:00
 
 설립·출범·채용 기사 후보입니다. 실제 채용 여부와 기업재단 여부는 별도 확인이 필요합니다.
 
+- [용인시장학재단 창립 25주년 기념식 - 중앙이코노미뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE5uV3FzQkRoMDFSVldZUmhrZWxSWTVuRG5yd3VUWndXbEljeXh6a2txRUxmdE9iZ2hTdzdCN0lIdUpjQm50bU5wRG1RRkg5V2EweVdVSkJSZVJhdnVDT2hxTzhVUkhjakxodmEyRFNqMXJHZw?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 중앙이코노미뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용인시장학재단 25주년…지역인재 1만6710명 지원 - 디스커버리뉴스(DISCOVERYNEWS)](https://news.google.com/rss/articles/CBMickFVX3lxTE9GZy1tdzhNdVdhWTVmNTh6c0xpQUx0ZzZfZjZTNkc3VXVZbURqQzZrMmd0RzZMd2RIMVFwY3ozSENpNG1FTk1pTWFlTTlfS2xERWdrOTQxeVJVVFFwVmNDd0lpQThOZlRMTzM3LVllWU9GUQ?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 디스커버리뉴스(DISCOVERYNEWS)
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [창립 25주년 용인시장학재단, 256억 조성…누적 108억 지급 - 뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE95NFJETjM5NEdlOEhDcE1HUDBfUTNnYU5DY1VrS1k5TElqSnM3VlNkVW5Rby16VUtvLTZxQjJXZmlWRXVwZXY2RDlrRWhwMm5hRlZfY2FHazBjT1NBNzlnbtIBeEFVX3lxTE9nUUJOOXJ1S1pfRWN5X1pQZzNpVHZDVmUzUzE3RlVLTkl5M2I0YUtydlRmZnE2bGxrcm5uTGdPS0xaaThxQzk3WWNoZjI1d3d4ZVZ5OGtfSEw3R2dyQ0RwalZXR1ZqM0dnSE9kTkloRVVPN0JqM0g4ZA?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 뉴시스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [부천문화재단, ‘가족친화인증’ 재인증… 2029년까지 자격 유지 - 경기매일](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWVdqTU5uUjM1U2pBbTF0SG1IQjUxaHJmT2tfWlR2dWVSc0o1a3BaY1ljblZ5SzQ2QTM2UmdIcS1qNC05Q01heVhvM0UxMy1ubXh1MzhtOFd1cWs0bzlOWVFLQ0JTbVU?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 경기매일
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용인시장학재단 창립 25주년 기념식 개최 - 모닝투데이](https://news.google.com/rss/articles/CBMiZkFVX3lxTE95a2otTGl5amRvbTM0S0tBWDM2V0x6R3NUeXpjUEVBaENvY0tOY1UyNUI5QlJWb1A5RkJmaXBxUDdFOVpYb3BpcHR4X19tUWJBT3VMd0YtZTJjYVFGdEdpVjJiaFRodw?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 모닝투데이
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [29억으로 시작해 256억 됐다…용인시장학재단 25년, 1만6710명에 108억 장학금 - 경기타임스 e](https://news.google.com/rss/articles/CBMibEFVX3lxTFBvSm1GOEpOMnZJck5BNHM1NnVaZDd4aXlnMWJmVlF0bWx3UVhHS1ozekR5aUk3R0V5SzdZckkyX3c5MjFadjhVN2l4c211XzJEMl93TFFrZWRzcFoteFJlYlFFYkRNVkVMd0p6Sw?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 경기타임스 e
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용인특례시, 용인시장학재단 창립 25주년 기념식 개최 - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE1QdndIR0N0aktIWnZBT3pzS3RubHZjal8wQzZKZ0QzX2I1dDFRRm9DdmhOQ19wendQMnIyc3hYVWU3T2I0R01aNzdFd19faFVFUjFSX3cxM0JudnByTG1IZjF3WGF4MnU1YWxIWmhkbw?oc=5)
+  - 기사일: 2026-12-12
+  - 출처: 뉴스파이어
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [용인시장학재단 창립 25주년 기념식 성료…지역인재 육성 장학기금 1억 1,100만 원 기탁 - 경기남부저널](https://news.google.com/rss/articles/CBMiaEFVX3lxTE11YklkNl9iNV9MblNZM09nMjl3S1ctUFZHdGE3Vk1sMVJfblZUU3EyZmc3VUI1ZkFQZWV5NjVQVmREX3Z3RVZqVzdMRzAxb0ptWkx3V3hROTJ4T2llYWkwN3E3QzRGZWFT0gFrQVVfeXFMTW1WaXNXUWVNaGtFUnRsN2xyVHBSSnBmSm9JMmpmVlBlTG1OTlg1RmFRaWhNU3U4OUN4a2JCbTg1dTNzZHU1RmQ3dUItNkZhaGl0S2UwTWl0TmROaVJwa3RUbGRaMHk3WG5vbVE?oc=5)
+  - 기사일: 2026-12-11
+  - 출처: 경기남부저널
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [LG, 공익재단 3곳 이사장에 이명관 前 LG인화원장 선임…1조원대 사회공헌 인프라 이끈다 - 이코노미트리뷴](https://news.google.com/rss/articles/CBMid0FVX3lxTFBxYjkzcFhQb25Id21RVGdkY05GM3ZQV3FGd0l6Z0J0UXJuRGNSTTB0MzZkNnA3MmU3UlpuMk40a0lCQ2dibE1ROUk2LWY0UmRmX1U2SThBSzFQaW02dU53dm1BMExBSmVNeFdwRlpIc3RnLTRNd21J?oc=5)
   - 기사일: 2026-12-11
   - 출처: 이코노미트리뷴
@@ -132,6 +164,10 @@
   - 기사일: 2026-12-07
   - 출처: 잡포스트
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [에스엘이충곤재단, 경북대에 발전기금 5억원 기탁 - 경북매일](https://news.google.com/rss/articles/CBMiWkFVX3lxTE16RmgyMGRxLUtpREw3WjVlbGtWSWd3SGwtWDlsZXRpdHg5dXp0ZnFOdm5JbEpsVHBqVGg0bmNSa2FoT3BmdXNSeUxMc0NsUjBfQjdVR3BKMnMxQQ?oc=5)
+  - 기사일: 2026-12-06
+  - 출처: 경북매일
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [고암장학재단, 경주 지역 학생 52명에 장학금 5,200만원 전달 - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE9fOWFERnV1MmRZRjRaSllzdkpYUUdWNzRvZmRQS25hY3NFRUx2WXBNZlJIVk1QUjd1SU9tNGdlY1pnNlNjMjhZNGFSenVXRU5rNF92aG9rNGUyelUySUY0SHdGT0N1cjl1YVUwRkN2Zw?oc=5)
   - 기사일: 2026-12-06
   - 출처: 뉴스파이어
@@ -200,6 +236,14 @@
   - 기사일: 2026-12-02
   - 출처: 뉴시스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [(문화트렌드) CJ문화재단, 설립 20주년 기념 '스토리업 쇼츠 특별전' 개최 外 - 베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE82Vnk2bFhXUzFLaHNEOWFSbE9zTmZYckNLNERVWE5sTnBGU0t0NzhRUFJPVDJXSzI2MVlOVjlUQk0weWNERjFRYmZOWUZ0RFd5RmJKdDl5dE9jb3dMM290UDg1LUM4RGVUX2lyag?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 베이비뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [CJ문화재단, '스토리업 쇼츠 특별전'서 단편영화 10편 상영 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kSlFDVTV4Q2VCcWtJYm5tVkZoaExkeHlwT0FxVmd2SVBnLUFuSjEwdUNEY1ktX3A3dVBnOVlPWm9BdVgydFFKMUlSX0Izb2Zaam14ekl4bHdQYURjT0F2RERxNVY?oc=5)
+  - 기사일: 2026-12-02
+  - 출처: 매일일보
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [파주시청소년재단 5주년 기념식 및 학술 세미나 원희복 대표이사 “청소년 활동 상담, 감 아닌 과학으로” - 뉴스파이어](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTFpIQllaY0tXNnVfdzE4amVCaHVUNFlwQUttdXFGZDJpbWtKYzRVdTBrc2luUDBSUmdaRGV1RC03Umc4dUdTY3pDNGp2bkxkc0FvTWY2eHJibDZTR0VTYng4V3JnZndzMjZyOXVFOA?oc=5)
   - 기사일: 2026-12-02
   - 출처: 뉴스파이어
@@ -215,10 +259,6 @@
 - [CJ문화재단, 설립 20주년 맞아 짧은 영화에 담긴 무한한 가능성 조명 - 시사브리핑](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWmhpY2FOVDQ5dnJuTTdOMTVlRnZKXzV6UExGQnRibm5rcmdxOGtIUFVCQnFQWXBUSFBMaW1OcldkbktiZm5UM2tjd0lQX0kzWU9sclR3dHZwOC1LaWQ0aWVyQzUzNW53?oc=5)
   - 기사일: 2026-12-02
   - 출처: 시사브리핑
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [(문화트렌드) CJ문화재단, 설립 20주년 기념 '스토리업 쇼츠 특별전' 개최 外 - 베이비뉴스](https://news.google.com/rss/articles/CBMibEFVX3lxTE82Vnk2bFhXUzFLaHNEOWFSbE9zTmZYckNLNERVWE5sTnBGU0t0NzhRUFJPVDJXSzI2MVlOVjlUQk0weWNERjFRYmZOWUZ0RFd5RmJKdDl5dE9jb3dMM290UDg1LUM4RGVUX2lyag?oc=5)
-  - 기사일: 2026-12-02
-  - 출처: 베이비뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [한국 영화의 미래를 만나다…CJ문화재단, 설립 20주년 기념 단편영화 특별전 개최 - 뉴스탭](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KYlRfZHJzVTJidXQtNXZXdkNnRDJnRmJ2OTVRWkcyVEtGNnV4MTRLM05CQlJfT3BJYUgwbXB0OTN3bzZWdlZHRGY5R1BxX3NoRmxGbVMtNjB2T1RjTWFLbVBKYlBCX3VFQjI5Ng?oc=5)
   - 기사일: 2026-12-02
@@ -267,10 +307,6 @@
 - [CJ문화재단, 설립 20주년 기념 ‘스토리업 쇼츠 특별전’ 개최 - 스마트경제](https://news.google.com/rss/articles/CBMib0FVX3lxTFBvQTNKcVZYZ1laMzl3LWNPSGhEQUZ3bklMTTdqSDh5RzkwYVNlWmxXTl83aWZoODh0LVlNV2JvRTNHRW51cjdTRkZGVVQzckd6aXM1ZGxPUmdWX195TU1TdDIwV2h3dS14UmNDWGEzcw?oc=5)
   - 기사일: 2026-12-02
   - 출처: 스마트경제
-  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
-- [CJ문화재단, '스토리업 쇼츠 특별전'서 단편영화 10편 상영 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kSlFDVTV4Q2VCcWtJYm5tVkZoaExkeHlwT0FxVmd2SVBnLUFuSjEwdUNEY1ktX3A3dVBnOVlPWm9BdVgydFFKMUlSX0Izb2Zaam14ekl4bHdQYURjT0F2RERxNVY?oc=5)
-  - 기사일: 2026-12-02
-  - 출처: 매일일보
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [CJ문화재단·CGV, 설립 20주년 기념 ‘스토리업 쇼츠 특별전’ 개최·‘일월오봉도’ 재해석 K-Text 굿즈 출시 - 여성소비자신문](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SRkRIY0taeHJraVM1MGNrZHZMdkwya0t0X2ItRmdNV3VwcWdMWGhPcFhNeVV1VHBrbU12QVhReWluQjhDSnRCQm04MzlnbFRKcEdETi01NnpxWVVyaDVwXzNTNGVjLW8?oc=5)
   - 기사일: 2026-12-02
@@ -1728,6 +1764,10 @@
   - 기사일: 2026-09-15
   - 출처: 천지일보
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [동두천 문화예술 발전 방안 모색…“전문인력 확충·문화재단 설립 필요성 제시” - 일간경기](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QSHVqek01cUdLTDZXbGxkOE9hTlp4R21KX0pwQkc1LU0ya2E0ZGd3TGNHT09ISUVJTlVtb0VhQ2JVVDBXbkpwMlpqZlhIbWxrQmUtUV9EYXdKckN4OVpwVExsWWNLVndO?oc=5)
+  - 기사일: 2026-09-15
+  - 출처: 일간경기
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [고속도로장학재단, 2026년 고속도로 장학생 모집 - 일간투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTFAxTUhyb2c1RFhuTlFnMlpaaDV0SEM5WWY1SUVDcFdEZkhsVkFkSTA2ZWdCTkt6SFRhaGpBLTc4NzZfRmtaenNyLTR0UFBZRmd2MXRQMERiQzlvXzBQcWt0cExhQmdyNWFIQndv?oc=5)
   - 기사일: 2026-09-14
   - 출처: 일간투데이
@@ -1819,6 +1859,10 @@
 - [두을장학재단, ‘2026년 하계 워크숍’ 성료 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oU3JkaTV5cXlPRUtWZTZnc1d2ZVZCeldlYVk4dzZVUE1iTVFfRzRKeXB5aUNadHZucE93WVBrWnlpNjd4cGdrdHY1RGdYMXY4MWFoU0VsLWg0Zw?oc=5)
   - 기사일: 2026-07-20
   - 출처: 한국경제
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [장성군, 관광문화재단 출범 본격화…임원 공개모집 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZHc3d1ppRTctcjRXY1BlQ0hzbEhjZVlYWHV5SVl5ZFRLUjJGS01ZUVFEVzFYU25QeEpiM3JkaGphZmVLTTVfT0oyUGFuZzZBVWNVSXdSM0tob1k?oc=5)
+  - 기사일: 2026-07-14
+  - 출처: 연합뉴스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [(게시판) STX장학재단 설립 20주년 기념식 개최 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00UVFGdVUxdnh4VDlqb1BDOGx4TVFCT2VnaThBUEtXUks1V0pRaUJPZGN4Y2UxZFNSVFo1WEtINjY0TlFUVkJNZDZKQmxkTzZ1YVU1VVF6OUNkUTjSAWBBVV95cUxOZURDVTVvQTlKTThZT3VEUGJDbFZzRGNxZUFabG55dkpYdGJfanBOYmJ5WlpYcHAzQnpsVU5UYmN4dDB2OEVjd3l0R1ljbENvWGFKVUFZQkhSMlFCTnYzNWM?oc=5)
   - 기사일: 2026-07-11
@@ -2019,6 +2063,10 @@
 - [이부진 두을장학재단 이사장, 여대생 30명에 장학증서 수여 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCZzNEQXdBZXJKLWlPQS1vSmlVS08tWUdQYW5GYk40X1MxNUhiX18tNVYwRXUyb3R3X1gwczJhSDhnSXpWYnZaR2lsdkI5emNmUUItZjFzaTlRQQ?oc=5)
   - 기사일: 2026-01-09
   - 출처: 한국경제
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [女인재 양성 나선 이부진…두을장학재단, '장학증서 수여식' 개최 - 뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSW9HZmx1aVNyUnFfWTgyOTBfS3owRWljbkMwLTE1OE9OOVI3Y2ZyaHh3LXh2R2djVXNIczduQWVuU1RTMTNtN3p1OG5TbVFZYllRdDZUNm1FSWMyMlhNNdIBeEFVX3lxTE5SaVhXTk5PaWZ3czh6V0NaeTNwcUc5bjd0U0lSX3R1dzJUS245RjdpWU84YXA1RE5MNXNmZVlqOFJ4MlFkZ21TaVBiSkZyWnBMS0hSVkN3WG5vLUs3aXJDT0VGajdZMkYySm9DQ082OWxZLWNZT2Rlcg?oc=5)
+  - 기사일: 2026-01-09
+  - 출처: 뉴시스
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [부산 기업인, 클래식문화재단 설립해 통큰 기부…20억원 쾌척 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EM1NMSWVfcURESzM2Wkt1Z1o4MEQyU3Z3RWhWWVIzX05ld1Y4RXZmSjdFNXNKd2NrVVQ3XzFCVnhCRkk2alpLdElHc3JnMm1zeHd3YWZzOGh3WHfSAWBBVV95cUxQNTdLaElNYW4wNFpvZ3B5THY5YXVtSXZUdk9NWVhOMHIwZFZOVFJXYVhqbkpOWExla3VuRjNlMUhWVHNLeExjV2dldWtmYXloejZaU0JCZjUxcWdEanJuRVE?oc=5)
   - 기사일: 2025-12-30
@@ -2251,6 +2299,10 @@
 - [남양주 문화재단 설립 추진…내년 9월 출범 목표 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tdWVXNGNoV0FYQVEzMUFZVDlYLXVMcVJfOGNoZGdOQkZzZFl6R1pWTWo4WUMtSXZ2bm9jSllrWmhraEVsSGJYalZQb2RHa3FJcEc5X0N3aW9NWW_SAWBBVV95cUxOSU1XRjlVRDEzcWwtWWtXVlI2SGlXN3huRFc4TDA1QzFrUWp0cTRSQVZVWTUyNTIzdk5PeGJwQW40NjJOb18zS3hHbjM5cF9CNnY3Q1FiNHBLOENQLTFXZUU?oc=5)
   - 기사일: 2024-09-12
   - 출처: 연합뉴스
+  - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
+- [동서화학 인도네시아, ‘상익’ 장학재단 설립 및 제1회 장학금 수여 행사 성료 - 한인포스트](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGSGl5M1R0NHQ2VmwxTlBaSUFZeXZYb3lWNHRrQ0dlNjl6VEZBTUhoQU5aT3FldkZxVnl3eG8wR2RvWmhkb29XU3A3ZWI?oc=5)
+  - 기사일: 2024-09-03
+  - 출처: 한인포스트
   - 상태: 기업재단 여부·설립일·공식 홈페이지·채용 여부 확인 필요
 - [“재능 있는 청소년·청년 음악가 키워준다”...씨앤엠문화재단 공식 출범 - 데일리한국](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XX0ZXMEN4UmZFbFlHY1pCdjgxVm9VQ003UkVjXzB0Q3NHT25SeF9RT084VktCOEpkT2tBbW1vNHdMWHlNWTNfc3pweUVsY2NSUnlxb0pvQkZrOWhMN2NMQjFCSXg0TDhHV3NUSUI5TdIBc0FVX3lxTFA1dmdiUENvdWYzNkVMdngxbVlHZFB1bHJHNmJxdDJFRTlFWWoxRVFPOURJTHhDeENUcWN5RE5CNGhCd2ZaQ1Iyc3VjcU5FNWQzU0pLTVZieUMxa3VrdXY5X1BiTFo1eUZmaXZFU012blM1ZWc?oc=5)
   - 기사일: 2024-09-02
